@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Chemistry: Sulphur and Its Compounds</title>
+    <style>
+        :root {
+            --ink: #182338;
+            --muted: #5b687b;
+            --blue: #174ea6;
+            --pale: #edf4ff;
+            --line: #d9e2ef;
+            --green: #eaf7ee;
+            --gold: #fff5d9
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f2f5fa;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        .wrap {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 15px 55px
+        }
+
+        .paper {
+            background: #fff;
+            padding: clamp(18px, 4vw, 42px);
+            border-radius: 15px;
+            box-shadow: 0 8px 28px #1c315014
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: #102d58;
+            line-height: 1.25
+        }
+
+        h1 {
+            font-size: clamp(29px, 5vw, 42px);
+            margin: 8px 0
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 42px;
+            border-bottom: 2px solid var(--line);
+            padding-bottom: 9px
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 27px
+        }
+
+        h4 {
+            font-size: 17px;
+            margin-top: 20px
+        }
+
+        p {
+            margin: 10px 0
+        }
+
+        li {
+            margin: 5px 0
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: .09em;
+            text-transform: uppercase;
+            color: var(--blue);
+            font-weight: bold
+        }
+
+        .lead {
+            font-size: 18px;
+            color: #3e4d63
+        }
+
+        .meta,
+        .small {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .toc {
+            background: var(--pale);
+            border: 1px solid #d7e5fb;
+            border-radius: 11px;
+            padding: 17px 20px;
+            margin: 24px 0
+        }
+
+        .toc ol {
+            columns: 2;
+            column-gap: 35px;
+            padding-left: 22px
+        }
+
+        .toc li {
+            break-inside: avoid
+        }
+
+        .note,
+        .example,
+        .warning {
+            padding: 14px 17px;
+            border-radius: 10px;
+            margin: 15px 0
+        }
+
+        .note {
+            background: var(--pale);
+            border-left: 4px solid var(--blue)
+        }
+
+        .example {
+            background: var(--green);
+            border-left: 4px solid #26814a
+        }
+
+        .warning {
+            background: var(--gold);
+            border-left: 4px solid #d39a16
+        }
+
+        .formula {
+            background: #f5f7fb;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 12px 15px;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+            font-size: 14px
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 10px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eaf1fb;
+            color: #16345e
+        }
+
+        .q {
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            padding: 13px 15px;
+            margin: 12px 0
+        }
+
+        .answer {
+            color: #1d613a;
+            font-weight: 600
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            margin-top: 40px;
+            padding-top: 17px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media(max-width:650px) {
+            .wrap {
+                padding: 9px
+            }
+
+            .paper {
+                padding: 18px 15px
+            }
+
+            .toc ol {
+                columns: 1
+            }
+
+            table {
+                display: block;
+                overflow-x: auto
+            }
+
+            h2 {
+                font-size: 22px
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .wrap {
+                padding: 0
+            }
+
+            .paper {
+                box-shadow: none;
+                padding: 0
+            }
+
+            h2,
+            h3 {
+                break-after: avoid
+            }
+
+            table,
+            .note,
+            .example {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <article class="paper">
+            <div class="eyebrow">Senior Secondary Chemistry • SS3</div>
+            <h1>Sulphur and Its Common Compounds</h1>
+            <p class="lead">A detailed lesson on the occurrence, extraction, allotropes, preparation, physical and
+                chemical properties and uses of sulphur, together with important sulphur compounds and their reactions.
+            </p>
+            <p class="meta">Lesson note • Industrial processes • Balanced equations • Worked examples • Revision
+                questions and answers</p>
+            <div class="toc"><b>Contents</b>
+                <ol>
+                    <li>Introduction and position in the periodic table</li>
+                    <li>Occurrence of sulphur</li>
+                    <li>Allotropes of sulphur</li>
+                    <li>Extraction and preparation</li>
+                    <li>Physical properties</li>
+                    <li>Chemical properties and reactions</li>
+                    <li>Uses of sulphur</li>
+                    <li>Hydrogen sulphide</li>
+                    <li>Sulphur dioxide</li>
+                    <li>Sulphur trioxide</li>
+                    <li>Sulphurous and sulphuric acids</li>
+                    <li>Contact process</li>
+                    <li>Sulphides and sulphates</li>
+                    <li>Environmental effects</li>
+                    <li>Worked examples</li>
+                    <li>Revision questions and answers</li>
+                </ol>
+            </div>
+
+            <h2>1. Introduction to sulphur</h2>
+            <p>Sulphur (also spelled sulfur) is a chemical element with symbol <b>S</b> and atomic number <b>16</b>. It
+                is a yellow, non-metallic element belonging to Group 16 of the periodic table, the oxygen family or
+                chalcogens. Its relative atomic mass is approximately 32.</p>
+            <div class="formula">Electronic configuration: 1s² 2s² 2p⁶ 3s² 3p⁴<br>Shell arrangement: 2, 8, 6</div>
+            <p>Sulphur has six electrons in its outermost shell. It commonly forms sulphide ions (S²⁻) in ionic
+                compounds and forms covalent compounds in which it can show oxidation states such as −2, +4 and +6.</p>
+            <p>At room temperature, ordinary elemental sulphur is a yellow solid. It is important in the manufacture of
+                sulphuric acid, fertilisers, rubber products, matches and many industrial chemicals.</p>
+            <div class="note"><b>Spelling note:</b> Both “sulphur” and “sulfur” refer to the same element. This note
+                uses the spelling “sulphur”, common in many Nigerian and British school materials.</div>
+
+            <h2>2. Occurrence of sulphur</h2>
+            <p>Sulphur occurs naturally in both the free state and the combined state.</p>
+            <h3>2.1 Free state</h3>
+            <ul>
+                <li>Found in volcanic regions and around hot springs.</li>
+                <li>Occurs in underground deposits, sometimes associated with sedimentary rocks.</li>
+            </ul>
+            <h3>2.2 Combined state</h3>
+            <ul>
+                <li><b>Sulphide ores:</b> compounds such as zinc blende (ZnS), galena (PbS), copper pyrites (CuFeS₂) and
+                    iron pyrites (FeS₂).</li>
+                <li><b>Sulphates:</b> compounds such as gypsum (CaSO₄·2H₂O), barytes (BaSO₄) and Epsom salt
+                    (MgSO₄·7H₂O).</li>
+                <li><b>Fossil fuels:</b> small or varying amounts of sulphur compounds occur in crude oil, natural gas
+                    and coal.</li>
+                <li><b>Living organisms:</b> sulphur is present in some amino acids, proteins and vitamins.</li>
+            </ul>
+
+            <h2>3. Allotropes of sulphur</h2>
+            <p>Allotropy is the existence of an element in two or more different structural forms in the same physical
+                state. The important allotropes of sulphur are rhombic sulphur, monoclinic sulphur and plastic sulphur.
+            </p>
+            <h3>3.1 Rhombic sulphur (α-sulphur)</h3>
+            <ul>
+                <li>Yellow crystals, commonly shaped like rhombic or octahedral crystals.</li>
+                <li>Stable form at ordinary room temperature.</li>
+                <li>Consists mainly of ring-shaped S₈ molecules.</li>
+                <li>Insoluble in water but soluble in carbon disulphide (CS₂).</li>
+                <li>Changes to monoclinic sulphur when heated above about 95.5°C.</li>
+            </ul>
+            <h3>3.2 Monoclinic sulphur (β-sulphur)</h3>
+            <ul>
+                <li>Long, needle-shaped yellow crystals.</li>
+                <li>Stable approximately between 95.5°C and its melting point (about 119°C).</li>
+                <li>Also consists mainly of S₈ ring molecules.</li>
+                <li>On cooling to room temperature, it gradually changes into rhombic sulphur.</li>
+            </ul>
+            <h3>3.3 Plastic sulphur</h3>
+            <ul>
+                <li>Dark brown or almost black, rubber-like material.</li>
+                <li>Produced by pouring molten sulphur carefully into cold water in a supervised laboratory
+                    demonstration.</li>
+                <li>Contains long chain-like sulphur molecules.</li>
+                <li>It is unstable and gradually changes back to rhombic sulphur.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Allotrope</th>
+                    <th>Appearance</th>
+                    <th>Stability</th>
+                    <th>Structure</th>
+                </tr>
+                <tr>
+                    <td>Rhombic</td>
+                    <td>Yellow crystals</td>
+                    <td>Stable below about 95.5°C</td>
+                    <td>Mainly S₈ rings</td>
+                </tr>
+                <tr>
+                    <td>Monoclinic</td>
+                    <td>Yellow needle-shaped crystals</td>
+                    <td>Stable from about 95.5°C to 119°C</td>
+                    <td>Mainly S₈ rings</td>
+                </tr>
+                <tr>
+                    <td>Plastic</td>
+                    <td>Dark, rubber-like solid</td>
+                    <td>Unstable at room temperature</td>
+                    <td>Long sulphur chains</td>
+                </tr>
+            </table>
+            <div class="note"><b>Important examination point:</b> Rhombic and monoclinic sulphur are crystalline
+                allotropes. Plastic sulphur is an amorphous, chain-like form.</div>
+
+            <h2>4. Extraction and preparation of sulphur</h2>
+            <h3>4.1 Frasch process (extraction from underground deposits)</h3>
+            <p>The Frasch process is a method formerly used extensively to extract underground native sulphur. It uses
+                superheated water and compressed air.</p>
+            <ol>
+                <li>A system of concentric pipes is lowered into the underground sulphur deposit.</li>
+                <li>Superheated water, at a temperature above sulphur's melting point, is pumped down the outer pipe to
+                    melt the sulphur underground.</li>
+                <li>Compressed air is forced down another pipe.</li>
+                <li>The air helps lift molten sulphur up through the central pipe to the surface.</li>
+                <li>The molten sulphur is collected and allowed to solidify.</li>
+            </ol>
+            <div class="note"><b>Why does the method work?</b> Sulphur melts at a much lower temperature than the
+                superheated water supplied. Once molten, it can be lifted to the surface by the compressed-air system.
+            </div>
+            <h3>4.2 Recovery from hydrogen sulphide in natural gas</h3>
+            <p>Modern sulphur production commonly involves recovering sulphur from hydrogen sulphide (H₂S) removed from
+                natural gas and petroleum-refining streams. The Claus process converts much of the H₂S into elemental
+                sulphur.</p>
+            <div class="formula">2H₂S + 3O₂ → 2SO₂ + 2H₂O<br>2H₂S + SO₂ → 3S + 2H₂O</div>
+            <h3>4.3 Laboratory preparation</h3>
+            <p>Elemental sulphur may be produced in a school laboratory by suitable reactions involving sulphur
+                compounds, for example by passing hydrogen sulphide into a solution containing sulphur dioxide under
+                controlled conditions. The reaction produces sulphur and water:</p>
+            <div class="formula">2H₂S + SO₂ → 3S + 2H₂O</div>
+            <div class="warning"><b>Safety:</b> Hydrogen sulphide is extremely poisonous and can be fatal. This reaction
+                must not be attempted outside a properly equipped laboratory with trained supervision and suitable gas
+                controls. Never deliberately smell a gas to identify it.</div>
+
+            <h2>5. Physical properties of sulphur</h2>
+            <ol>
+                <li>It is a yellow, brittle, non-metallic solid at room temperature.</li>
+                <li>It is tasteless and has no smell in its pure solid form.</li>
+                <li>It is insoluble in water.</li>
+                <li>It dissolves in carbon disulphide, a highly flammable and toxic solvent.</li>
+                <li>It is a poor conductor of heat and electricity.</li>
+                <li>It has a relatively low melting point compared with many metals.</li>
+                <li>It exists in different allotropes, including rhombic, monoclinic and plastic sulphur.</li>
+                <li>It burns in air with a blue flame, producing mainly sulphur dioxide.</li>
+            </ol>
+
+            <h2>6. Chemical properties of sulphur</h2>
+            <h3>6.1 Reaction with oxygen</h3>
+            <p>When sulphur is heated and ignited in air or oxygen, it burns with a blue flame to form sulphur dioxide.
+            </p>
+            <div class="formula">S(s) + O₂(g) → SO₂(g)</div>
+            <p>Under suitable conditions, further oxidation produces sulphur trioxide.</p>
+            <div class="formula">2SO₂(g) + O₂(g) ⇌ 2SO₃(g)</div>
+            <h3>6.2 Reaction with metals</h3>
+            <p>Sulphur reacts with many metals on heating to form metal sulphides.</p>
+            <div class="formula">Fe + S → FeS<br>2Na + S → Na₂S<br>Zn + S → ZnS</div>
+            <p>Iron and sulphur form black iron(II) sulphide when heated together.</p>
+            <h3>6.3 Reaction with hydrogen</h3>
+            <p>Hydrogen combines with sulphur at elevated temperature to form hydrogen sulphide.</p>
+            <div class="formula">H₂ + S → H₂S</div>
+            <h3>6.4 Reaction with carbon</h3>
+            <p>At high temperature, carbon can react with sulphur to form carbon disulphide.</p>
+            <div class="formula">C + 2S → CS₂</div>
+            <h3>6.5 Reaction with halogens</h3>
+            <p>Sulphur combines with some halogens to form covalent compounds. For example, chlorine reacts with sulphur
+                under suitable conditions to form sulphur chlorides.</p>
+            <div class="formula">2S + Cl₂ → S₂Cl₂</div>
+            <h3>6.6 Oxidation states</h3>
+            <p>Sulphur can show several oxidation states. In H₂S it is −2; in elemental sulphur it is 0; in SO₂ it is
+                +4; and in SO₃ and H₂SO₄ it is +6.</p>
+            <table>
+                <tr>
+                    <th>Compound</th>
+                    <th>Oxidation state of sulphur</th>
+                </tr>
+                <tr>
+                    <td>H₂S</td>
+                    <td>−2</td>
+                </tr>
+                <tr>
+                    <td>S₈</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>SO₂</td>
+                    <td>+4</td>
+                </tr>
+                <tr>
+                    <td>SO₃</td>
+                    <td>+6</td>
+                </tr>
+                <tr>
+                    <td>H₂SO₄</td>
+                    <td>+6</td>
+                </tr>
+            </table>
+
+            <h2>7. Uses of sulphur</h2>
+            <ul>
+                <li><b>Manufacture of sulphuric acid:</b> the largest and most important industrial use of sulphur.</li>
+                <li><b>Vulcanisation of rubber:</b> sulphur forms cross-links between rubber polymer chains, improving
+                    strength, elasticity and durability.</li>
+                <li><b>Fungicides:</b> used in some agricultural products to control fungal diseases.</li>
+                <li><b>Matches and fireworks:</b> used in some formulations, although modern products vary.</li>
+                <li><b>Medicinal preparations:</b> sulphur is used in certain topical skin preparations.</li>
+                <li><b>Industrial chemicals:</b> used in producing sulphur-containing compounds, dyes and other
+                    materials.</li>
+                <li><b>Soil treatment:</b> elemental sulphur can be used to lower the pH of some alkaline soils through
+                    microbial oxidation, depending on soil conditions.</li>
+            </ul>
+
+            <h2>8. Hydrogen sulphide (H₂S)</h2>
+            <p>Hydrogen sulphide is a covalent compound of hydrogen and sulphur. It is formed naturally during the
+                decomposition of organic matter containing sulphur and occurs in some natural gas and petroleum
+                deposits.</p>
+            <h3>8.1 Preparation</h3>
+            <p>In a traditional laboratory preparation, a metal sulphide such as iron(II) sulphide reacts with a dilute
+                acid to release hydrogen sulphide.</p>
+            <div class="formula">FeS + 2HCl → FeCl₂ + H₂S</div>
+            <p>This is a syllabus reaction only; H₂S must be generated only in a properly designed, ventilated
+                laboratory with suitable gas-handling and detection equipment.</p>
+            <h3>8.2 Physical properties</h3>
+            <ul>
+                <li>Colourless gas.</li>
+                <li>Heavier than air.</li>
+                <li>Soluble in water to some extent, forming a weakly acidic solution.</li>
+                <li>Pure gas is often described in textbooks as having a rotten-egg smell, but smell is not a safe
+                    detection method because exposure can rapidly impair the sense of smell.</li>
+                <li>Highly poisonous and flammable.</li>
+            </ul>
+            <h3>8.3 Chemical properties</h3>
+            <p><b>Weak acidity:</b> hydrogen sulphide dissolves in water to form a weak acid and ionises slightly.</p>
+            <div class="formula">H₂S(aq) ⇌ H⁺(aq) + HS⁻(aq)</div>
+            <p><b>Combustion:</b> with sufficient oxygen it burns to form sulphur dioxide and water.</p>
+            <div class="formula">2H₂S + 3O₂ → 2SO₂ + 2H₂O</div>
+            <p>With limited oxygen, sulphur may be formed instead:</p>
+            <div class="formula">2H₂S + O₂ → 2S + 2H₂O</div>
+            <p><b>Precipitation of metal sulphides:</b> H₂S can react with solutions containing certain metal ions to
+                form insoluble metal sulphides. For example:</p>
+            <div class="formula">Cu²⁺ + S²⁻ → CuS(s)</div>
+            <h3>8.4 Uses</h3>
+            <p>Hydrogen sulphide is used as an industrial chemical intermediate and in controlled analytical chemistry.
+                It is not a household gas and has very limited direct consumer use because of its toxicity.</p>
+            <div class="warning"><b>Serious hazard:</b> Hydrogen sulphide can cause sudden collapse and death. Do not
+                make it, collect it, smell it or conduct experiments with it outside specialist facilities.</div>
+
+            <h2>9. Sulphur dioxide (SO₂)</h2>
+            <p>Sulphur dioxide is an important oxide of sulphur. It is produced when sulphur burns in air and during the
+                roasting of many metal sulphide ores.</p>
+            <h3>9.1 Preparation</h3>
+            <p>Burning sulphur in oxygen:</p>
+            <div class="formula">S + O₂ → SO₂</div>
+            <p>Roasting a sulphide ore, for example zinc blende:</p>
+            <div class="formula">2ZnS + 3O₂ → 2ZnO + 2SO₂</div>
+            <h3>9.2 Physical properties</h3>
+            <ul>
+                <li>Colourless gas with a sharp, choking smell.</li>
+                <li>Denser than air.</li>
+                <li>Very soluble in water compared with oxygen.</li>
+                <li>Can be liquefied under suitable pressure and cooling.</li>
+                <li>Toxic and irritating to the respiratory system.</li>
+            </ul>
+            <h3>9.3 Chemical properties</h3>
+            <p><b>Acidic oxide:</b> it dissolves in water to form a solution commonly represented as sulphurous acid.
+            </p>
+            <div class="formula">SO₂ + H₂O ⇌ H₂SO₃</div>
+            <p><b>Reaction with alkalis:</b> it reacts with sodium hydroxide to form sodium sulphite or sodium
+                hydrogensulphite depending on the proportions.</p>
+            <div class="formula">SO₂ + 2NaOH → Na₂SO₃ + H₂O<br>SO₂ + NaOH → NaHSO₃</div>
+            <p><b>Oxidation:</b> it is oxidised to sulphur trioxide in the presence of oxygen and a suitable catalyst.
+            </p>
+            <div class="formula">2SO₂ + O₂ ⇌ 2SO₃</div>
+            <p><b>Reducing action:</b> sulphur dioxide can act as a reducing agent. For example, it decolourises
+                acidified potassium manganate(VII) solution under suitable conditions.</p>
+            <h3>9.4 Uses</h3>
+            <ul>
+                <li>Manufacture of sulphuric acid.</li>
+                <li>Production of sulphites and hydrogensulphites.</li>
+                <li>Bleaching delicate materials such as wool and silk under controlled conditions.</li>
+                <li>Food and wine preservation in regulated quantities and applications.</li>
+            </ul>
+            <div class="warning">Sulphur dioxide is a respiratory irritant and air pollutant. Industrial emissions
+                require control. It can aggravate asthma and contribute to acid deposition.</div>
+
+            <h2>10. Sulphur trioxide (SO₃)</h2>
+            <p>Sulphur trioxide is formed by the oxidation of sulphur dioxide. It is a key intermediate in the
+                manufacture of sulphuric acid.</p>
+            <h3>10.1 Preparation</h3>
+            <p>It is produced industrially by passing a mixture of sulphur dioxide and oxygen over a vanadium(V) oxide
+                catalyst at a suitable temperature, commonly around 450°C.</p>
+            <div class="formula">2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (V₂O₅ catalyst)</div>
+            <h3>10.2 Physical properties</h3>
+            <ul>
+                <li>Colourless substance; it may occur as a liquid or solid depending on temperature and form.</li>
+                <li>Reacts vigorously with water.</li>
+                <li>Fumes in moist air because it reacts with water vapour.</li>
+            </ul>
+            <h3>10.3 Chemical properties</h3>
+            <p>SO₃ is an acidic oxide. It reacts with water to form sulphuric acid, but the reaction is highly
+                exothermic and direct absorption in industrial manufacture is avoided because it can form a
+                difficult-to-condense acid mist.</p>
+            <div class="formula">SO₃ + H₂O → H₂SO₄</div>
+            <p>It reacts with bases and basic oxides to form sulphates.</p>
+            <div class="formula">SO₃ + 2NaOH → Na₂SO₄ + H₂O</div>
+            <h3>10.4 Uses</h3>
+            <p>Its major use is in the manufacture of sulphuric acid and in specialised sulphonation processes used to
+                produce detergents and other chemicals.</p>
+
+            <h2>11. Sulphurous acid (H₂SO₃)</h2>
+            <p>Sulphurous acid is the weak acidic solution associated with dissolving sulphur dioxide in water. It is
+                not usually isolated as a stable pure substance under ordinary conditions.</p>
+            <div class="formula">SO₂ + H₂O ⇌ H₂SO₃</div>
+            <h3>Properties</h3>
+            <ul>
+                <li>Weak acid; ionises only partially in water.</li>
+                <li>Forms sulphites and hydrogensulphites with bases.</li>
+                <li>Can act as a reducing agent.</li>
+                <li>Its solutions can release sulphur dioxide.</li>
+            </ul>
+            <div class="formula">H₂SO₃ + 2NaOH → Na₂SO₃ + 2H₂O<br>H₂SO₃ + NaOH → NaHSO₃ + H₂O</div>
+            <h3>Uses</h3>
+            <p>Sulphurous acid solutions and sulphites are used in certain bleaching, preservation and chemical
+                processes, subject to safety and food regulations.</p>
+
+            <h2>12. Sulphuric acid (H₂SO₄)</h2>
+            <p>Sulphuric acid is a strong mineral acid and one of the most widely manufactured industrial chemicals. It
+                is essential in fertiliser production, petroleum refining, metal processing and chemical manufacture.
+            </p>
+            <h3>12.1 Industrial preparation: Contact process</h3>
+            <p>The Contact process is the principal industrial method for manufacturing sulphuric acid. It involves four
+                major stages.</p>
+            <ol>
+                <li><b>Production of sulphur dioxide:</b> burn sulphur in dry air or roast suitable metal sulphide ores.
+                </li>
+                <li><b>Purification and drying:</b> remove dust and impurities that could poison the catalyst, then dry
+                    the gas mixture.</li>
+                <li><b>Catalytic oxidation:</b> pass SO₂ and excess air over vanadium(V) oxide catalyst at about 450°C
+                    and suitable pressure to form SO₃.</li>
+                <li><b>Absorption and dilution:</b> absorb SO₃ in concentrated sulphuric acid to form oleum; carefully
+                    dilute oleum with water to obtain the required sulphuric acid concentration.</li>
+            </ol>
+            <div class="formula">Stage 1: S + O₂ → SO₂<br>Stage 2: 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅, about 450°C)<br>Stage 3: SO₃
+                + H₂SO₄ → H₂S₂O₇ (oleum)<br>Stage 4: H₂S₂O₇ + H₂O → 2H₂SO₄</div>
+            <div class="note"><b>Why is SO₃ not absorbed directly in water?</b> The reaction is highly exothermic and
+                produces a fine mist of sulphuric acid that is difficult to condense. Absorbing SO₃ in concentrated acid
+                to form oleum is more efficient.</div>
+            <h3>12.2 Physical properties</h3>
+            <ul>
+                <li>Pure sulphuric acid is a colourless, dense, oily liquid.</li>
+                <li>It is miscible with water and releases a large amount of heat when mixed with it.</li>
+                <li>It is non-volatile compared with many common acids.</li>
+                <li>Concentrated acid is highly corrosive and causes severe burns.</li>
+            </ul>
+            <h3>12.3 Chemical properties</h3>
+            <p><b>Acidic behaviour:</b> dilute sulphuric acid reacts with active metals, bases, basic oxides and
+                carbonates.</p>
+            <div class="formula">Zn + H₂SO₄(dil.) → ZnSO₄ + H₂<br>CuO + H₂SO₄ → CuSO₄ + H₂O<br>2NaOH + H₂SO₄ → Na₂SO₄ +
+                2H₂O<br>CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O</div>
+            <p><b>Reaction with metals:</b> dilute acid reacts with metals above hydrogen in the reactivity series to
+                release hydrogen. Copper does not react with dilute sulphuric acid under ordinary conditions.</p>
+            <p><b>Oxidising action of concentrated acid:</b> hot concentrated sulphuric acid acts as an oxidising agent.
+                For example, it oxidises copper to copper(II) sulphate while being reduced to sulphur dioxide.</p>
+            <div class="formula">Cu + 2H₂SO₄(conc.) → CuSO₄ + SO₂ + 2H₂O</div>
+            <p><b>Dehydrating action:</b> concentrated sulphuric acid removes water from some substances. It chars sugar
+                by removing hydrogen and oxygen from the carbohydrate, leaving carbon-rich material. This is a hazardous
+                demonstration and should not be attempted without specialist supervision.</p>
+            <h3>12.4 Uses of sulphuric acid</h3>
+            <ul>
+                <li>Manufacture of fertilisers such as ammonium sulphate and superphosphate.</li>
+                <li>Electrolyte in lead-acid car batteries.</li>
+                <li>Petroleum refining and chemical manufacture.</li>
+                <li>Cleaning and pickling of metals before processing.</li>
+                <li>Manufacture of detergents, dyes, pigments and explosives in controlled industries.</li>
+                <li>Production of many sulphate salts.</li>
+            </ul>
+            <div class="warning"><b>Safety rule for dilution:</b> always add acid slowly to water while stirring and
+                cooling. Never pour water into concentrated sulphuric acid; the heat released can cause dangerous
+                splashing. Concentrated acid must be handled only by trained people using appropriate protective
+                equipment.</div>
+
+            <h2>13. Sulphides, sulphites and sulphates</h2>
+            <h3>13.1 Sulphides</h3>
+            <p>Sulphides contain the sulphide ion, S²⁻, in many ionic compounds. Examples include sodium sulphide
+                (Na₂S), iron(II) sulphide (FeS), zinc sulphide (ZnS) and copper(II) sulphide (CuS).</p>
+            <p>Many metal sulphides are insoluble and have characteristic colours. For example, CuS is black and ZnS is
+                white. Sulphides react with dilute acids to release hydrogen sulphide gas.</p>
+            <div class="formula">FeS + 2HCl → FeCl₂ + H₂S</div>
+            <h3>13.2 Sulphites</h3>
+            <p>Sulphites contain the sulphite ion, SO₃²⁻. Examples are sodium sulphite (Na₂SO₃) and calcium sulphite
+                (CaSO₃). Sulphites react with acids to release sulphur dioxide.</p>
+            <div class="formula">Na₂SO₃ + 2HCl → 2NaCl + H₂O + SO₂</div>
+            <h3>13.3 Sulphates</h3>
+            <p>Sulphates contain the sulphate ion, SO₄²⁻. Examples include sodium sulphate (Na₂SO₄), copper(II) sulphate
+                (CuSO₄), calcium sulphate (CaSO₄) and barium sulphate (BaSO₄).</p>
+            <h4>Test for sulphate ions</h4>
+            <p>Acidify the sample with dilute hydrochloric acid, then add barium chloride solution. A white precipitate
+                of barium sulphate indicates sulphate ions.</p>
+            <div class="formula">Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)</div>
+            <p>Acidification helps prevent interference from carbonate and sulphite ions. Barium compounds are toxic, so
+                the test must be carried out with proper laboratory precautions.</p>
+            <h3>13.4 Important sulphate compounds</h3>
+            <table>
+                <tr>
+                    <th>Compound</th>
+                    <th>Formula</th>
+                    <th>Properties and uses</th>
+                </tr>
+                <tr>
+                    <td>Copper(II) sulphate pentahydrate</td>
+                    <td>CuSO₄·5H₂O</td>
+                    <td>Blue crystals; used in laboratories and some agricultural treatments.</td>
+                </tr>
+                <tr>
+                    <td>Anhydrous copper(II) sulphate</td>
+                    <td>CuSO₄</td>
+                    <td>White powder; turns blue when hydrated; used to test for water.</td>
+                </tr>
+                <tr>
+                    <td>Calcium sulphate dihydrate (gypsum)</td>
+                    <td>CaSO₄·2H₂O</td>
+                    <td>Used in plaster and cement manufacture.</td>
+                </tr>
+                <tr>
+                    <td>Barium sulphate</td>
+                    <td>BaSO₄</td>
+                    <td>White, very insoluble solid; used as a radiographic contrast material under medical supervision.
+                    </td>
+                </tr>
+                <tr>
+                    <td>Magnesium sulphate heptahydrate</td>
+                    <td>MgSO₄·7H₂O</td>
+                    <td>Epsom salt; used in some medical, agricultural and laboratory applications.</td>
+                </tr>
+                <tr>
+                    <td>Ammonium sulphate</td>
+                    <td>(NH₄)₂SO₄</td>
+                    <td>Soluble salt used as a nitrogen- and sulphur-containing fertiliser.</td>
+                </tr>
+            </table>
+
+            <h2>14. Sulphur and environmental effects</h2>
+            <h3>14.1 Acid rain</h3>
+            <p>Acid rain is precipitation that has become more acidic than normal because of acidic substances in the
+                atmosphere. Sulphur dioxide released from power stations, industries and burning sulphur-containing
+                fuels can be oxidised to sulphur trioxide and form sulphuric acid in atmospheric moisture.</p>
+            <div class="formula">2SO₂ + O₂ → 2SO₃<br>SO₃ + H₂O → H₂SO₄</div>
+            <p><b>Effects include:</b></p>
+            <ul>
+                <li>Acidification of lakes and streams, which can harm aquatic organisms.</li>
+                <li>Damage to forests and crops through soil and leaf effects.</li>
+                <li>Leaching of important nutrients from soil.</li>
+                <li>Corrosion of metals and deterioration of limestone and marble buildings.</li>
+            </ul>
+            <h3>14.2 Prevention and control</h3>
+            <ul>
+                <li>Use low-sulphur fuels where practical.</li>
+                <li>Remove sulphur from fuels before combustion.</li>
+                <li>Install flue-gas desulphurisation systems (scrubbers) in industrial plants.</li>
+                <li>Improve energy efficiency and use cleaner energy sources.</li>
+                <li>Enforce emission standards and monitor industrial emissions.</li>
+            </ul>
+            <h3>14.3 Sulphur cycle</h3>
+            <p>The sulphur cycle describes the movement of sulphur through rocks, soil, water, air and living organisms.
+                Weathering releases sulphate ions into soil and water; plants absorb sulphates; animals obtain sulphur
+                by feeding; decomposition returns sulphur compounds to the environment. Volcanic activity and human
+                combustion release sulphur gases into the atmosphere.</p>
+
+            <h2>15. Worked examples and equations</h2>
+            <div class="example"><b>Example 1: Calculate the relative molecular mass of sulphur dioxide,
+                    SO₂.</b><br>Ar(S) = 32; Ar(O) = 16.<br>Mr(SO₂) = 32 + (2 × 16) = <b>64</b>.</div>
+            <div class="example"><b>Example 2: Calculate the relative molecular mass of sulphuric acid,
+                    H₂SO₄.</b><br>Ar(H) = 1; Ar(S) = 32; Ar(O) = 16.<br>Mr(H₂SO₄) = (2 × 1) + 32 + (4 × 16) = 2 + 32 +
+                64 = <b>98</b>.</div>
+            <div class="example"><b>Example 3: How many moles are present in 196 g of sulphuric acid?</b><br>Molar mass
+                of H₂SO₄ = 98 g mol⁻¹.<br>Number of moles = mass ÷ molar mass = 196 ÷ 98 = <b>2 mol</b>.</div>
+            <div class="example"><b>Example 4: What mass of sulphur dioxide is formed when 32 g of sulphur burns
+                    completely in oxygen?</b><br>S + O₂ → SO₂. One mole of S (32 g) forms one mole of SO₂ (64 g).
+                Therefore, 32 g of sulphur forms <b>64 g of SO₂</b>, assuming complete reaction.</div>
+            <div class="example"><b>Example 5: Find the mass of sulphuric acid formed from 1 mole of sulphur
+                    trioxide.</b><br>SO₃ + H₂O → H₂SO₄. The mole ratio is 1:1. One mole of H₂SO₄ has a mass of 98 g.
+                Therefore, the theoretical mass is <b>98 g</b>.</div>
+
+            <h2>16. Summary of key facts</h2>
+            <ul>
+                <li>Sulphur is a yellow non-metal, symbol S, atomic number 16 and relative atomic mass about 32.</li>
+                <li>It occurs naturally in free deposits and in sulphide and sulphate minerals.</li>
+                <li>Its main allotropes are rhombic, monoclinic and plastic sulphur.</li>
+                <li>Native sulphur was extracted by the Frasch process; sulphur is also recovered from H₂S in natural
+                    gas and refinery streams.</li>
+                <li>Sulphur burns in oxygen to form SO₂ and reacts with metals to form sulphides.</li>
+                <li>Important compounds include H₂S, SO₂, SO₃, H₂SO₃ and H₂SO₄.</li>
+                <li>The Contact process is the major industrial method for producing sulphuric acid.</li>
+                <li>Sulphate ions are tested using acidified barium chloride solution, giving a white BaSO₄ precipitate.
+                </li>
+                <li>SO₂ emissions can contribute to acid rain and respiratory problems.</li>
+            </ul>
+
+            <h2>17. Revision questions</h2>
+            <div class="q"><b>1.</b> State the symbol, atomic number, group and electronic configuration of sulphur.
+            </div>
+            <div class="q"><b>2.</b> Mention four natural occurrences of sulphur.</div>
+            <div class="q"><b>3.</b> What is allotropy? Name and describe the three common allotropes of sulphur.</div>
+            <div class="q"><b>4.</b> Explain the Frasch process of extracting sulphur.</div>
+            <div class="q"><b>5.</b> State six physical properties of sulphur.</div>
+            <div class="q"><b>6.</b> Write balanced equations for the reactions of sulphur with oxygen, iron and
+                hydrogen.</div>
+            <div class="q"><b>7.</b> State five uses of sulphur.</div>
+            <div class="q"><b>8.</b> Describe the preparation, physical properties and chemical properties of hydrogen
+                sulphide.</div>
+            <div class="q"><b>9.</b> State the preparation, properties and uses of sulphur dioxide.</div>
+            <div class="q"><b>10.</b> Explain how sulphur trioxide is produced from sulphur dioxide.</div>
+            <div class="q"><b>11.</b> Describe the Contact process, stating the conditions and equations involved.</div>
+            <div class="q"><b>12.</b> State four physical properties and four chemical properties of sulphuric acid.
+            </div>
+            <div class="q"><b>13.</b> Explain why concentrated sulphuric acid is added to water and not water to acid.
+            </div>
+            <div class="q"><b>14.</b> Distinguish between sulphides, sulphites and sulphates, giving examples.</div>
+            <div class="q"><b>15.</b> Describe the chemical test for sulphate ions.</div>
+            <div class="q"><b>16.</b> Explain how sulphur dioxide contributes to acid rain and state four effects.</div>
+            <div class="q"><b>17.</b> Calculate the relative molecular masses of H₂S, SO₂, SO₃ and H₂SO₄. (H = 1, S =
+                32, O = 16.)</div>
+            <div class="q"><b>18.</b> Calculate the number of moles in 49 g of H₂SO₄.</div>
+
+            <h2>18. Answers to revision questions</h2>
+            <ol>
+                <li class="answer">Symbol S; atomic number 16; Group 16; electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁴
+                    (shells 2,8,6).</li>
+                <li class="answer">Volcanic regions, underground native deposits, sulphide ores, sulphate minerals,
+                    fossil fuels and living organisms.</li>
+                <li class="answer">Allotropy is the existence of an element in different structural forms in the same
+                    physical state. Rhombic sulphur is yellow and stable at room temperature; monoclinic sulphur forms
+                    yellow needles and is stable above about 95.5°C up to its melting point; plastic sulphur is a dark,
+                    elastic, unstable chain-like form.</li>
+                <li class="answer">Superheated water melts underground sulphur; compressed air helps force the molten
+                    sulphur up through a pipe to the surface, where it is collected.</li>
+                <li class="answer">Yellow, brittle, solid, insoluble in water, soluble in carbon disulphide, poor
+                    conductor of heat and electricity, and has several allotropes.</li>
+                <li class="answer">S + O₂ → SO₂; Fe + S → FeS; H₂ + S → H₂S.</li>
+                <li class="answer">Sulphuric acid manufacture, rubber vulcanisation, fungicides, matches, some medicinal
+                    preparations, and manufacture of industrial chemicals.</li>
+                <li class="answer">A laboratory syllabus equation is FeS + 2HCl → FeCl₂ + H₂S. H₂S is a colourless,
+                    poisonous, flammable gas, heavier than air, slightly soluble in water and weakly acidic. It burns in
+                    oxygen to form SO₂ and water. Its generation is hazardous and restricted to specialist supervised
+                    facilities.</li>
+                <li class="answer">Sulphur burns in oxygen: S + O₂ → SO₂. SO₂ is a colourless, choking, toxic gas,
+                    soluble in water and an acidic oxide. It forms sulphites with alkalis, is oxidised to SO₃ and is
+                    used in sulphuric acid manufacture and controlled bleaching/preservation processes.</li>
+                <li class="answer">Oxidise SO₂ with oxygen over vanadium(V) oxide catalyst at about 450°C: 2SO₂ + O₂ ⇌
+                    2SO₃.</li>
+                <li class="answer">Burn sulphur or roast sulphide ore to make SO₂; purify and dry the gas; oxidise it
+                    over V₂O₅ at about 450°C; absorb SO₃ in concentrated H₂SO₄ to form oleum; dilute oleum carefully
+                    with water.</li>
+                <li class="answer">It is colourless, dense, oily, miscible with water and corrosive. It neutralises
+                    bases, reacts with basic oxides and carbonates, reacts with active metals when dilute, and hot
+                    concentrated acid acts as an oxidising and dehydrating agent.</li>
+                <li class="answer">Mixing releases much heat. Adding water to acid can cause sudden boiling and acid to
+                    splash. Adding acid slowly to water allows heat to disperse more safely.</li>
+                <li class="answer">Sulphides contain S²⁻ (e.g. FeS); sulphites contain SO₃²⁻ (e.g. Na₂SO₃); sulphates
+                    contain SO₄²⁻ (e.g. CuSO₄).</li>
+                <li class="answer">Acidify the sample with dilute HCl, then add BaCl₂ solution. A white precipitate of
+                    BaSO₄ indicates sulphate ions.</li>
+                <li class="answer">SO₂ is oxidised in the atmosphere and forms sulphuric acid in water droplets. Acid
+                    rain acidifies water, harms aquatic life and forests, removes soil nutrients and corrodes buildings.
+                </li>
+                <li class="answer">Mr(H₂S) = 2 + 32 = 34; Mr(SO₂) = 32 + 32 = 64; Mr(SO₃) = 32 + 48 = 80; Mr(H₂SO₄) = 2
+                    + 32 + 64 = 98.</li>
+                <li class="answer">Moles = mass ÷ molar mass = 49 ÷ 98 = 0.5 mol.</li>
+            </ol>
+            <footer><b>End of lesson note.</b> Chemical preparations and reactions are presented for syllabus learning.
+                Hydrogen sulphide, sulphur dioxide, concentrated acids, flammable solvents and high-temperature
+                procedures are hazardous and must only be handled in properly equipped laboratories by trained
+                personnel.</footer>
+        </article>
+    </main>
+</body>
+
+</html>

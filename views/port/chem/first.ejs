@@ -1,0 +1,1635 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SS3 Chemistry — Matter, Atomic Structure, Chemical Bonding and Gas Laws</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f3f6fb;
+            color: #172033;
+            font: 16px/1.72 system-ui, Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102a56, #175cd3);
+            color: #fff;
+            padding: 38px 20px
+        }
+
+        header>div,
+        main {
+            max-width: 1000px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            line-height: 1.15;
+            margin: 0 0 10px
+        }
+
+        header p {
+            margin: 0;
+            color: #e5edff
+        }
+
+        main {
+            padding: 20px 14px 55px
+        }
+
+        .toc,
+        section {
+            background: #fff;
+            border: 1px solid #dce3ee;
+            border-radius: 14px;
+            padding: 20px;
+            margin: 18px 0
+        }
+
+        h2 {
+            color: #123b78;
+            border-bottom: 2px solid #e7efff;
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: #174ea6;
+            margin: 22px 0 7px
+        }
+
+        h4 {
+            color: #344b70;
+            margin: 16px 0 5px
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: .94rem
+        }
+
+        td,
+        th {
+            border: 1px solid #dce3ee;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3ff
+        }
+
+        .eq,
+        .formula {
+            display: block;
+            background: #edf4ff;
+            padding: 10px 13px;
+            border-left: 4px solid #155eef;
+            border-radius: 6px;
+            margin: 10px 0;
+            overflow-wrap: anywhere
+        }
+
+        .example {
+            background: #effbf4;
+            border-left: 4px solid #16a36a;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        .note {
+            background: #fff8e8;
+            border-left: 4px solid #e5a000;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        .toc a {
+            color: #174ea6;
+            text-decoration: none
+        }
+
+        .toc ul {
+            columns: 2;
+            padding-left: 22px
+        }
+
+        .small {
+            color: #596579;
+            font-size: .9rem
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        .diagram {
+            max-width: 100%;
+            height: auto;
+            background: #f8fbff;
+            border: 1px solid #dce3ee;
+            border-radius: 9px;
+            margin: 12px 0;
+            padding: 8px
+        }
+
+        code {
+            background: #f0f2f5;
+            padding: 2px 5px;
+            border-radius: 4px
+        }
+
+        @media(max-width:620px) {
+
+            section,
+            .toc {
+                padding: 15px
+            }
+
+            .toc ul {
+                columns: 1
+            }
+
+            table {
+                font-size: .83rem
+            }
+
+            td,
+            th {
+                padding: 6px
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            section {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Matter, Atomic Structure, Chemical Bonding and Gas Laws</h1>
+            <p>Comprehensive SS3 Chemistry study note with definitions, classifications, laws, diagrams, equations,
+                worked examples, practical applications and revision questions.</p>
+        </div>
+    </header>
+    <main>
+        <nav class="toc"><b>Contents</b>
+            <ul>
+                <li><a href="#matter">1. Matter and its nature</a></li>
+                <li><a href="#particles">2. Particles, atoms, molecules and ions</a></li>
+                <li><a href="#elements">3. Elements, compounds and mixtures</a></li>
+                <li><a href="#separation">4. Separation techniques</a></li>
+                <li><a href="#symbols">5. Symbols, formulae and equations</a></li>
+                <li><a href="#quantities">6. Particle size, mass and quantity</a></li>
+                <li><a href="#mole">7. Relative masses, mole and molar mass</a></li>
+                <li><a href="#laws">8. Laws of chemical combination</a></li>
+                <li><a href="#valency">9. Valency and writing formulae</a></li>
+                <li><a href="#dalton">10. Dalton's atomic theory</a></li>
+                <li><a href="#structure">11. Atomic structure and discoveries</a></li>
+                <li><a href="#models">12. Atomic models</a></li>
+                <li><a href="#numbers">13. Atomic number, mass number and isotopes</a></li>
+                <li><a href="#quantum">14. Quantum numbers and orbitals</a></li>
+                <li><a href="#config">15. Electronic configuration</a></li>
+                <li><a href="#periodic">16. Periodic table and trends</a></li>
+                <li><a href="#bonding">17. Chemical bonding</a></li>
+                <li><a href="#states">18. States of matter and changes of state</a></li>
+                <li><a href="#kinetic">19. Kinetic theory of gases</a></li>
+                <li><a href="#gaslaws">20. Gas laws</a></li>
+                <li><a href="#daltonlaw">21. Dalton's law of partial pressure</a></li>
+                <li><a href="#ideal">22. Ideal gas equation</a></li>
+                <li><a href="#avogadro">23. Avogadro's law and molar volume</a></li>
+                <li><a href="#gay">24. Gay-Lussac's law</a></li>
+                <li><a href="#vapour">25. Relative vapour density</a></li>
+                <li><a href="#graham">26. Graham's law of diffusion</a></li>
+                <li><a href="#revision">27. Revision questions and answers</a></li>
+            </ul>
+        </nav>
+
+        <section id="matter">
+            <h2>1. Matter and its nature</h2>
+            <p><b>Matter</b> is anything that has mass and occupies space. Air, water, stones, wood, metals and living
+                organisms are matter. Light, heat and sound are forms of energy, not matter.</p>
+            <h3>Physical properties of matter</h3>
+            <p>Physical properties can be observed or measured without changing a substance into a different substance.
+                Examples include colour, density, melting point, boiling point, hardness, electrical conductivity,
+                solubility and state.</p>
+            <h3>Chemical properties of matter</h3>
+            <p>Chemical properties describe how a substance reacts to form new substances. Examples include
+                flammability, rusting, reaction with acids, oxidation and decomposition.</p>
+            <h3>Physical change</h3>
+            <p>A physical change alters the form, size or state of a substance without producing a new substance. It is
+                often reversible, although reversibility is not the definition.</p>
+            <ul>
+                <li>Melting ice into water.</li>
+                <li>Boiling water into steam.</li>
+                <li>Dissolving sugar in water (sugar can be recovered by evaporation).</li>
+                <li>Cutting paper, breaking glass or crushing a can.</li>
+            </ul>
+            <h3>Chemical change</h3>
+            <p>A chemical change produces one or more new substances with different chemical properties. It is often
+                difficult to reverse by simple physical means.</p>
+            <ul>
+                <li>Burning magnesium to form magnesium oxide.</li>
+                <li>Rusting of iron.</li>
+                <li>Souring of milk and digestion of food.</li>
+                <li>Reaction of an acid with a metal to produce hydrogen gas.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Physical change</th>
+                    <th>Chemical change</th>
+                </tr>
+                <tr>
+                    <td>No new substance is formed.</td>
+                    <td>New substance(s) are formed.</td>
+                </tr>
+                <tr>
+                    <td>Usually involves change of state, shape or size.</td>
+                    <td>Involves rearrangement of atoms and chemical bonds.</td>
+                </tr>
+                <tr>
+                    <td>Often easier to reverse.</td>
+                    <td>Often difficult to reverse by simple means.</td>
+                </tr>
+                <tr>
+                    <td>Example: melting wax.</td>
+                    <td>Example: burning wax vapour.</td>
+                </tr>
+            </table>
+            <h3>Particle nature of matter</h3>
+            <p>Matter is made of extremely tiny particles (atoms, molecules or ions). These particles are in constant
+                motion, have spaces between them, attract one another, and move faster on average when temperature
+                rises.</p>
+        </section>
+
+        <section id="particles">
+            <h2>2. Particles, atoms, molecules and ions</h2>
+            <h3>Atom</h3>
+            <p>An atom is the smallest particle of an element that retains the chemical identity of that element. It
+                consists of a tiny nucleus containing protons and usually neutrons, surrounded by electrons.</p>
+            <h3>Molecule</h3>
+            <p>A molecule is a group of two or more atoms chemically bonded together and acting as a single unit.
+                Molecules may contain atoms of the same element or different elements.</p>
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Molecules of elements</td>
+                    <td>H₂, O₂, N₂, Cl₂, O₃, P₄, S₈</td>
+                </tr>
+                <tr>
+                    <td>Molecules of compounds</td>
+                    <td>H₂O, CO₂, NH₃, CH₄</td>
+                </tr>
+            </table>
+            <h3>Ion</h3>
+            <p>An ion is an atom or group of atoms with an electrical charge because it has lost or gained electrons.
+            </p>
+            <ul>
+                <li><b>Cation:</b> positively charged ion formed by loss of electrons, e.g. Na⁺, Ca²⁺, NH₄⁺.</li>
+                <li><b>Anion:</b> negatively charged ion formed by gain of electrons, e.g. Cl⁻, O²⁻, SO₄²⁻.</li>
+                <li><b>Monatomic ion:</b> one atom carrying a charge, e.g. Mg²⁺.</li>
+                <li><b>Polyatomic ion:</b> group of bonded atoms carrying a charge, e.g. NO₃⁻, CO₃²⁻.</li>
+            </ul>
+            <div class="example"><b>Example:</b> A sodium atom has 11 protons and 11 electrons. When it loses one
+                electron, it has 11 protons and 10 electrons, so its charge is +1: Na → Na⁺ + e⁻.</div>
+            <h3>Particle diagrams</h3><svg class="diagram" viewBox="0 0 720 190" role="img"
+                aria-label="Schematic particles in solid, liquid and gas">
+                <g fill="#2e90fa">
+                    <circle cx="55" cy="62" r="9" />
+                    <circle cx="80" cy="62" r="9" />
+                    <circle cx="105" cy="62" r="9" />
+                    <circle cx="55" cy="87" r="9" />
+                    <circle cx="80" cy="87" r="9" />
+                    <circle cx="105" cy="87" r="9" />
+                    <circle cx="55" cy="112" r="9" />
+                    <circle cx="80" cy="112" r="9" />
+                    <circle cx="105" cy="112" r="9" />
+                    <circle cx="275" cy="66" r="9" />
+                    <circle cx="299" cy="60" r="9" />
+                    <circle cx="325" cy="78" r="9" />
+                    <circle cx="270" cy="95" r="9" />
+                    <circle cx="303" cy="103" r="9" />
+                    <circle cx="332" cy="113" r="9" />
+                    <circle cx="495" cy="40" r="9" />
+                    <circle cx="625" cy="58" r="9" />
+                    <circle cx="552" cy="115" r="9" />
+                    <circle cx="675" cy="137" r="9" />
+                </g>
+                <g fill="#172033" font-size="18" text-anchor="middle"><text x="80" y="160">Solid</text><text x="300"
+                        y="160">Liquid</text><text x="585" y="160">Gas</text></g>
+                <g stroke="#98a2b3" fill="none">
+                    <rect x="25" y="25" width="110" height="105" rx="8" />
+                    <rect x="245" y="25" width="110" height="105" rx="8" />
+                    <rect x="465" y="25" width="220" height="105" rx="8" />
+                </g>
+            </svg>
+            <p class="small">Schematic only: solid particles are closely packed in an orderly arrangement; liquid
+                particles are close but irregular; gas particles are far apart.</p>
+        </section>
+
+        <section id="elements">
+            <h2>3. Elements, compounds and mixtures</h2>
+            <h3>Element</h3>
+            <p>An element is a pure substance made of only one type of atom and cannot be broken down into simpler
+                substances by ordinary chemical methods. Examples: iron (Fe), oxygen (O₂), copper (Cu), sulphur (S₈).
+            </p>
+            <h3>Compound</h3>
+            <p>A compound is a pure substance formed when two or more different elements chemically combine in a fixed
+                proportion by mass. Its properties differ from those of its constituent elements. Examples: water (H₂O),
+                sodium chloride (NaCl), carbon dioxide (CO₂).</p>
+            <h3>Mixture</h3>
+            <p>A mixture contains two or more substances physically combined in any proportion. Its components retain
+                many of their individual properties and can usually be separated by physical methods. Examples: air,
+                seawater, soil, crude oil and brass.</p>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Element</th>
+                    <th>Compound</th>
+                    <th>Mixture</th>
+                </tr>
+                <tr>
+                    <td>Composition</td>
+                    <td>One type of atom</td>
+                    <td>Different elements in fixed ratio</td>
+                    <td>Variable ratio</td>
+                </tr>
+                <tr>
+                    <td>Combination</td>
+                    <td>Not a combination of different elements</td>
+                    <td>Chemical combination</td>
+                    <td>Physical combination</td>
+                </tr>
+                <tr>
+                    <td>Separation</td>
+                    <td>Cannot be chemically decomposed by ordinary means</td>
+                    <td>By chemical methods</td>
+                    <td>Usually physical methods</td>
+                </tr>
+                <tr>
+                    <td>Properties</td>
+                    <td>Characteristic properties</td>
+                    <td>Different from constituent elements</td>
+                    <td>Components retain their properties</td>
+                </tr>
+                <tr>
+                    <td>Example</td>
+                    <td>Cu</td>
+                    <td>H₂O</td>
+                    <td>Salt water</td>
+                </tr>
+            </table>
+            <h3>Homogeneous and heterogeneous mixtures</h3>
+            <p>A homogeneous mixture has uniform composition throughout, e.g. salt solution and air. A heterogeneous
+                mixture is not uniform throughout, e.g. sand in water and granite.</p>
+        </section>
+
+        <section id="separation">
+            <h2>4. Separation techniques</h2>
+            <p>Separation techniques use differences in physical properties such as particle size, density, solubility,
+                boiling point, magnetism or affinity for a surface.</p>
+            <table>
+                <tr>
+                    <th>Technique</th>
+                    <th>Principle / use</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Hand picking</td>
+                    <td>Visible differences in size/appearance</td>
+                    <td>Removing stones from beans</td>
+                </tr>
+                <tr>
+                    <td>Sieving</td>
+                    <td>Different particle sizes</td>
+                    <td>Sand from gravel; flour from bran</td>
+                </tr>
+                <tr>
+                    <td>Magnetic separation</td>
+                    <td>One component is magnetic</td>
+                    <td>Iron filings from sulphur</td>
+                </tr>
+                <tr>
+                    <td>Sedimentation and decantation</td>
+                    <td>Dense insoluble solid settles; liquid is poured off</td>
+                    <td>Mud from water</td>
+                </tr>
+                <tr>
+                    <td>Filtration</td>
+                    <td>Insoluble solid trapped by porous filter</td>
+                    <td>Sand from water</td>
+                </tr>
+                <tr>
+                    <td>Centrifugation</td>
+                    <td>Rapid spinning separates by density</td>
+                    <td>Separating blood components; cream from milk</td>
+                </tr>
+                <tr>
+                    <td>Evaporation to dryness</td>
+                    <td>Solvent is vaporised to recover dissolved solid</td>
+                    <td>Salt from salt solution</td>
+                </tr>
+                <tr>
+                    <td>Crystallisation</td>
+                    <td>Form crystals from concentrated solution as it cools/evaporates</td>
+                    <td>Purifying copper(II) sulphate</td>
+                </tr>
+                <tr>
+                    <td>Simple distillation</td>
+                    <td>Boil and condense; recover solvent or separate liquids with widely different boiling points</td>
+                    <td>Pure water from salt solution</td>
+                </tr>
+                <tr>
+                    <td>Fractional distillation</td>
+                    <td>Repeated vaporisation/condensation in fractionating column; close boiling points</td>
+                    <td>Crude oil fractions; liquid air</td>
+                </tr>
+                <tr>
+                    <td>Separating funnel</td>
+                    <td>Immiscible liquids form layers by density</td>
+                    <td>Oil and water</td>
+                </tr>
+                <tr>
+                    <td>Sublimation</td>
+                    <td>One solid changes directly to gas on heating</td>
+                    <td>Ammonium chloride from sand</td>
+                </tr>
+                <tr>
+                    <td>Chromatography</td>
+                    <td>Different distribution/affinity between mobile and stationary phases</td>
+                    <td>Separating ink dyes or plant pigments</td>
+                </tr>
+            </table>
+            <h3>Chromatography and Rf value</h3>
+            <p>In paper chromatography, solvent is the mobile phase and paper is the stationary phase. A solvent carries
+                substances at different rates. Draw the baseline in pencil, keep it above the solvent level, allow the
+                solvent to rise, mark the solvent front and measure distances.</p>
+            <div class="formula">Rf = distance travelled by substance ÷ distance travelled by solvent front</div>
+            <div class="example">If a dye moves 3.0 cm and the solvent front moves 6.0 cm, Rf = 3.0/6.0 = <b>0.50</b>.
+                Rf has no unit and is normally between 0 and 1.</div>
+            <h3>Choosing a method</h3>
+            <ul>
+                <li>Sand + water: filtration.</li>
+                <li>Salt + water: evaporation or crystallisation; distillation if water is also required.</li>
+                <li>Oil + water: separating funnel.</li>
+                <li>Ethanol + water: fractional distillation.</li>
+                <li>Iron + sulphur: magnet, if iron remains magnetic.</li>
+                <li>Coloured dyes: chromatography.</li>
+            </ul>
+        </section>
+
+        <section id="symbols">
+            <h2>5. Symbols of elements, formulae and chemical equations</h2>
+            <h3>Symbols</h3>
+            <p>An element symbol is a one- or two-letter abbreviation; the first letter is capital and the second, if
+                present, is lowercase. Some symbols come from Latin names.</p>
+            <table>
+                <tr>
+                    <th>Element</th>
+                    <th>Symbol</th>
+                    <th>Element</th>
+                    <th>Symbol</th>
+                </tr>
+                <tr>
+                    <td>Hydrogen</td>
+                    <td>H</td>
+                    <td>Helium</td>
+                    <td>He</td>
+                </tr>
+                <tr>
+                    <td>Carbon</td>
+                    <td>C</td>
+                    <td>Nitrogen</td>
+                    <td>N</td>
+                </tr>
+                <tr>
+                    <td>Oxygen</td>
+                    <td>O</td>
+                    <td>Sodium (natrium)</td>
+                    <td>Na</td>
+                </tr>
+                <tr>
+                    <td>Potassium (kalium)</td>
+                    <td>K</td>
+                    <td>Iron (ferrum)</td>
+                    <td>Fe</td>
+                </tr>
+                <tr>
+                    <td>Copper (cuprum)</td>
+                    <td>Cu</td>
+                    <td>Silver (argentum)</td>
+                    <td>Ag</td>
+                </tr>
+                <tr>
+                    <td>Gold (aurum)</td>
+                    <td>Au</td>
+                    <td>Lead (plumbum)</td>
+                    <td>Pb</td>
+                </tr>
+                <tr>
+                    <td>Mercury (hydrargyrum)</td>
+                    <td>Hg</td>
+                    <td>Chlorine</td>
+                    <td>Cl</td>
+                </tr>
+                <tr>
+                    <td>Calcium</td>
+                    <td>Ca</td>
+                    <td>Magnesium</td>
+                    <td>Mg</td>
+                </tr>
+                <tr>
+                    <td>Sulphur</td>
+                    <td>S</td>
+                    <td>Phosphorus</td>
+                    <td>P</td>
+                </tr>
+                <tr>
+                    <td>Aluminium</td>
+                    <td>Al</td>
+                    <td>Zinc</td>
+                    <td>Zn</td>
+                </tr>
+            </table>
+            <h3>Chemical formulae</h3>
+            <p>A chemical formula represents the elements in a substance and the relative number of their atoms or ions.
+                A subscript applies to the symbol immediately before it; brackets multiply everything inside them.</p>
+            <ul>
+                <li>H₂O: two hydrogen atoms and one oxygen atom per molecule.</li>
+                <li>Ca(OH)₂: one calcium ion and two hydroxide groups.</li>
+                <li>Al₂(SO₄)₃: two Al atoms/ions, three sulphate groups; total O atoms = 12.</li>
+            </ul>
+            <h3>Writing and balancing equations</h3>
+            <p>A chemical equation represents a reaction using formulae. A balanced equation has the same number of each
+                type of atom on both sides and conserves total charge.</p>
+            <div class="example"><b>Balance:</b> Al + O₂ → Al₂O₃<br>Balance oxygen first using 3O₂ and 2Al₂O₃; then
+                aluminium requires 4Al.<br><b>4Al + 3O₂ → 2Al₂O₃</b></div>
+            <p>Use coefficients in front of formulae to balance equations. Never change subscripts to balance an
+                equation, because that changes the substance.</p>
+            <p>State symbols: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution. Conditions such as heat (Δ),
+                catalyst or pressure may be written over the arrow.</p>
+        </section>
+
+        <section id="quantities">
+            <h2>6. Particles: size, mass and quantity</h2>
+            <p>Atoms and molecules are extremely small. Their dimensions are commonly measured in nanometres (nm) or
+                picometres (pm): 1 nm = 10⁻⁹ m and 1 pm = 10⁻¹² m. A typical atomic diameter is of the order of 0.1 nm
+                (100 pm), although atoms vary in size.</p>
+            <p>The mass of one atom is extremely small, so chemists use relative atomic masses and the mole to count
+                particles by weighing measurable samples.</p>
+            <table>
+                <tr>
+                    <th>Quantity</th>
+                    <th>Meaning</th>
+                    <th>Common unit</th>
+                </tr>
+                <tr>
+                    <td>Mass</td>
+                    <td>Amount of matter in a sample</td>
+                    <td>g or kg</td>
+                </tr>
+                <tr>
+                    <td>Amount of substance</td>
+                    <td>Number of specified elementary entities expressed in moles</td>
+                    <td>mol</td>
+                </tr>
+                <tr>
+                    <td>Number of particles</td>
+                    <td>Count of atoms, molecules, ions or formula units</td>
+                    <td>No unit</td>
+                </tr>
+                <tr>
+                    <td>Avogadro constant</td>
+                    <td>Number of entities in one mole</td>
+                    <td>mol⁻¹</td>
+                </tr>
+                <tr>
+                    <td>Molar mass</td>
+                    <td>Mass per mole of a substance</td>
+                    <td>g mol⁻¹</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="mole">
+            <h2>7. Relative atomic mass, molecular mass, mole and molar mass</h2>
+            <h3>Relative atomic mass (Ar)</h3>
+            <p>Relative atomic mass is the weighted mean mass of atoms of an element compared with one-twelfth of the
+                mass of a carbon-12 atom. It has no unit and accounts for the natural abundances of isotopes. Examples
+                commonly used: H = 1; C = 12; N = 14; O = 16; Na = 23; Mg = 24; S = 32; Cl = 35.5; Ca = 40.</p>
+            <h3>Relative molecular mass (Mr)</h3>
+            <p>Relative molecular mass is the sum of the relative atomic masses of all atoms in a molecule. For ionic
+                compounds, the term relative formula mass is more accurate.</p>
+            <div class="example"><b>Example:</b> Mr of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 2 + 32 + 64 = <b>98</b>.</div>
+            <div class="example"><b>Example:</b> Mr of Ca(OH)₂ = 40 + 2(16 + 1) = <b>74</b>.</div>
+            <h3>The mole</h3>
+            <p>The mole (mol) is the SI unit for amount of substance. One mole contains exactly 6.02214076 × 10²³
+                specified elementary entities. This is the Avogadro constant, Nₐ. The entity must be stated: atoms,
+                molecules, ions, electrons or formula units.</p>
+            <div class="formula">Number of particles, N = n × Nₐ<br>Moles, n = N ÷ Nₐ<br>Nₐ = 6.022 × 10²³ mol⁻¹</div>
+            <h3>Molar mass</h3>
+            <p>Molar mass (M) is the mass of one mole of a substance. Its unit is g mol⁻¹. Numerically, molar mass in g
+                mol⁻¹ is equal to relative atomic, molecular or formula mass.</p>
+            <div class="formula">n = m ÷ M &nbsp;&nbsp;&nbsp; m = nM</div>
+            <div class="example"><b>Example 1 — moles from mass:</b> Find moles in 9.8 g H₂SO₄. M = 98 g mol⁻¹. n =
+                9.8/98 = <b>0.10 mol</b>.</div>
+            <div class="example"><b>Example 2 — particles:</b> How many molecules are in 0.5 mol CO₂? N = 0.5 × 6.022 ×
+                10²³ = <b>3.011 × 10²³ molecules</b>.</div>
+            <div class="example"><b>Example 3 — mass:</b> Find mass of 0.25 mol Na₂CO₃. M = 2(23) + 12 + 3(16) = 106 g
+                mol⁻¹. m = 0.25 × 106 = <b>26.5 g</b>.</div>
+            <h3>Mole ratios in equations</h3>
+            <p>Coefficients in a balanced equation give mole ratios, not mass ratios.</p>
+            <div class="formula">2H₂ + O₂ → 2H₂O<br>2 mol H₂ react with 1 mol O₂ to produce 2 mol H₂O.</div>
+            <div class="example"><b>Example:</b> If 4 mol H₂ react with excess oxygen, water produced = 4 mol (from the
+                2:2 ratio).</div>
+        </section>
+
+        <section id="laws">
+            <h2>8. Laws of chemical combination</h2>
+            <h3>Law of conservation of mass (Lavoisier)</h3>
+            <p>Matter is neither created nor destroyed in an ordinary chemical reaction. Total mass of reactants equals
+                total mass of products in a closed system.</p>
+            <div class="example">If 12 g carbon reacts completely with 32 g oxygen, 44 g carbon dioxide forms: 12 + 32 =
+                44 g.</div>
+            <h3>Law of definite proportions / constant composition (Proust)</h3>
+            <p>A pure chemical compound always contains the same elements combined in the same fixed proportion by mass,
+                regardless of its source or method of preparation. Water always has hydrogen:oxygen mass ratio 1:8.</p>
+            <h3>Law of multiple proportions (Dalton)</h3>
+            <p>When two elements form more than one compound, the masses of one element that combine with a fixed mass
+                of the other are in simple whole-number ratios.</p>
+            <div class="example">CO contains 12 g carbon with 16 g oxygen; CO₂ contains 12 g carbon with 32 g oxygen.
+                Oxygen masses are in ratio 16:32 = 1:2.</div>
+            <h3>Law of reciprocal proportions (Richter)</h3>
+            <p>If two elements separately combine with a fixed mass of a third element, the masses of the two elements
+                are related to the ratio in which they combine with each other, or a simple multiple of it.</p>
+            <h3>Gay-Lussac's law of combining volumes</h3>
+            <p>At the same temperature and pressure, reacting gases and gaseous products combine in simple whole-number
+                ratios by volume, provided volumes are measured under the same conditions.</p>
+            <div class="formula">2 volumes H₂ + 1 volume O₂ → 2 volumes steam</div>
+            <h3>Avogadro's hypothesis</h3>
+            <p>Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules. This
+                explains why gas volume ratios can correspond to simple mole ratios under the same conditions.</p>
+        </section>
+
+        <section id="valency">
+            <h2>9. Valency and writing chemical formulae</h2>
+            <p>Valency is the combining capacity of an atom or group of atoms. It is often described as the number of
+                electrons an atom loses, gains or shares when forming bonds. Oxidation state is related but is not
+                identical to valency.</p>
+            <table>
+                <tr>
+                    <th>Valency 1</th>
+                    <th>Valency 2</th>
+                    <th>Valency 3</th>
+                    <th>Valency 4</th>
+                </tr>
+                <tr>
+                    <td>H, Na, K, Ag, Cl<br>OH, NO₃, NH₄</td>
+                    <td>O, Mg, Ca, Zn<br>SO₄, CO₃</td>
+                    <td>Al, Fe(III)<br>PO₄</td>
+                    <td>C, Si</td>
+                </tr>
+            </table>
+            <p>Some elements have variable valencies/oxidation states: Fe(II)/Fe(III), Cu(I)/Cu(II), Sn(II)/Sn(IV),
+                Pb(II)/Pb(IV).</p>
+            <h3>Criss-cross method</h3>
+            <ol>
+                <li>Write the positive ion first and negative ion second.</li>
+                <li>Write their charges/valencies.</li>
+                <li>Cross the charge numbers down as subscripts.</li>
+                <li>Simplify to the smallest whole-number ratio.</li>
+                <li>Use brackets around a polyatomic ion when more than one is needed.</li>
+            </ol>
+            <div class="example"><b>Aluminium oxide:</b> Al³⁺ and O²⁻ → Al₂O₃.<br><b>Calcium nitrate:</b> Ca²⁺ and NO₃⁻
+                → Ca(NO₃)₂.<br><b>Magnesium hydroxide:</b> Mg²⁺ and OH⁻ → Mg(OH)₂.<br><b>Aluminium sulphate:</b> Al³⁺
+                and SO₄²⁻ → Al₂(SO₄)₃.</div>
+            <h3>Common ions to memorise</h3>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Formula</th>
+                    <th>Charge</th>
+                    <th>Name</th>
+                    <th>Formula</th>
+                    <th>Charge</th>
+                </tr>
+                <tr>
+                    <td>Ammonium</td>
+                    <td>NH₄⁺</td>
+                    <td>+1</td>
+                    <td>Hydroxide</td>
+                    <td>OH⁻</td>
+                    <td>−1</td>
+                </tr>
+                <tr>
+                    <td>Nitrate</td>
+                    <td>NO₃⁻</td>
+                    <td>−1</td>
+                    <td>Hydrogen carbonate</td>
+                    <td>HCO₃⁻</td>
+                    <td>−1</td>
+                </tr>
+                <tr>
+                    <td>Sulphate</td>
+                    <td>SO₄²⁻</td>
+                    <td>−2</td>
+                    <td>Carbonate</td>
+                    <td>CO₃²⁻</td>
+                    <td>−2</td>
+                </tr>
+                <tr>
+                    <td>Phosphate</td>
+                    <td>PO₄³⁻</td>
+                    <td>−3</td>
+                    <td>Ethanoate</td>
+                    <td>CH₃COO⁻</td>
+                    <td>−1</td>
+                </tr>
+                <tr>
+                    <td>Chlorate</td>
+                    <td>ClO₃⁻</td>
+                    <td>−1</td>
+                    <td>Permanganate</td>
+                    <td>MnO₄⁻</td>
+                    <td>−1</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="dalton">
+            <h2>10. Dalton's atomic theory</h2>
+            <p>John Dalton developed an influential atomic theory in the early nineteenth century. Its main postulates
+                were:</p>
+            <ol>
+                <li>All matter is made of tiny particles called atoms.</li>
+                <li>Atoms of the same element were proposed to be identical in mass and properties.</li>
+                <li>Atoms of different elements have different masses and properties.</li>
+                <li>Compounds form when atoms of different elements combine in simple whole-number ratios.</li>
+                <li>Chemical reactions involve rearrangement of atoms; atoms are not created or destroyed in ordinary
+                    chemical reactions.</li>
+            </ol>
+            <h3>Importance</h3>
+            <ul>
+                <li>Helped explain laws of conservation of mass and definite/multiple proportions.</li>
+                <li>Provided a foundation for modern chemical formulae and equations.</li>
+            </ul>
+            <h3>Limitations and modern corrections</h3>
+            <ul>
+                <li>Atoms are divisible into subatomic particles.</li>
+                <li>Atoms of one element may have different masses because of isotopes.</li>
+                <li>Atoms can be transformed in nuclear reactions, though not in ordinary chemical reactions.</li>
+                <li>Some substances, such as giant covalent and ionic solids, are not made of separate molecules.</li>
+            </ul>
+        </section>
+
+        <section id="structure">
+            <h2>11. Atomic structure and discovery of subatomic particles</h2>
+            <p>An atom has a very small, dense, positively charged nucleus containing protons and neutrons. Negatively
+                charged electrons occupy regions around the nucleus called shells or energy levels.</p>
+            <table>
+                <tr>
+                    <th>Particle</th>
+                    <th>Relative charge</th>
+                    <th>Approx. relative mass</th>
+                    <th>Location</th>
+                </tr>
+                <tr>
+                    <td>Proton</td>
+                    <td>+1</td>
+                    <td>1</td>
+                    <td>Nucleus</td>
+                </tr>
+                <tr>
+                    <td>Neutron</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>Nucleus</td>
+                </tr>
+                <tr>
+                    <td>Electron</td>
+                    <td>−1</td>
+                    <td>1/1836</td>
+                    <td>Outside nucleus</td>
+                </tr>
+            </table>
+            <h3>Discovery of the electron</h3>
+            <p>J. J. Thomson studied cathode rays in a discharge tube. The rays travelled from the cathode, were
+                deflected by electric and magnetic fields towards the positive plate, and had properties independent of
+                the gas and electrode material. He concluded that cathode rays consist of negatively charged particles
+                present in atoms: electrons. He measured the charge-to-mass ratio (e/m).</p>
+            <h3>Discovery of the proton / positive particles</h3>
+            <p>Positive rays (canal rays) were observed in discharge tubes with perforated cathodes. Experiments by
+                Eugen Goldstein and later work by Rutherford helped establish positive particles; the hydrogen nucleus
+                was identified as the proton by Rutherford. A proton carries +1 charge.</p>
+            <h3>Discovery of the neutron</h3>
+            <p>In 1932 James Chadwick bombarded beryllium with alpha particles. A penetrating neutral radiation was
+                produced; its interaction with paraffin wax released protons. Chadwick concluded that the radiation
+                consisted of neutral particles with a mass close to that of a proton: neutrons.</p>
+            <svg class="diagram" viewBox="0 0 720 240" role="img"
+                aria-label="Simplified atom with nucleus and electron">
+                <circle cx="350" cy="115" r="70" fill="none" stroke="#98a2b3" stroke-width="2" />
+                <circle cx="350" cy="115" r="42" fill="#dbeafe" stroke="#175cd3" />
+                <circle cx="335" cy="105" r="12" fill="#ef4444" />
+                <circle cx="365" cy="105" r="12" fill="#ef4444" />
+                <circle cx="350" cy="128" r="12" fill="#98a2b3" />
+                <circle cx="371" cy="128" r="12" fill="#98a2b3" />
+                <circle cx="350" cy="45" r="8" fill="#2563eb" />
+                <path d="M360 45 L470 25" stroke="#2563eb" stroke-width="2" /><text x="480" y="28"
+                    font-size="15">Electron (−)</text>
+                <path d="M390 110 L490 95" stroke="#ef4444" stroke-width="2" /><text x="500" y="98"
+                    font-size="15">Proton (+)</text>
+                <path d="M380 135 L490 165" stroke="#667085" stroke-width="2" /><text x="500" y="170"
+                    font-size="15">Neutron (0)</text><text x="350" y="220" font-size="16" text-anchor="middle">Nucleus
+                    contains protons and neutrons</text>
+            </svg>
+        </section>
+
+        <section id="models">
+            <h2>12. Thomson's, Rutherford's and Bohr's atomic models</h2>
+            <h3>Thomson's plum-pudding model</h3>
+            <p>Thomson proposed that an atom was a sphere of diffuse positive charge with negatively charged electrons
+                embedded in it, like plums in a pudding. The atom as a whole was electrically neutral.</p>
+            <p><b>Limitation:</b> it could not explain the results of Rutherford's alpha-particle scattering experiment.
+            </p>
+            <h3>Rutherford's nuclear model</h3>
+            <p>In the gold-foil experiment, alpha particles were directed at a very thin sheet of gold:</p>
+            <ul>
+                <li>Most passed straight through, showing that most of the atom is empty space.</li>
+                <li>Some were deflected, showing that positive charge is concentrated in a small region.</li>
+                <li>A very small number bounced back, showing that the nucleus is tiny, dense and contains most of the
+                    atom's mass.</li>
+            </ul>
+            <p>Rutherford proposed a small, dense, positively charged nucleus surrounded by electrons.</p>
+            <p><b>Limitation:</b> according to classical physics, orbiting electrons should radiate energy and spiral
+                into the nucleus; the model did not explain atomic line spectra.</p>
+            <h3>Bohr's atomic model</h3>
+            <p>Niels Bohr proposed that electrons occupy certain allowed energy levels (shells) around the nucleus.
+                Electrons do not radiate energy while remaining in an allowed stationary level. They absorb energy to
+                move to a higher level and emit energy when they fall to a lower level.</p>
+            <div class="formula">Energy change: ΔE = E₂ − E₁ = hν</div>
+            <p>Here h is Planck's constant and ν is the frequency of radiation. Bohr's model explains the hydrogen line
+                spectrum reasonably well but is less successful for multi-electron atoms.</p>
+            <table>
+                <tr>
+                    <th>Model</th>
+                    <th>Main idea</th>
+                    <th>Main limitation</th>
+                </tr>
+                <tr>
+                    <td>Thomson</td>
+                    <td>Electrons embedded in positive sphere</td>
+                    <td>No concentrated nucleus</td>
+                </tr>
+                <tr>
+                    <td>Rutherford</td>
+                    <td>Small positive nucleus; atom mostly empty space</td>
+                    <td>Could not explain stability and line spectra</td>
+                </tr>
+                <tr>
+                    <td>Bohr</td>
+                    <td>Electrons in quantised energy levels</td>
+                    <td>Works best for hydrogen-like atoms</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="numbers">
+            <h2>13. Atomic number, mass number and isotopes</h2>
+            <p><b>Atomic number (Z)</b> is the number of protons in the nucleus. It identifies the element. In a neutral
+                atom, number of electrons = number of protons.</p>
+            <p><b>Mass number (A)</b> is the total number of protons and neutrons in the nucleus.</p>
+            <div class="formula">A = Z + number of neutrons<br>Number of neutrons = A − Z</div>
+            <p>Nuclide notation: <sup>A</sup><sub>Z</sub>X, where X is the element symbol.</p>
+            <div class="example"><b>Example:</b> For <sup>23</sup><sub>11</sub>Na: protons = 11; electrons in neutral
+                atom = 11; neutrons = 23 − 11 = <b>12</b>.</div>
+            <h3>Isotopes</h3>
+            <p>Isotopes are atoms of the same element with the same atomic number but different mass numbers. They have
+                the same number of protons but different numbers of neutrons.</p>
+            <table>
+                <tr>
+                    <th>Isotope</th>
+                    <th>Protons</th>
+                    <th>Neutrons</th>
+                    <th>Electrons (neutral)</th>
+                </tr>
+                <tr>
+                    <td>¹²₆C</td>
+                    <td>6</td>
+                    <td>6</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>¹³₆C</td>
+                    <td>6</td>
+                    <td>7</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>¹⁴₆C</td>
+                    <td>6</td>
+                    <td>8</td>
+                    <td>6</td>
+                </tr>
+            </table>
+            <p>Isotopes have similar chemical properties because they have the same electronic arrangement, but some
+                physical properties differ because their masses differ. Uses include carbon-14 dating, cobalt-60
+                radiotherapy and iodine-131 medical diagnosis/treatment.</p>
+            <h3>Relative atomic mass from isotopes</h3>
+            <div class="formula">Ar = Σ(isotopic mass × fractional abundance)</div>
+            <div class="example"><b>Example:</b> Chlorine has isotopes of mass 35 (75%) and 37 (25%). Ar = (35 × 0.75) +
+                (37 × 0.25) = 26.25 + 9.25 = <b>35.5</b>.</div>
+        </section>
+
+        <section id="quantum">
+            <h2>14. Quantum numbers and orbitals</h2>
+            <p>The modern quantum-mechanical model describes electrons using orbitals: regions around the nucleus where
+                an electron is most likely to be found. An orbital is not a fixed circular path.</p>
+            <p>Each electron in an atom is described by four quantum numbers:</p>
+            <table>
+                <tr>
+                    <th>Quantum number</th>
+                    <th>Symbol</th>
+                    <th>What it describes</th>
+                    <th>Allowed values</th>
+                </tr>
+                <tr>
+                    <td>Principal</td>
+                    <td>n</td>
+                    <td>Main energy level, size and energy</td>
+                    <td>1, 2, 3, ...</td>
+                </tr>
+                <tr>
+                    <td>Azimuthal / angular momentum</td>
+                    <td>l</td>
+                    <td>Subshell and orbital shape</td>
+                    <td>0 to n−1</td>
+                </tr>
+                <tr>
+                    <td>Magnetic</td>
+                    <td>mₗ</td>
+                    <td>Orientation of orbital</td>
+                    <td>−l to +l, including 0</td>
+                </tr>
+                <tr>
+                    <td>Spin</td>
+                    <td>mₛ</td>
+                    <td>Electron spin orientation</td>
+                    <td>+½ or −½</td>
+                </tr>
+            </table>
+            <h3>Subshells and orbitals</h3>
+            <table>
+                <tr>
+                    <th>Subshell</th>
+                    <th>l</th>
+                    <th>Number of orbitals</th>
+                    <th>Maximum electrons</th>
+                    <th>General shape</th>
+                </tr>
+                <tr>
+                    <td>s</td>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>Spherical</td>
+                </tr>
+                <tr>
+                    <td>p</td>
+                    <td>1</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>Dumbbell-like</td>
+                </tr>
+                <tr>
+                    <td>d</td>
+                    <td>2</td>
+                    <td>5</td>
+                    <td>10</td>
+                    <td>Mostly clover-like</td>
+                </tr>
+                <tr>
+                    <td>f</td>
+                    <td>3</td>
+                    <td>7</td>
+                    <td>14</td>
+                    <td>More complex</td>
+                </tr>
+            </table>
+            <p>Each orbital can contain a maximum of two electrons with opposite spins. Thus a shell with principal
+                quantum number n has n² orbitals and a maximum of 2n² electrons in the simple shell-capacity rule.</p>
+            <h3>Three important rules</h3>
+            <ul>
+                <li><b>Aufbau principle:</b> electrons occupy lower-energy orbitals before higher-energy orbitals.</li>
+                <li><b>Pauli exclusion principle:</b> no two electrons in one atom have the same set of four quantum
+                    numbers; an orbital holds at most two electrons with opposite spins.</li>
+                <li><b>Hund's rule:</b> orbitals of equal energy are occupied singly with parallel spins before pairing
+                    occurs.</li>
+            </ul>
+        </section>
+
+        <section id="config">
+            <h2>15. Electronic configuration</h2>
+            <p>Electronic configuration shows how electrons are distributed among shells, subshells and orbitals.
+                Subshell filling generally follows this order for the first elements:</p>
+            <div class="formula">1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s ...</div>
+            <p>Maximum capacities: s², p⁶, d¹⁰, f¹⁴. The order is based on energy and has known exceptions, especially
+                among transition elements.</p>
+            <table>
+                <tr>
+                    <th>Element</th>
+                    <th>Atomic number</th>
+                    <th>Subshell configuration</th>
+                    <th>Shell arrangement</th>
+                </tr>
+                <tr>
+                    <td>H</td>
+                    <td>1</td>
+                    <td>1s¹</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>He</td>
+                    <td>2</td>
+                    <td>1s²</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Li</td>
+                    <td>3</td>
+                    <td>1s² 2s¹</td>
+                    <td>2,1</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>6</td>
+                    <td>1s² 2s² 2p²</td>
+                    <td>2,4</td>
+                </tr>
+                <tr>
+                    <td>O</td>
+                    <td>8</td>
+                    <td>1s² 2s² 2p⁴</td>
+                    <td>2,6</td>
+                </tr>
+                <tr>
+                    <td>Ne</td>
+                    <td>10</td>
+                    <td>1s² 2s² 2p⁶</td>
+                    <td>2,8</td>
+                </tr>
+                <tr>
+                    <td>Na</td>
+                    <td>11</td>
+                    <td>1s² 2s² 2p⁶ 3s¹</td>
+                    <td>2,8,1</td>
+                </tr>
+                <tr>
+                    <td>Mg</td>
+                    <td>12</td>
+                    <td>1s² 2s² 2p⁶ 3s²</td>
+                    <td>2,8,2</td>
+                </tr>
+                <tr>
+                    <td>Cl</td>
+                    <td>17</td>
+                    <td>1s² 2s² 2p⁶ 3s² 3p⁵</td>
+                    <td>2,8,7</td>
+                </tr>
+                <tr>
+                    <td>Ca</td>
+                    <td>20</td>
+                    <td>[Ar] 4s²</td>
+                    <td>2,8,8,2</td>
+                </tr>
+            </table>
+            <div class="example"><b>Example:</b> Oxygen has Z = 8, so a neutral atom has 8 electrons. Fill 1s with 2, 2s
+                with 2, and 2p with 4: 1s² 2s² 2p⁴.</div>
+            <p><b>Ions:</b> when forming cations, electrons are removed from the outermost shell first. For
+                transition-metal cations, 4s electrons are removed before 3d electrons. Example: Na⁺ = 1s² 2s² 2p⁶; Cl⁻
+                = 1s² 2s² 2p⁶ 3s² 3p⁶.</p>
+            <div class="note">Common exceptions include chromium ([Ar] 3d⁵ 4s¹) and copper ([Ar] 3d¹⁰ 4s¹). Introductory
+                shell diagrams for the first 20 elements often use 2, 8, 8, 2, but subshell notation gives a more
+                accurate account.</div>
+        </section>
+
+        <section id="periodic">
+            <h2>16. The periodic table</h2>
+            <p>The modern periodic table arranges elements in order of increasing atomic number. The periodic law states
+                that the properties of elements are periodic functions of their atomic numbers.</p>
+            <ul>
+                <li><b>Periods:</b> horizontal rows; period number relates to the highest occupied principal shell in
+                    the simple main-group pattern.</li>
+                <li><b>Groups:</b> vertical columns; main-group elements in the same group have similar outer-shell
+                    electron configurations and chemical properties.</li>
+                <li><b>Blocks:</b> s-, p-, d- and f-blocks indicate the subshell being filled.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Group</th>
+                    <th>Family</th>
+                    <th>Key features</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Alkali metals</td>
+                    <td>One outer electron; form +1 ions; very reactive (hydrogen is not an alkali metal).</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Alkaline earth metals</td>
+                    <td>Two outer electrons; commonly form +2 ions.</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>Halogens</td>
+                    <td>Seven outer electrons; reactive non-metals; commonly form −1 ions.</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>Noble gases</td>
+                    <td>Full outer shell; generally very unreactive.</td>
+                </tr>
+                <tr>
+                    <td>3–12</td>
+                    <td>Transition metals</td>
+                    <td>Often variable oxidation states, coloured compounds and catalytic activity.</td>
+                </tr>
+            </table>
+            <h3>Metals, non-metals and metalloids</h3>
+            <p>Metals are mostly on the left and centre; they tend to conduct heat/electricity, be malleable and form
+                cations. Non-metals are mostly on the right; many are poor conductors and tend to form anions or
+                covalent bonds. Metalloids have intermediate properties, e.g. silicon and germanium.</p>
+            <h3>Periodic trends</h3>
+            <ul>
+                <li><b>Atomic radius:</b> generally decreases across a period because nuclear charge increases while
+                    electrons are added to the same main shell; generally increases down a group as shells are added.
+                </li>
+                <li><b>First ionisation energy:</b> generally increases across a period and decreases down a group, with
+                    some exceptions due to subshell and electron-pair effects.</li>
+                <li><b>Electronegativity:</b> generally increases across a period and decreases down a group; fluorine
+                    is the most electronegative element.</li>
+                <li><b>Metallic character:</b> generally decreases across a period and increases down a group.</li>
+                <li><b>Reactivity:</b> Group 1 metals generally become more reactive down the group; halogen reactivity
+                    generally decreases down the group.</li>
+            </ul>
+        </section>
+
+        <section id="bonding">
+            <h2>17. Types of chemical bonds and chemical combination</h2>
+            <p>A chemical bond is an attractive force that holds atoms or ions together. Atoms bond to attain a more
+                stable electron arrangement, often a noble-gas-like outer shell.</p>
+            <h3>Ionic (electrovalent) bonding</h3>
+            <p>Formed by transfer of electrons, usually from a metal to a non-metal. Positive and negative ions attract
+                electrostatically.</p>
+            <div class="formula">Na → Na⁺ + e⁻<br>Cl + e⁻ → Cl⁻<br>Na⁺ + Cl⁻ → NaCl</div>
+            <p>Properties of typical ionic compounds: high melting/boiling points; crystalline and often brittle;
+                conduct electricity when molten or dissolved, but not as solids; many dissolve in water.</p>
+            <h3>Covalent bonding</h3>
+            <p>Formed when atoms, usually non-metals, share one or more pairs of electrons.</p>
+            <ul>
+                <li>Single bond: one shared pair, e.g. H—H.</li>
+                <li>Double bond: two shared pairs, e.g. O=O.</li>
+                <li>Triple bond: three shared pairs, e.g. N≡N.</li>
+            </ul>
+            <p>Simple molecular substances often have low melting/boiling points and do not conduct electricity. Giant
+                covalent structures such as diamond and silicon dioxide have very high melting points; graphite conducts
+                electricity due to delocalised electrons.</p>
+            <h3>Coordinate (dative covalent) bond</h3>
+            <p>A shared pair is supplied by one atom. Once formed, it behaves like an ordinary covalent bond. Example:
+                NH₃ donates a lone pair to H⁺ to form NH₄⁺.</p>
+            <div class="formula">NH₃ + H⁺ → NH₄⁺</div>
+            <h3>Metallic bonding</h3>
+            <p>Positive metal ions are held together by attraction to a lattice of delocalised electrons. This explains
+                electrical and thermal conductivity, malleability and ductility of metals.</p>
+            <h3>Hydrogen bonding and intermolecular forces</h3>
+            <p>Hydrogen bonding is a relatively strong intermolecular attraction when hydrogen is covalently bonded to
+                N, O or F and is attracted to a lone pair on N, O or F in a neighbouring molecule. It raises boiling
+                points, e.g. water. Other intermolecular forces include permanent dipole–dipole attractions and London
+                dispersion forces.</p>
+            <table>
+                <tr>
+                    <th>Bonding</th>
+                    <th>How it forms</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Ionic</td>
+                    <td>Electron transfer; attraction between ions</td>
+                    <td>NaCl, MgO</td>
+                </tr>
+                <tr>
+                    <td>Covalent</td>
+                    <td>Sharing electron pairs</td>
+                    <td>H₂, H₂O, CO₂</td>
+                </tr>
+                <tr>
+                    <td>Coordinate covalent</td>
+                    <td>Shared pair donated by one atom</td>
+                    <td>NH₄⁺, H₃O⁺</td>
+                </tr>
+                <tr>
+                    <td>Metallic</td>
+                    <td>Metal cations attracted to delocalised electrons</td>
+                    <td>Cu, Fe, Al</td>
+                </tr>
+                <tr>
+                    <td>Hydrogen bond</td>
+                    <td>Intermolecular attraction involving H bonded to N/O/F</td>
+                    <td>Between H₂O molecules</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="states">
+            <h2>18. States of matter, changes of state and molecular explanations</h2>
+            <table>
+                <tr>
+                    <th>Property</th>
+                    <th>Solid</th>
+                    <th>Liquid</th>
+                    <th>Gas</th>
+                </tr>
+                <tr>
+                    <td>Shape</td>
+                    <td>Fixed</td>
+                    <td>Takes container's shape</td>
+                    <td>Fills container</td>
+                </tr>
+                <tr>
+                    <td>Volume</td>
+                    <td>Fixed</td>
+                    <td>Nearly fixed</td>
+                    <td>Not fixed; compressible</td>
+                </tr>
+                <tr>
+                    <td>Particle arrangement</td>
+                    <td>Close, ordered</td>
+                    <td>Close, irregular</td>
+                    <td>Far apart, random</td>
+                </tr>
+                <tr>
+                    <td>Motion</td>
+                    <td>Vibrate about fixed positions</td>
+                    <td>Move/slide past one another</td>
+                    <td>Rapid random motion</td>
+                </tr>
+                <tr>
+                    <td>Attraction</td>
+                    <td>Strong</td>
+                    <td>Moderate</td>
+                    <td>Very weak except during collisions</td>
+                </tr>
+            </table>
+            <h3>Changes of state</h3>
+            <ul>
+                <li><b>Melting:</b> solid → liquid by absorbing heat.</li>
+                <li><b>Freezing/solidification:</b> liquid → solid by releasing heat.</li>
+                <li><b>Vaporisation:</b> liquid → gas; includes boiling and evaporation.</li>
+                <li><b>Condensation:</b> gas → liquid by releasing heat.</li>
+                <li><b>Sublimation:</b> solid → gas directly.</li>
+                <li><b>Deposition:</b> gas → solid directly.</li>
+            </ul>
+            <svg class="diagram" viewBox="0 0 720 230" role="img" aria-label="Changes of state diagram">
+                <g fill="#eaf2ff" stroke="#175cd3" stroke-width="2">
+                    <rect x="25" y="75" width="170" height="80" rx="12" />
+                    <rect x="275" y="75" width="170" height="80" rx="12" />
+                    <rect x="525" y="75" width="170" height="80" rx="12" />
+                </g>
+                <g fill="#173b70" font-size="20" text-anchor="middle"><text x="110" y="120">SOLID</text><text x="360"
+                        y="120">LIQUID</text><text x="610" y="120">GAS</text></g>
+                <g stroke="#16a36a" stroke-width="3" fill="none">
+                    <path d="M195 95 H275 M265 87 L275 95 L265 103" />
+                    <path d="M445 95 H525 M515 87 L525 95 L515 103" />
+                </g>
+                <g stroke="#e05d44" stroke-width="3" fill="none">
+                    <path d="M275 135 H195 M205 127 L195 135 L205 143" />
+                    <path d="M525 135 H445 M455 127 L445 135 L455 143" />
+                </g>
+                <g fill="#172033" font-size="13" text-anchor="middle"><text x="235" y="78">Melting</text><text x="485"
+                        y="78">Vaporisation</text><text x="235" y="164">Freezing</text><text x="485"
+                        y="164">Condensation</text><text x="360" y="25">Heat absorbed →</text><text x="360" y="215">←
+                        Heat released</text></g>
+            </svg>
+            <h3>Evaporation and boiling</h3>
+            <p>Evaporation occurs at the surface at temperatures below the boiling point and causes cooling because
+                higher-energy particles escape. Boiling occurs throughout the liquid when its vapour pressure equals
+                external pressure. Boiling point changes with external pressure.</p>
+            <h3>Heating and cooling curves</h3>
+            <p>During a change of state of a pure substance at constant pressure, temperature remains constant while
+                energy is used to overcome or form intermolecular attractions. Within a single phase, temperature rises
+                or falls as average kinetic energy changes.</p>
+            <h3>Diffusion</h3>
+            <p>Diffusion is the net movement of particles from a region of higher concentration to lower concentration
+                due to random motion. It occurs fastest in gases, more slowly in liquids and very slowly in solids.</p>
+        </section>
+
+        <section id="kinetic">
+            <h2>19. Kinetic theory of gases</h2>
+            <p>The kinetic theory explains gas behaviour in terms of the motion of tiny particles. For an ideal gas it
+                assumes:</p>
+            <ol>
+                <li>A gas contains a very large number of tiny particles moving continuously and randomly.</li>
+                <li>The actual volume of the particles is negligible compared with the volume of the container.</li>
+                <li>There are no significant intermolecular forces except during collisions.</li>
+                <li>Collisions between particles and with container walls are perfectly elastic.</li>
+                <li>Gas pressure results from particle collisions with the container walls.</li>
+                <li>The average kinetic energy of particles is directly proportional to absolute temperature (kelvin).
+                </li>
+            </ol>
+            <div class="formula">Average translational kinetic energy per molecule = 3/2 kT</div>
+            <p>k is Boltzmann's constant and T is temperature in kelvin.</p>
+            <h3>Explaining gas properties</h3>
+            <ul>
+                <li><b>Pressure:</b> particles strike the container walls and transfer momentum.</li>
+                <li><b>Higher temperature:</b> particles have greater average kinetic energy and move faster.</li>
+                <li><b>Compression:</b> particles are forced into a smaller volume, increasing collision frequency and
+                    pressure.</li>
+                <li><b>Diffusion:</b> random motion causes particles to spread and mix.</li>
+                <li><b>Expansion:</b> a gas expands to fill available space because particles move freely.</li>
+            </ul>
+            <p>Real gases behave most ideally at low pressure and high temperature, where particles are far apart and
+                intermolecular attractions are less important.</p>
+        </section>
+
+        <section id="gaslaws">
+            <h2>20. Gas laws</h2>
+            <p>Always convert Celsius temperature to kelvin before using gas laws:</p>
+            <div class="formula">T(K) = θ(°C) + 273.15</div>
+            <h3>Boyle's law</h3>
+            <p>For a fixed mass of gas at constant temperature, pressure is inversely proportional to volume.</p>
+            <div class="formula">P ∝ 1/V; &nbsp; P₁V₁ = P₂V₂</div>
+            <div class="example"><b>Example:</b> A gas occupies 300 cm³ at 100 kPa. Find its volume at 150 kPa, constant
+                temperature.<br>V₂ = P₁V₁/P₂ = (100 × 300)/150 = <b>200 cm³</b>.</div>
+            <h3>Charles's law</h3>
+            <p>For a fixed mass of gas at constant pressure, volume is directly proportional to absolute temperature.
+            </p>
+            <div class="formula">V ∝ T; &nbsp; V₁/T₁ = V₂/T₂</div>
+            <div class="example"><b>Example:</b> A gas has volume 250 cm³ at 27°C. Find volume at 127°C, constant
+                pressure.<br>T₁ = 300 K; T₂ = 400 K. V₂ = 250 × 400/300 = <b>333.3 cm³</b>.</div>
+            <h3>Pressure law (Amontons/Gay-Lussac pressure–temperature law)</h3>
+            <p>For a fixed mass of gas at constant volume, pressure is directly proportional to absolute temperature.
+            </p>
+            <div class="formula">P ∝ T; &nbsp; P₁/T₁ = P₂/T₂</div>
+            <div class="example"><b>Example:</b> A gas pressure is 100 kPa at 300 K. At 450 K, constant volume, P₂ = 100
+                × 450/300 = <b>150 kPa</b>.</div>
+            <h3>Combined gas law</h3>
+            <p>For a fixed amount of gas when pressure, volume and temperature all change:</p>
+            <div class="formula">P₁V₁/T₁ = P₂V₂/T₂</div>
+            <div class="example"><b>Example:</b> A gas occupies 2.0 L at 100 kPa and 300 K. Find volume at 200 kPa and
+                400 K.<br>V₂ = (P₁V₁T₂)/(T₁P₂) = (100 × 2.0 × 400)/(300 × 200) = <b>1.33 L</b>.</div>
+        </section>
+
+        <section id="daltonlaw">
+            <h2>21. Dalton's law of partial pressures</h2>
+            <p>Dalton's law states that the total pressure of a mixture of non-reacting gases is equal to the sum of the
+                partial pressures each gas would exert if it alone occupied the container at the same temperature.</p>
+            <div class="formula">Ptotal = P₁ + P₂ + P₃ + ...</div>
+            <p>The partial pressure of a gas is related to its mole fraction:</p>
+            <div class="formula">Pᵢ = Xᵢ × Ptotal; &nbsp; Xᵢ = nᵢ/ntotal</div>
+            <div class="example"><b>Example:</b> A mixture contains oxygen at 30 kPa, nitrogen at 70 kPa and carbon
+                dioxide at 5 kPa. Total pressure = 30 + 70 + 5 = <b>105 kPa</b>.</div>
+            <div class="example"><b>Gas collected over water:</b> Total pressure = dry gas pressure + water vapour
+                pressure. Therefore Pdry gas = Ptotal − PH₂O.</div>
+        </section>
+
+        <section id="ideal">
+            <h2>22. Ideal gas equation</h2>
+            <p>An ideal gas is a theoretical gas whose particles have negligible volume and no intermolecular forces,
+                obeying the gas laws at all conditions. Real gases approximate ideal behaviour at low pressure and high
+                temperature.</p>
+            <div class="formula">PV = nRT</div>
+            <table>
+                <tr>
+                    <th>Symbol</th>
+                    <th>Meaning</th>
+                    <th>Common units</th>
+                </tr>
+                <tr>
+                    <td>P</td>
+                    <td>Absolute pressure</td>
+                    <td>Pa or kPa</td>
+                </tr>
+                <tr>
+                    <td>V</td>
+                    <td>Volume</td>
+                    <td>m³ or dm³/L</td>
+                </tr>
+                <tr>
+                    <td>n</td>
+                    <td>Amount of gas</td>
+                    <td>mol</td>
+                </tr>
+                <tr>
+                    <td>R</td>
+                    <td>Gas constant</td>
+                    <td>8.314 J mol⁻¹ K⁻¹ (Pa·m³ units); 8.314 kPa·L mol⁻¹ K⁻¹</td>
+                </tr>
+                <tr>
+                    <td>T</td>
+                    <td>Absolute temperature</td>
+                    <td>K</td>
+                </tr>
+            </table>
+            <div class="example"><b>Example:</b> Calculate volume of 2.0 mol ideal gas at 100 kPa and 300 K. Use R =
+                8.314 kPa L mol⁻¹ K⁻¹.<br>V = nRT/P = (2.0 × 8.314 × 300)/100 = <b>49.884 L</b>.</div>
+            <p>Be consistent with units. If P is in Pa and V in m³, use R = 8.314 J mol⁻¹ K⁻¹. If P is in kPa and V in
+                litres, use R = 8.314 kPa L mol⁻¹ K⁻¹.</p>
+        </section>
+
+        <section id="avogadro">
+            <h2>23. Avogadro's law and molar volume</h2>
+            <p>Avogadro's law states that equal volumes of gases at the same temperature and pressure contain equal
+                numbers of molecules. For a fixed temperature and pressure, volume is directly proportional to number of
+                moles.</p>
+            <div class="formula">V ∝ n; &nbsp; V₁/n₁ = V₂/n₂</div>
+            <h3>Molar volume</h3>
+            <p>Molar volume is the volume occupied by one mole of a gas at a specified temperature and pressure. It
+                depends on the conditions, so always state the conditions.</p>
+            <ul>
+                <li>At 0°C (273.15 K) and 1 atm, an ideal gas occupies about 22.4 dm³ mol⁻¹.</li>
+                <li>At 0°C and 1 bar, it is about 22.7 dm³ mol⁻¹.</li>
+                <li>At 25°C and 1 atm, it is about 24.5 dm³ mol⁻¹.</li>
+            </ul>
+            <div class="formula">n = gas volume ÷ molar volume</div>
+            <div class="example"><b>Example:</b> At 0°C and 1 atm, calculate moles in 11.2 dm³ gas. n = 11.2/22.4 =
+                <b>0.50 mol</b>.</div>
+            <div class="example"><b>Example:</b> At the same conditions, 0.25 mol gas occupies V = 0.25 × 22.4 = <b>5.6
+                    dm³</b>.</div>
+        </section>
+
+        <section id="gay">
+            <h2>24. Gay-Lussac's law of combining volumes</h2>
+            <p>At constant temperature and pressure, the volumes of reacting gases and gaseous products are in simple
+                whole-number ratios, when measured under the same conditions.</p>
+            <div class="formula">2H₂(g) + O₂(g) → 2H₂O(g)<br>2 volumes : 1 volume : 2 volumes</div>
+            <div class="example"><b>Example:</b> 40 cm³ hydrogen reacts completely with oxygen. What volume of oxygen is
+                needed and what volume of steam forms, at the same T and P?<br>From 2:1:2, oxygen = 20 cm³; steam = 40
+                cm³.</div>
+            <p>Another example: N₂(g) + 3H₂(g) → 2NH₃(g), giving volume ratio 1:3:2 at the same temperature and
+                pressure.</p>
+            <div class="note"><b>Do not confuse:</b> Gay-Lussac's combining-volume law concerns simple gas volume ratios
+                in reactions. The pressure–temperature law for a fixed gas volume is often called the pressure law or
+                Amontons' law, though some school texts also refer to it as Gay-Lussac's pressure law.</div>
+        </section>
+
+        <section id="vapour">
+            <h2>25. Relative vapour density</h2>
+            <p>Relative vapour density (RVD) is the mass of a given volume of a gas or vapour divided by the mass of an
+                equal volume of hydrogen under the same temperature and pressure. It has no unit.</p>
+            <div class="formula">RVD = mass of a volume of gas ÷ mass of equal volume of H₂<br>Relative molecular mass
+                (Mr) ≈ 2 × RVD</div>
+            <div class="example"><b>Example:</b> A vapour has relative vapour density 22. Its relative molecular mass is
+                approximately 2 × 22 = <b>44</b>.</div>
+            <p>For gases under the same conditions, density is proportional to molar mass. Therefore the ratio of molar
+                masses equals the ratio of gas densities.</p>
+            <h3>Vapour density by mass comparison</h3>
+            <p>If equal volumes of a gas and hydrogen are weighed at the same temperature and pressure, divide the gas
+                mass by the hydrogen mass to obtain RVD. Modern calculations commonly use molar mass and the ideal gas
+                equation.</p>
+        </section>
+
+        <section id="graham">
+            <h2>26. Graham's law of diffusion</h2>
+            <p>Diffusion is the spreading and mixing of particles due to random motion. Graham's law states that, at the
+                same temperature and pressure, the rate of diffusion of a gas is inversely proportional to the square
+                root of its molar mass (or density).</p>
+            <div class="formula">r₁/r₂ = √(M₂/M₁) = √(d₂/d₁)</div>
+            <p>Here r is rate of diffusion, M is molar mass and d is gas density. The lighter gas diffuses faster.</p>
+            <div class="example"><b>Example:</b> Compare rates of diffusion of hydrogen (M = 2) and oxygen (M =
+                32).<br>rH₂/rO₂ = √(32/2) = √16 = <b>4</b>. Hydrogen diffuses four times as fast as oxygen under the
+                same conditions.</div>
+            <div class="example"><b>Example — time:</b> For the same distance, time is inversely proportional to rate.
+                If gas A takes 10 s and gas B has four times its molar mass, rA/rB = √4 = 2, so B takes twice as long:
+                <b>20 s</b>.</div>
+            <p>Diffusion is not the same as effusion. Diffusion is mixing through another gas; effusion is escape
+                through a tiny hole. Graham's relationship can describe both under suitable conditions.</p>
+            <h3>Factors affecting diffusion</h3>
+            <ul>
+                <li>Molar mass: lighter gases diffuse faster.</li>
+                <li>Temperature: higher temperature increases average molecular speed.</li>
+                <li>Concentration gradient: greater difference generally increases net diffusion rate.</li>
+                <li>Medium and pressure: affect collisions and movement.</li>
+            </ul>
+        </section>
+
+        <section id="revision">
+            <h2>27. Revision questions and answers</h2>
+            <h3>Questions</h3>
+            <ol>
+                <li>Define matter and distinguish physical change from chemical change.</li>
+                <li>Explain the particle nature of matter.</li>
+                <li>Differentiate atom, molecule, cation and anion.</li>
+                <li>Distinguish an element, compound and mixture, giving two examples each.</li>
+                <li>State a suitable separation method for: sand and water; ethanol and water; oil and water; dyes in
+                    ink; salt from seawater.</li>
+                <li>What is chromatography? Define Rf.</li>
+                <li>Balance: Fe + O₂ → Fe₂O₃.</li>
+                <li>State the law of conservation of mass and law of definite proportions.</li>
+                <li>Explain the law of multiple proportions using CO and CO₂.</li>
+                <li>Calculate Mr of CaCO₃ and Al₂(SO₄)₃. (Ca=40, C=12, O=16, Al=27, S=32.)</li>
+                <li>Calculate moles in 5.85 g NaCl. (Na=23, Cl=35.5.)</li>
+                <li>How many molecules are present in 0.20 mol of water?</li>
+                <li>Write formulae for magnesium chloride, aluminium oxide, calcium phosphate and ammonium sulphate.
+                </li>
+                <li>State Dalton's atomic theory and two limitations.</li>
+                <li>Describe how Thomson discovered the electron.</li>
+                <li>Summarise Rutherford's gold-foil experiment and its conclusions.</li>
+                <li>What did Bohr propose about electron energy levels?</li>
+                <li>For ³⁹₁₉K, find protons, electrons and neutrons in a neutral atom.</li>
+                <li>Define isotopes and calculate Ar for isotopes 10 (20%) and 11 (80%).</li>
+                <li>List the four quantum numbers and their meanings.</li>
+                <li>Write the electronic configuration of phosphorus (Z=15) and calcium (Z=20).</li>
+                <li>State two periodic trends across a period.</li>
+                <li>Explain ionic, covalent and metallic bonding.</li>
+                <li>Describe particle arrangements in solids, liquids and gases.</li>
+                <li>State Boyle's law and calculate V₂ if P₁=120 kPa, V₁=250 cm³ and P₂=200 kPa.</li>
+                <li>A gas occupies 400 cm³ at 27°C. Find its volume at 127°C at constant pressure.</li>
+                <li>State Dalton's law of partial pressures. Find total pressure if partial pressures are 80, 25 and 15
+                    kPa.</li>
+                <li>Calculate volume of 1.5 mol gas at 100 kPa and 300 K. Use R=8.314 kPa L mol⁻¹ K⁻¹.</li>
+                <li>State Avogadro's law and define molar volume.</li>
+                <li>40 cm³ nitrogen reacts with hydrogen according to N₂ + 3H₂ → 2NH₃. Find hydrogen required and
+                    ammonia formed at same T and P.</li>
+                <li>A gas has RVD 16. Estimate its Mr.</li>
+                <li>Compare diffusion rates of gases with molar masses 4 and 36.</li>
+            </ol>
+            <h3>Answers / marking guide</h3>
+            <ol>
+                <li>Matter has mass and occupies space. Physical change forms no new substance; chemical change forms
+                    new substance(s).</li>
+                <li>Matter consists of tiny moving particles with spaces and attractive forces between them.</li>
+                <li>Atom: smallest unit retaining element identity; molecule: bonded group of atoms; cation: positive
+                    ion; anion: negative ion.</li>
+                <li>Element: one type of atom, e.g. Fe, O₂. Compound: chemically combined elements in fixed ratio, e.g.
+                    H₂O, NaCl. Mixture: physically combined substances, e.g. air, seawater.</li>
+                <li>Filtration; fractional distillation; separating funnel; chromatography; evaporation/crystallisation
+                    (or distillation if water is needed too).</li>
+                <li>Technique that separates components by different distribution between stationary and mobile phases.
+                    Rf = distance moved by substance ÷ distance moved by solvent front.</li>
+                <li>4Fe + 3O₂ → 2Fe₂O₃.</li>
+                <li>Mass is conserved in a closed system; a pure compound has fixed elemental mass proportions.</li>
+                <li>For fixed carbon mass 12 g, oxygen is 16 g in CO and 32 g in CO₂; ratio 1:2.</li>
+                <li>CaCO₃ = 40+12+48 = 100. Al₂(SO₄)₃ = 54+3(32+64) = 342.</li>
+                <li>Mr NaCl = 58.5; n = 5.85/58.5 = 0.10 mol.</li>
+                <li>N = 0.20 × 6.022×10²³ = 1.2044×10²³ molecules.</li>
+                <li>MgCl₂; Al₂O₃; Ca₃(PO₄)₂; (NH₄)₂SO₄.</li>
+                <li>Atoms form matter; same-element atoms were said to be identical; compounds form in whole-number
+                    ratios; reactions rearrange atoms. Limitations: atoms contain subatomic particles; isotopes have
+                    different masses.</li>
+                <li>Cathode rays were deflected toward a positive plate, showing negatively charged particles; Thomson
+                    identified electrons and measured e/m.</li>
+                <li>Most alpha particles passed through, some deflected, very few rebounded; atom mostly empty space
+                    with tiny dense positive nucleus.</li>
+                <li>Electrons occupy allowed quantised energy levels; they absorb/emit energy when moving between
+                    levels.</li>
+                <li>Protons 19; electrons 19; neutrons 39−19 = 20.</li>
+                <li>Same Z, different neutron/mass number. Ar = 10(0.20)+11(0.80)=10.8.</li>
+                <li>Principal n; azimuthal l; magnetic mₗ; spin mₛ.</li>
+                <li>P: 1s² 2s² 2p⁶ 3s² 3p³. Ca: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s².</li>
+                <li>Atomic radius generally decreases; ionisation energy and electronegativity generally increase;
+                    metallic character generally decreases.</li>
+                <li>Ionic: electron transfer and ion attraction; covalent: shared electron pairs; metallic: positive
+                    metal ions attracted to delocalised electrons.</li>
+                <li>Solid: close, ordered, vibrate; liquid: close, disordered, slide; gas: far apart, rapid random
+                    motion.</li>
+                <li>At constant T, P inversely proportional to V. V₂ = 120×250/200 = 150 cm³.</li>
+                <li>T₁=300 K, T₂=400 K. V₂=400×400/300 = 533.3 cm³.</li>
+                <li>Total pressure is sum of partial pressures. 80+25+15 = 120 kPa.</li>
+                <li>V=nRT/P = 1.5×8.314×300/100 = 37.4 L.</li>
+                <li>Equal gas volumes at same T and P contain equal numbers of molecules. Molar volume is volume per
+                    mole at stated T and P.</li>
+                <li>From 1:3:2, hydrogen = 120 cm³; ammonia = 80 cm³.</li>
+                <li>Mr ≈ 2×16 = 32.</li>
+                <li>r₁/r₂ = √(36/4) = 3. The gas of molar mass 4 diffuses three times faster.</li>
+            </ol>
+            <div class="note"><b>Important exam habits:</b> Show formula, substitution, working and units in
+                calculations. Convert °C to K for gas laws. Use balanced equations before mole calculations. Keep
+                subscripts unchanged when balancing. State the temperature and pressure when quoting molar volume.
+                Distinguish mass number from relative atomic mass, and valency from oxidation state.</div>
+        </section>
+        <p class="small">SS3 Chemistry • Self-contained responsive HTML • Embedded styling and diagrams • No external
+            libraries or internet connection required.</p>
+    </main>
+</body>
+
+</html>

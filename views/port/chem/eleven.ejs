@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Chemistry: Chlorine and Its Compounds</title>
+    <style>
+        :root {
+            --ink: #182338;
+            --muted: #5b687b;
+            --blue: #174ea6;
+            --pale: #edf4ff;
+            --line: #d9e2ef;
+            --green: #eaf7ee;
+            --gold: #fff5d9
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f2f5fa;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        .wrap {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 15px 55px
+        }
+
+        .paper {
+            background: #fff;
+            padding: clamp(18px, 4vw, 42px);
+            border-radius: 15px;
+            box-shadow: 0 8px 28px #1c315014
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: #102d58;
+            line-height: 1.25
+        }
+
+        h1 {
+            font-size: clamp(29px, 5vw, 42px);
+            margin: 8px 0
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 42px;
+            border-bottom: 2px solid var(--line);
+            padding-bottom: 9px
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 27px
+        }
+
+        h4 {
+            font-size: 17px;
+            margin-top: 20px
+        }
+
+        p {
+            margin: 10px 0
+        }
+
+        li {
+            margin: 5px 0
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: .09em;
+            text-transform: uppercase;
+            color: var(--blue);
+            font-weight: bold
+        }
+
+        .lead {
+            font-size: 18px;
+            color: #3e4d63
+        }
+
+        .meta,
+        .small {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .toc {
+            background: var(--pale);
+            border: 1px solid #d7e5fb;
+            border-radius: 11px;
+            padding: 17px 20px;
+            margin: 24px 0
+        }
+
+        .toc ol {
+            columns: 2;
+            column-gap: 35px;
+            padding-left: 22px
+        }
+
+        .toc li {
+            break-inside: avoid
+        }
+
+        .note,
+        .example,
+        .warning {
+            padding: 14px 17px;
+            border-radius: 10px;
+            margin: 15px 0
+        }
+
+        .note {
+            background: var(--pale);
+            border-left: 4px solid var(--blue)
+        }
+
+        .example {
+            background: var(--green);
+            border-left: 4px solid #26814a
+        }
+
+        .warning {
+            background: var(--gold);
+            border-left: 4px solid #d39a16
+        }
+
+        .formula {
+            background: #f5f7fb;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 12px 15px;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+            font-size: 14px
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 10px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eaf1fb;
+            color: #16345e
+        }
+
+        .diagram {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 18px auto;
+            background: #fbfdff;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 10px
+        }
+
+        .q {
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            padding: 13px 15px;
+            margin: 12px 0
+        }
+
+        .answer {
+            color: #1d613a;
+            font-weight: 600
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            margin-top: 40px;
+            padding-top: 17px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media(max-width:650px) {
+            .wrap {
+                padding: 9px
+            }
+
+            .paper {
+                padding: 18px 15px
+            }
+
+            .toc ol {
+                columns: 1
+            }
+
+            table {
+                display: block;
+                overflow-x: auto
+            }
+
+            h2 {
+                font-size: 22px
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .wrap {
+                padding: 0
+            }
+
+            .paper {
+                box-shadow: none;
+                padding: 0
+            }
+
+            h2,
+            h3 {
+                break-after: avoid
+            }
+
+            table,
+            .note,
+            .example {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <article class="paper">
+            <div class="eyebrow">Senior Secondary Chemistry • SS3</div>
+            <h1>Chlorine and Its Common Compounds</h1>
+            <p class="lead">A detailed lesson on the occurrence, preparation, physical and chemical properties, uses of
+                chlorine, and the preparation, properties and uses of important chlorine compounds.</p>
+            <p class="meta">Lesson note • Equations • Laboratory methods • Industrial processes • Worked examples •
+                Revision questions</p>
+            <div class="toc"><b>Contents</b>
+                <ol>
+                    <li>Introduction and position in the periodic table</li>
+                    <li>Occurrence and natural sources</li>
+                    <li>Preparation of chlorine in the laboratory</li>
+                    <li>Industrial preparation</li>
+                    <li>Collection, drying and identification</li>
+                    <li>Physical properties of chlorine</li>
+                    <li>Chemical properties of chlorine</li>
+                    <li>Uses of chlorine</li>
+                    <li>Common chlorine compounds</li>
+                    <li>Hydrogen chloride and hydrochloric acid</li>
+                    <li>Sodium chloride</li>
+                    <li>Sodium hydroxide and sodium hypochlorite</li>
+                    <li>Bleaching powder</li>
+                    <li>Potassium chloride and other chlorides</li>
+                    <li>Chlorates and perchlorates</li>
+                    <li>Revision questions and answers</li>
+                </ol>
+            </div>
+
+            <h2>1. Introduction to chlorine</h2>
+            <p>Chlorine is a chemical element with the symbol <b>Cl</b> and atomic number <b>17</b>. It belongs to Group
+                17 of the periodic table, the halogen family. Its relative atomic mass is approximately 35.5.</p>
+            <p>At ordinary room temperature, chlorine exists as a diatomic molecule, <b>Cl₂</b>. Each molecule contains
+                two chlorine atoms joined by a covalent bond. Chlorine is a reactive non-metal and a strong oxidising
+                agent.</p>
+            <div class="formula">Electronic configuration of chlorine: 1s² 2s² 2p⁶ 3s² 3p⁵<br>Shell arrangement: 2, 8, 7
+            </div>
+            <p>Chlorine has seven electrons in its outermost shell. It commonly gains one electron to form the chloride
+                ion, Cl⁻, in ionic compounds.</p>
+            <div class="note"><b>Do not confuse these terms:</b> chlorine (Cl₂) is the element; chloride (Cl⁻) is its
+                negative ion; a chloride is a compound containing chloride ions, such as sodium chloride (NaCl).</div>
+
+            <h2>2. Occurrence and natural sources</h2>
+            <p>Because chlorine is very reactive, it is not normally found as free Cl₂ in nature. It occurs mainly in
+                combined forms as chloride salts.</p>
+            <ul>
+                <li><b>Sea water:</b> contains dissolved sodium chloride and other chloride salts.</li>
+                <li><b>Rock salt (halite):</b> naturally occurring sodium chloride deposits.</li>
+                <li><b>Brines:</b> underground or concentrated salt solutions containing dissolved chlorides.</li>
+                <li><b>Living organisms:</b> chloride ions occur in body fluids and help maintain fluid and electrolyte
+                    balance.</li>
+            </ul>
+            <p>Important minerals containing chlorine include halite (NaCl) and sylvite (KCl).</p>
+
+            <h2>3. Preparation of chlorine in the laboratory</h2>
+            <p>Chlorine can be prepared in the laboratory by oxidising concentrated hydrochloric acid using a suitable
+                oxidising agent. A common school-laboratory method uses manganese(IV) oxide (manganese dioxide), MnO₂.
+            </p>
+            <div class="formula">MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂</div>
+            <p><b>Explanation:</b> manganese(IV) oxide oxidises chloride ions from hydrochloric acid to chlorine gas.
+                Manganese(IV) is reduced to manganese(II).</p>
+            <h3>Apparatus and arrangement</h3>
+            <p>The reaction is carried out in a suitable flask with a controlled heating source, a dropping arrangement
+                for the acid, and a delivery tube leading through suitable washing/drying arrangements to a gas jar. In
+                a properly equipped laboratory, the gas is collected in a fume cupboard by downward delivery (upward
+                displacement of air).</p>
+            <svg class="diagram" viewBox="0 0 720 300" role="img"
+                aria-label="Schematic of laboratory chlorine preparation">
+                <path
+                    d="M80 170 L80 115 Q80 95 100 95 L175 95 Q195 95 195 115 L195 170 Q195 205 160 205 L115 205 Q80 205 80 170Z"
+                    fill="#e8f0ff" stroke="#244c82" stroke-width="3" />
+                <path d="M92 150 Q137 138 183 150 L183 177 Q137 192 92 177Z" fill="#d7e8fb" />
+                <text x="137" y="125" text-anchor="middle" font-size="13" fill="#17365f">MnO₂ + HCl</text>
+                <path d="M155 95 L155 55 L230 55 L230 100" fill="none" stroke="#244c82" stroke-width="4" />
+                <path d="M230 100 L230 145 L280 145 L280 120 L340 120" fill="none" stroke="#244c82" stroke-width="4" />
+                <rect x="340" y="93" width="100" height="85" rx="9" fill="#eaf7ee" stroke="#26714a" stroke-width="3" />
+                <text x="390" y="128" text-anchor="middle" font-size="13" fill="#205b39">Drying</text><text x="390"
+                    y="146" text-anchor="middle" font-size="12" fill="#205b39">unit</text>
+                <path d="M440 135 L510 135 L510 95" fill="none" stroke="#244c82" stroke-width="4" />
+                <path d="M480 75 L570 75 L570 225 L480 225Z" fill="#f3f6fa" stroke="#244c82" stroke-width="3" />
+                <path d="M490 205 L560 205" stroke="#91a4bc" stroke-width="2" />
+                <text x="525" y="55" text-anchor="middle" font-size="13" fill="#17365f">Gas jar</text>
+                <text x="525" y="160" text-anchor="middle" font-size="13" fill="#17365f">Cl₂</text>
+                <path d="M120 235 L185 235" stroke="#444" stroke-width="4" />
+                <path d="M135 235 L135 215 M170 235 L170 215" stroke="#444" stroke-width="3" />
+                <path d="M130 220 Q150 195 175 220" fill="none" stroke="#e58b26" stroke-width="4" />
+                <text x="150" y="260" text-anchor="middle" font-size="12" fill="#555">Gentle heat</text>
+                <text x="360" y="285" text-anchor="middle" font-size="12" fill="#586579">Simplified teaching schematic;
+                    actual apparatus must be assembled by trained laboratory staff.</text>
+            </svg>
+            <h3>Procedure and observations</h3>
+            <ol>
+                <li>Place manganese(IV) oxide in a suitable reaction flask.</li>
+                <li>Add concentrated hydrochloric acid slowly through a controlled addition arrangement.</li>
+                <li>Warm gently if required by the approved laboratory procedure.</li>
+                <li>Pass the gas through a suitable drying agent, commonly concentrated sulfuric acid.</li>
+                <li>Collect chlorine by downward delivery because it is denser than air and dissolves/reacts in water.
+                </li>
+            </ol>
+            <p><b>Observation:</b> a greenish-yellow gas is produced. The reaction mixture contains manganese(II)
+                chloride and water.</p>
+            <div class="warning"><b>Serious safety warning:</b> chlorine is poisonous and can damage the lungs. This is
+                a description of a school chemistry method, not a home experiment. Chlorine must only be prepared by
+                trained personnel in a functioning fume cupboard using approved small-scale procedures and appropriate
+                protective equipment. Never mix household bleach with acids, toilet cleaners or ammonia; dangerous gases
+                can be released.</div>
+
+            <h2>4. Industrial preparation of chlorine</h2>
+            <p>Industrially, chlorine is produced mainly by the <b>electrolysis of concentrated aqueous sodium chloride
+                    solution (brine)</b>. This is called the chlor-alkali process because chlorine, hydrogen and sodium
+                hydroxide are produced.</p>
+            <div class="formula">Overall equation:<br>2NaCl(aq) + 2H₂O(l) → Cl₂(g) + H₂(g) + 2NaOH(aq)</div>
+            <h3>Electrode reactions</h3>
+            <p><b>At the anode (positive electrode):</b> chloride ions lose electrons and are oxidised to chlorine gas.
+            </p>
+            <div class="formula">2Cl⁻(aq) → Cl₂(g) + 2e⁻</div>
+            <p><b>At the cathode (negative electrode):</b> water gains electrons and is reduced to hydrogen gas and
+                hydroxide ions.</p>
+            <div class="formula">2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)</div>
+            <p>Sodium ions remain in solution and combine with hydroxide ions to give sodium hydroxide solution.
+                Industrial cells use membranes or other separation systems to prevent the products from mixing and
+                reacting.</p>
+            <h3>Uses of the products</h3>
+            <ul>
+                <li>Chlorine: manufacture of PVC, disinfectants and many chemicals.</li>
+                <li>Hydrogen: chemical manufacture and other industrial processes.</li>
+                <li>Sodium hydroxide: manufacture of soap, paper, detergents and other chemicals.</li>
+            </ul>
+
+            <h2>5. Collection, drying and identification of chlorine</h2>
+            <h3>Collection</h3>
+            <p>Chlorine is denser than air, so it can be collected by downward delivery (upward displacement of air). It
+                is not normally collected over water because it dissolves in water and reacts with it.</p>
+            <h3>Drying</h3>
+            <p>Concentrated sulfuric acid can be used to dry chlorine because it removes water vapour without readily
+                reacting with dry chlorine under the conditions used. The drying agent must not remove or react with the
+                gas being collected.</p>
+            <h3>Identification</h3>
+            <ul>
+                <li>Chlorine is greenish-yellow and has a choking smell, but never smell it directly.</li>
+                <li>Moist blue litmus paper is first turned red and then bleached white. The acidic moisture causes the
+                    red colour, and the bleaching action destroys the dye.</li>
+                <li>Chlorine turns damp starch–potassium iodide paper blue-black because it liberates iodine, which
+                    forms a blue-black complex with starch.</li>
+            </ul>
+            <div class="formula">Cl₂ + 2I⁻ → 2Cl⁻ + I₂</div>
+
+            <h2>6. Physical properties of chlorine</h2>
+            <ol>
+                <li>Chlorine is a greenish-yellow gas at room temperature.</li>
+                <li>It has a sharp, choking and irritating smell. It must never be identified by directly inhaling it.
+                </li>
+                <li>It is denser than air.</li>
+                <li>It is moderately soluble in water and forms chlorine water.</li>
+                <li>It can be liquefied by cooling and/or applying pressure.</li>
+                <li>It is a non-metal and exists as diatomic Cl₂ molecules.</li>
+                <li>It does not support ordinary combustion, although it reacts with many substances.</li>
+            </ol>
+            <table>
+                <tr>
+                    <th>Property</th>
+                    <th>Information</th>
+                </tr>
+                <tr>
+                    <td>Symbol</td>
+                    <td>Cl</td>
+                </tr>
+                <tr>
+                    <td>Molecular formula</td>
+                    <td>Cl₂</td>
+                </tr>
+                <tr>
+                    <td>Atomic number</td>
+                    <td>17</td>
+                </tr>
+                <tr>
+                    <td>Relative atomic mass</td>
+                    <td>About 35.5</td>
+                </tr>
+                <tr>
+                    <td>Relative molecular mass of Cl₂</td>
+                    <td>About 71</td>
+                </tr>
+                <tr>
+                    <td>Physical state at room temperature</td>
+                    <td>Gas</td>
+                </tr>
+                <tr>
+                    <td>Colour</td>
+                    <td>Greenish-yellow</td>
+                </tr>
+            </table>
+
+            <h2>7. Chemical properties of chlorine</h2>
+            <h3>7.1 Reaction with metals</h3>
+            <p>Chlorine reacts with many metals to form metal chlorides. It acts as an oxidising agent.</p>
+            <div class="formula">2Na + Cl₂ → 2NaCl</div>
+            <div class="formula">2Fe + 3Cl₂ → 2FeCl₃</div>
+            <p>Iron forms iron(III) chloride when it reacts with excess chlorine.</p>
+            <h3>7.2 Reaction with hydrogen</h3>
+            <p>Hydrogen reacts with chlorine to form hydrogen chloride gas. The reaction can be initiated by light and
+                may be explosive in a mixture of the gases.</p>
+            <div class="formula">H₂ + Cl₂ → 2HCl</div>
+            <h3>7.3 Reaction with water</h3>
+            <p>Chlorine dissolves in water and reacts reversibly to form hydrochloric acid and hypochlorous acid.</p>
+            <div class="formula">Cl₂ + H₂O ⇌ HCl + HClO</div>
+            <p>Hypochlorous acid (HClO) is responsible for much of the bleaching and disinfecting action of chlorine
+                water. Chlorine water gradually loses its effectiveness when exposed to light because hypochlorous acid
+                decomposes.</p>
+            <h3>7.4 Reaction with cold, dilute alkali</h3>
+            <p>Chlorine reacts with cold, dilute sodium hydroxide to form sodium chloride, sodium hypochlorite and
+                water.</p>
+            <div class="formula">Cl₂ + 2NaOH → NaCl + NaClO + H₂O</div>
+            <p>Sodium hypochlorite is the active bleaching and disinfecting substance in many household bleach products.
+            </p>
+            <h3>7.5 Reaction with hot, concentrated alkali</h3>
+            <p>With hot, concentrated sodium hydroxide, chlorine forms chloride and chlorate ions.</p>
+            <div class="formula">3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O</div>
+            <h3>7.6 Reaction with other non-metals</h3>
+            <ul>
+                <li>With phosphorus, chlorine forms phosphorus chlorides. Limited chlorine can produce PCl₃; excess
+                    chlorine can produce PCl₅.</li>
+                <li>With sulfur, chlorine can form sulfur chlorides under suitable conditions.</li>
+            </ul>
+            <div class="formula">P₄ + 6Cl₂ → 4PCl₃<br>P₄ + 10Cl₂ → 4PCl₅</div>
+            <h3>7.7 Bleaching action</h3>
+            <p>Chlorine bleaches many coloured substances in the presence of moisture. It forms hypochlorous acid, which
+                can produce reactive oxygen-containing species that oxidise coloured compounds into less-coloured
+                substances. The bleaching is therefore generally described as <b>oxidation</b> and requires moisture.
+            </p>
+            <h3>7.8 Oxidising action and displacement</h3>
+            <p>Chlorine is a stronger oxidising agent than bromine and iodine. It can displace them from solutions of
+                their salts.</p>
+            <div class="formula">Cl₂ + 2KBr → 2KCl + Br₂<br>Cl₂ + 2KI → 2KCl + I₂</div>
+            <p>In these reactions, chlorine gains electrons to form chloride ions, while bromide or iodide ions lose
+                electrons to form the free halogen.</p>
+
+            <h2>8. Uses of chlorine</h2>
+            <ul>
+                <li><b>Water disinfection:</b> controlled chlorination helps kill disease-causing microorganisms in
+                    drinking water and swimming pools.</li>
+                <li><b>Manufacture of PVC:</b> chlorine is used to manufacture vinyl chloride, the monomer used to make
+                    polyvinyl chloride plastics.</li>
+                <li><b>Bleaching:</b> chlorine compounds are used in the bleaching of paper pulp and textiles.</li>
+                <li><b>Disinfectants:</b> hypochlorite solutions are used on suitable surfaces and equipment according
+                    to product directions.</li>
+                <li><b>Chemical manufacture:</b> chlorine is used to manufacture hydrochloric acid and many organic and
+                    inorganic chemicals.</li>
+                <li><b>Production of chlorinated solvents and intermediates:</b> used in specialised industrial
+                    processes, subject to environmental and safety controls.</li>
+            </ul>
+            <div class="warning"><b>Public-health note:</b> chlorine is useful only at controlled concentrations and
+                under approved procedures. Concentrated chlorine gas is poisonous. Never use chlorine gas directly to
+                disinfect household spaces.</div>
+
+            <h2>9. Common compounds of chlorine</h2>
+            <p>Chlorine forms many compounds. Some contain chloride ions (Cl⁻), while others contain chlorine in
+                positive oxidation states, such as hypochlorites (ClO⁻) and chlorates (ClO₃⁻).</p>
+            <table>
+                <tr>
+                    <th>Compound</th>
+                    <th>Formula</th>
+                    <th>Important use</th>
+                </tr>
+                <tr>
+                    <td>Hydrogen chloride / hydrochloric acid</td>
+                    <td>HCl</td>
+                    <td>Metal cleaning, chemical manufacture, laboratory reagent</td>
+                </tr>
+                <tr>
+                    <td>Sodium chloride</td>
+                    <td>NaCl</td>
+                    <td>Food seasoning, preservation, brine and chemical manufacture</td>
+                </tr>
+                <tr>
+                    <td>Potassium chloride</td>
+                    <td>KCl</td>
+                    <td>Fertiliser and laboratory reagent</td>
+                </tr>
+                <tr>
+                    <td>Calcium chloride</td>
+                    <td>CaCl₂</td>
+                    <td>Moisture absorber and de-icing agent</td>
+                </tr>
+                <tr>
+                    <td>Sodium hydroxide</td>
+                    <td>NaOH</td>
+                    <td>Soap, paper and chemical manufacture; produced alongside chlorine in brine electrolysis</td>
+                </tr>
+                <tr>
+                    <td>Sodium hypochlorite</td>
+                    <td>NaClO / NaOCl</td>
+                    <td>Household bleach and disinfection</td>
+                </tr>
+                <tr>
+                    <td>Calcium oxychloride (traditional bleaching-powder formula)</td>
+                    <td>CaOCl₂</td>
+                    <td>Bleaching and disinfection; actual commercial material is a mixture</td>
+                </tr>
+                <tr>
+                    <td>Potassium chlorate</td>
+                    <td>KClO₃</td>
+                    <td>Oxidising agent in controlled industrial applications and laboratory demonstrations</td>
+                </tr>
+            </table>
+
+            <h2>10. Hydrogen chloride and hydrochloric acid</h2>
+            <h3>Formula and nature</h3>
+            <p>Hydrogen chloride has the formula HCl. It is a colourless, pungent gas that dissolves very readily in
+                water. Its aqueous solution is called hydrochloric acid, a strong acid because it ionises almost
+                completely in dilute aqueous solution.</p>
+            <div class="formula">HCl(g) → HCl(aq)<br>HCl(aq) + H₂O(l) → H₃O⁺(aq) + Cl⁻(aq)</div>
+            <h3>Preparation of hydrogen chloride gas</h3>
+            <p>In a laboratory, hydrogen chloride gas can be prepared by reacting solid sodium chloride with
+                concentrated sulfuric acid under controlled conditions.</p>
+            <div class="formula">NaCl(s) + H₂SO₄(conc) → NaHSO₄(s) + HCl(g)</div>
+            <p>On stronger heating or with a suitable proportion of reactants, further reaction can occur:</p>
+            <div class="formula">2NaCl(s) + H₂SO₄(conc) → Na₂SO₄(s) + 2HCl(g)</div>
+            <p>Hydrogen chloride is very soluble in water, so it is not collected over water. In laboratory
+                demonstrations it is collected by downward displacement of air in a dry gas jar. This preparation must
+                be carried out in a fume cupboard.</p>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>Colourless gas with a sharp, choking smell.</li>
+                <li>Denser than air.</li>
+                <li>Very soluble in water, producing hydrochloric acid.</li>
+                <li>Moist HCl gas forms white fumes in moist air due to tiny droplets of hydrochloric acid.</li>
+            </ul>
+            <h3>Chemical properties of hydrochloric acid</h3>
+            <p>It shows the normal reactions of acids:</p>
+            <table>
+                <tr>
+                    <th>Reaction</th>
+                    <th>Example equation</th>
+                </tr>
+                <tr>
+                    <td>With reactive metals</td>
+                    <td>Zn + 2HCl → ZnCl₂ + H₂</td>
+                </tr>
+                <tr>
+                    <td>With bases</td>
+                    <td>HCl + NaOH → NaCl + H₂O</td>
+                </tr>
+                <tr>
+                    <td>With metal oxides</td>
+                    <td>CuO + 2HCl → CuCl₂ + H₂O</td>
+                </tr>
+                <tr>
+                    <td>With carbonates</td>
+                    <td>CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O</td>
+                </tr>
+            </table>
+            <h3>Uses</h3>
+            <ul>
+                <li>Pickling and cleaning the surface of some metals before further processing.</li>
+                <li>Manufacture of chloride salts and other chemicals.</li>
+                <li>Laboratory acid and analytical reagent.</li>
+                <li>pH adjustment and industrial processing under controlled conditions.</li>
+            </ul>
+
+            <h2>11. Sodium chloride (common salt)</h2>
+            <p>Sodium chloride has the formula NaCl. It is an ionic compound made of Na⁺ and Cl⁻ ions in a giant crystal
+                lattice.</p>
+            <h3>Preparation</h3>
+            <ul>
+                <li>Obtained naturally by mining rock salt.</li>
+                <li>Obtained from sea water or brine by evaporation and crystallisation.</li>
+                <li>Prepared in the laboratory by neutralising hydrochloric acid with sodium hydroxide, followed by
+                    evaporation and crystallisation.</li>
+            </ul>
+            <div class="formula">HCl + NaOH → NaCl + H₂O</div>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>White or colourless crystalline solid in pure form.</li>
+                <li>Soluble in water.</li>
+                <li>High melting point because of strong electrostatic attraction in its ionic lattice.</li>
+                <li>Conducts electricity when molten or dissolved in water, but not when solid, because its ions are
+                    mobile only in the molten or aqueous state.</li>
+            </ul>
+            <h3>Chemical properties</h3>
+            <ul>
+                <li>Aqueous sodium chloride conducts electricity and can be electrolysed.</li>
+                <li>With concentrated sulfuric acid, it releases hydrogen chloride gas.</li>
+                <li>It reacts with silver nitrate solution to give a white precipitate of silver chloride.</li>
+            </ul>
+            <div class="formula">NaCl + AgNO₃ → AgCl(s) + NaNO₃</div>
+            <h3>Uses</h3>
+            <ul>
+                <li>Food seasoning and preservation.</li>
+                <li>Raw material for industrial production of chlorine, hydrogen and sodium hydroxide.</li>
+                <li>Preparation of saline solutions when manufactured to the required medical standard.</li>
+                <li>Some industrial processes, water treatment and chemical manufacture.</li>
+            </ul>
+
+            <h2>12. Sodium hydroxide and sodium hypochlorite</h2>
+            <h3>12.1 Sodium hydroxide (caustic soda), NaOH</h3>
+            <p>Sodium hydroxide is a strong alkali. It is produced industrially by electrolysis of concentrated brine in
+                the chlor-alkali process.</p>
+            <div class="formula">2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂</div>
+            <p><b>Physical properties:</b> white solid; highly soluble in water; dissolving it releases considerable
+                heat; absorbs moisture and carbon dioxide from air.</p>
+            <p><b>Chemical properties:</b> neutralises acids; reacts with acidic oxides such as carbon dioxide; reacts
+                with some metals such as aluminium under suitable conditions, releasing hydrogen; reacts with fats in
+                soap manufacture.</p>
+            <div class="formula">NaOH + HCl → NaCl + H₂O<br>2NaOH + CO₂ → Na₂CO₃ + H₂O</div>
+            <p><b>Uses:</b> manufacture of soap and detergents, paper production, drain-cleaning products, textile
+                processing and chemical manufacture.</p>
+            <h3>12.2 Sodium hypochlorite, NaClO or NaOCl</h3>
+            <p>Sodium hypochlorite is the active chlorine-containing ingredient in many liquid bleach products. It is
+                made by passing chlorine into cold, dilute sodium hydroxide under controlled industrial conditions.</p>
+            <div class="formula">Cl₂ + 2NaOH → NaCl + NaClO + H₂O</div>
+            <p><b>Physical properties:</b> commonly supplied as a pale yellow-green aqueous solution with a
+                characteristic bleach smell; it is not normally isolated as a stable pure solid for household use.</p>
+            <p><b>Chemical properties:</b> it is an oxidising agent; it can bleach coloured substances; it decomposes
+                over time, especially with heat, light or contamination; acidification can release toxic chlorine gas.
+            </p>
+            <p><b>Uses:</b> controlled disinfection of suitable surfaces and water systems, laundry bleaching and stain
+                removal when used according to the manufacturer's instructions.</p>
+            <div class="warning"><b>Never mix bleach with acids, vinegar, toilet cleaners or ammonia.</b> Mixing bleach
+                with acids can release chlorine gas; mixing it with ammonia can form dangerous chloramine gases. Use
+                products only as labelled, with ventilation.</div>
+
+            <h2>13. Bleaching powder</h2>
+            <p>Bleaching powder is the traditional name for a chlorine-containing bleaching and disinfecting material
+                often represented in school chemistry as calcium oxychloride, CaOCl₂. Commercial bleaching powder is not
+                a perfectly pure single compound; it is a mixture whose composition can vary.</p>
+            <h3>Preparation</h3>
+            <p>It is traditionally prepared by passing dry chlorine gas over dry slaked lime, Ca(OH)₂, under controlled
+                industrial conditions.</p>
+            <div class="formula">Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O</div>
+            <p>The equation is the conventional school-level representation. The actual product is chemically more
+                complex and may contain several calcium-containing chlorine species.</p>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>Usually a white or pale powder.</li>
+                <li>Has a characteristic smell of chlorine, especially when damp or decomposing.</li>
+                <li>Partly soluble in water; commercial material may leave an insoluble residue.</li>
+                <li>It gradually loses available chlorine on exposure to air, moisture and heat.</li>
+            </ul>
+            <h3>Chemical properties</h3>
+            <ul>
+                <li>It acts as an oxidising and bleaching agent in the presence of moisture.</li>
+                <li>Dilute acids liberate chlorine from it.</li>
+                <li>It reacts with carbon dioxide and moisture in air, slowly losing available chlorine.</li>
+            </ul>
+            <div class="formula">CaOCl₂ + 2HCl → CaCl₂ + H₂O + Cl₂</div>
+            <h3>Uses</h3>
+            <ul>
+                <li>Disinfection of water under controlled dosing.</li>
+                <li>Bleaching cotton, linen and paper pulp in suitable industrial processes.</li>
+                <li>Disinfection of some surfaces and sanitation applications according to approved directions.</li>
+            </ul>
+            <div class="warning">Bleaching powder is an oxidising chemical. Keep it dry and away from acids, ammonia,
+                fuels and other incompatible materials. Do not mix it with household cleaners.</div>
+
+            <h2>14. Potassium chloride and other important chlorides</h2>
+            <h3>14.1 Potassium chloride (KCl)</h3>
+            <p><b>Preparation:</b> obtained from mineral deposits such as sylvite, extracted from potash ores or
+                prepared by neutralising potassium hydroxide with hydrochloric acid.</p>
+            <div class="formula">KOH + HCl → KCl + H₂O</div>
+            <p><b>Physical properties:</b> white crystalline ionic solid, soluble in water, high melting point and
+                conducts electricity when molten or dissolved.</p>
+            <p><b>Chemical properties:</b> gives a lilac flame colour in a suitable flame test; chloride ions give a
+                white precipitate with silver nitrate solution.</p>
+            <p><b>Uses:</b> potash fertiliser, laboratory reagent and a source of potassium ions in appropriately
+                formulated products.</p>
+            <h3>14.2 Calcium chloride (CaCl₂)</h3>
+            <p><b>Preparation:</b> can be prepared by reacting calcium carbonate with hydrochloric acid and then
+                concentrating the solution to crystallise the salt.</p>
+            <div class="formula">CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O</div>
+            <p><b>Physical properties:</b> white crystalline solid; very soluble in water; strongly absorbs moisture
+                from the air and is deliquescent.</p>
+            <p><b>Chemical properties:</b> forms a white precipitate of calcium carbonate when treated with soluble
+                carbonate ions; reacts with silver nitrate to give silver chloride precipitate.</p>
+            <p><b>Uses:</b> drying agent for some gases and liquids, dust control, de-icing and moisture absorption.</p>
+            <h3>14.3 Silver chloride (AgCl)</h3>
+            <p><b>Preparation:</b> mixing a soluble chloride solution with silver nitrate gives a white precipitate.</p>
+            <div class="formula">AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)</div>
+            <p><b>Physical properties:</b> white solid, practically insoluble in water, darkens on exposure to light.
+            </p>
+            <p><b>Chemical property:</b> it is photosensitive and decomposes in light, producing silver and
+                chlorine-containing products.</p>
+            <p><b>Use:</b> used in some photographic and optical applications and as a laboratory test for chloride
+                ions.</p>
+
+            <h2>15. Chlorates and perchlorates</h2>
+            <h3>15.1 Potassium chlorate (KClO₃)</h3>
+            <p>Potassium chlorate is an ionic compound containing K⁺ and chlorate ions, ClO₃⁻. Chlorine has oxidation
+                state +5 in the chlorate ion.</p>
+            <p><b>Preparation:</b> it can be produced industrially through controlled electrochemical or chemical
+                processes involving chloride solutions and chlorate formation. It is not appropriate to prepare it as a
+                home experiment.</p>
+            <p><b>Physical properties:</b> white crystalline solid; soluble in water, with solubility increasing as
+                temperature rises.</p>
+            <p><b>Chemical properties:</b> strong oxidising agent; on heating it decomposes, producing oxygen and
+                potassium chloride. The reaction is often used to illustrate oxygen preparation in controlled school
+                demonstrations.</p>
+            <div class="formula">2KClO₃ → 2KCl + 3O₂</div>
+            <p><b>Uses:</b> specialised industrial oxidising applications and some controlled laboratory demonstrations.
+                Its use in matches and pyrotechnic formulations is subject to strict safety and regulatory controls.</p>
+            <div class="warning"><b>Safety:</b> chlorates are powerful oxidisers and can react violently with
+                combustible or reducing materials. Do not grind, mix, heat or experiment with chlorates outside an
+                authorised laboratory procedure.</div>
+            <h3>15.2 Sodium chlorate (NaClO₃)</h3>
+            <p><b>Preparation:</b> produced industrially by electrolysis of concentrated sodium chloride solutions under
+                controlled conditions.</p>
+            <p><b>Properties:</b> white crystalline, water-soluble solid and strong oxidising agent.</p>
+            <p><b>Uses:</b> mainly industrial manufacture of chlorine dioxide for pulp bleaching and other specialised
+                chemical processes. It is not a household chemical.</p>
+            <h3>15.3 Perchlorates</h3>
+            <p>Perchlorates contain the perchlorate ion, ClO₄⁻, in which chlorine has oxidation state +7. Examples
+                include sodium perchlorate (NaClO₄) and potassium perchlorate (KClO₄). They are strong oxidising salts
+                and have specialised industrial uses. Their preparation and handling require strict safety controls.</p>
+
+            <h2>16. Chloride-ion test</h2>
+            <p>A common laboratory test for chloride ions is to acidify the sample with dilute nitric acid and then add
+                silver nitrate solution.</p>
+            <div class="formula">Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</div>
+            <p>A white precipitate of silver chloride forms. It dissolves in dilute ammonia solution only to a limited
+                extent? More accurately, AgCl dissolves in dilute ammonia solution by forming a complex ion,
+                [Ag(NH₃)₂]⁺, and can re-precipitate when acid is added.</p>
+            <div class="formula">AgCl(s) + 2NH₃(aq) ⇌ [Ag(NH₃)₂]⁺(aq) + Cl⁻(aq)</div>
+            <p>Nitric acid is used for acidification rather than hydrochloric acid because hydrochloric acid itself
+                contains chloride ions and would interfere with the test.</p>
+
+            <h2>17. Worked examples</h2>
+            <div class="example"><b>Example 1: Calculate the relative molecular mass of chlorine gas,
+                    Cl₂.</b><br>Relative atomic mass of Cl ≈ 35.5.<br>Mr(Cl₂) = 2 × 35.5 = <b>71</b>.</div>
+            <div class="example"><b>Example 2: Write the balanced equation for chlorine reacting with sodium hydroxide
+                    when cold and dilute.</b><br>Cl₂ + 2NaOH → NaCl + NaClO + H₂O.</div>
+            <div class="example"><b>Example 3: What volume of chlorine is theoretically produced when 2 moles of sodium
+                    chloride react completely in the chlor-alkali process?</b><br>From 2NaCl + 2H₂O → Cl₂ + H₂ + 2NaOH,
+                2 moles of NaCl produce 1 mole of Cl₂. At the molar gas volume used in the question, 1 mole occupies
+                that stated molar volume. At 0°C and 1 atm, this is approximately 22.4 dm³; at 25°C and 1 atm,
+                approximately 24.5 dm³.</div>
+            <div class="example"><b>Example 4: Why is chlorine collected by downward delivery rather than over
+                    water?</b><br>It is denser than air, so it can displace air downward, and it dissolves/reacts in
+                water, so collection over water would cause loss of the gas.</div>
+
+            <h2>18. Summary</h2>
+            <ul>
+                <li>Chlorine is a greenish-yellow, poisonous, diatomic gas with formula Cl₂ and atomic number 17.</li>
+                <li>It occurs naturally mainly as chloride salts, not as free chlorine gas.</li>
+                <li>In the laboratory it can be prepared by oxidising concentrated hydrochloric acid with manganese(IV)
+                    oxide.</li>
+                <li>Industrially it is produced by electrolysis of concentrated brine, alongside hydrogen and sodium
+                    hydroxide.</li>
+                <li>Chlorine is an oxidising agent; it reacts with metals, hydrogen, water and alkalis.</li>
+                <li>Its major uses include water disinfection and the manufacture of PVC, bleach and other chemicals.
+                </li>
+                <li>Important compounds include HCl, NaCl, NaOH, NaClO, bleaching powder, KCl, CaCl₂ and chlorates.</li>
+                <li>Chlorine gas, hypochlorites and chlorates can be hazardous and must be handled using approved safety
+                    procedures.</li>
+            </ul>
+
+            <h2>19. Revision questions</h2>
+            <div class="q"><b>1.</b> State the symbol, atomic number and molecular formula of chlorine.</div>
+            <div class="q"><b>2.</b> Why is chlorine not commonly found free in nature?</div>
+            <div class="q"><b>3.</b> Describe the laboratory preparation of chlorine and write the balanced equation.
+            </div>
+            <div class="q"><b>4.</b> Explain how chlorine is manufactured industrially from brine. Include the electrode
+                equations.</div>
+            <div class="q"><b>5.</b> State five physical properties of chlorine.</div>
+            <div class="q"><b>6.</b> Write balanced equations for chlorine reacting with (a) sodium, (b) hydrogen, and
+                (c) cold dilute sodium hydroxide.</div>
+            <div class="q"><b>7.</b> Explain the bleaching action of chlorine.</div>
+            <div class="q"><b>8.</b> Give four uses of chlorine.</div>
+            <div class="q"><b>9.</b> Distinguish between chlorine, chloride and hydrochloric acid.</div>
+            <div class="q"><b>10.</b> Describe the preparation, properties and uses of sodium chloride.</div>
+            <div class="q"><b>11.</b> What is the chlor-alkali process? Name its three main products.</div>
+            <div class="q"><b>12.</b> Describe the preparation, properties and uses of sodium hypochlorite.</div>
+            <div class="q"><b>13.</b> What is bleaching powder? Give its traditional school-level formula and
+                preparation equation.</div>
+            <div class="q"><b>14.</b> State two physical properties, two chemical properties and two uses of
+                hydrochloric acid.</div>
+            <div class="q"><b>15.</b> How would you test for chloride ions in a solution?</div>
+            <div class="q"><b>16.</b> Write the thermal decomposition equation for potassium chlorate.</div>
+            <div class="q"><b>17.</b> State three safety precautions when dealing with chlorine-containing chemicals.
+            </div>
+
+            <h2>20. Answers to revision questions</h2>
+            <ol>
+                <li class="answer">Symbol: Cl; atomic number: 17; molecular formula: Cl₂.</li>
+                <li class="answer">It is highly reactive and combines with other elements, especially metals, to form
+                    chlorides.</li>
+                <li class="answer">React manganese(IV) oxide with concentrated hydrochloric acid: MnO₂ + 4HCl → MnCl₂ +
+                    2H₂O + Cl₂. The gas is dried and collected by downward delivery in a fume cupboard.</li>
+                <li class="answer">Electrolyse concentrated brine. Anode: 2Cl⁻ → Cl₂ + 2e⁻. Cathode: 2H₂O + 2e⁻ → H₂ +
+                    2OH⁻. Overall: 2NaCl + 2H₂O → Cl₂ + H₂ + 2NaOH.</li>
+                <li class="answer">Greenish-yellow, gas at room temperature, choking smell, denser than air, soluble in
+                    water, can be liquefied.</li>
+                <li class="answer">(a) 2Na + Cl₂ → 2NaCl. (b) H₂ + Cl₂ → 2HCl. (c) Cl₂ + 2NaOH → NaCl + NaClO + H₂O.
+                </li>
+                <li class="answer">In moisture chlorine forms hypochlorous acid, which oxidises coloured substances into
+                    less-coloured products.</li>
+                <li class="answer">Water disinfection, manufacture of PVC, manufacture of bleach, paper/textile
+                    bleaching and chemical manufacture.</li>
+                <li class="answer">Chlorine is the element/gas Cl₂; chloride is the ion Cl⁻ or a salt containing it;
+                    hydrochloric acid is aqueous hydrogen chloride, HCl(aq).</li>
+                <li class="answer">It is obtained from rock salt or brine, or by neutralisation. It is a white
+                    crystalline, water-soluble ionic solid; it is used in food and as feedstock for the chlor-alkali
+                    process.</li>
+                <li class="answer">Electrolysis of brine; products are chlorine, hydrogen and sodium hydroxide.</li>
+                <li class="answer">It is made by passing chlorine into cold dilute NaOH: Cl₂ + 2NaOH → NaCl + NaClO +
+                    H₂O. It is an oxidising, bleaching aqueous solution used in disinfection and laundry bleaching.</li>
+                <li class="answer">Bleaching powder is a traditional chlorine-containing bleaching/disinfecting
+                    material, represented as CaOCl₂. Preparation: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O.</li>
+                <li class="answer">Physical: colourless gas (HCl) and very soluble in water. Chemical: reacts with
+                    metals to release hydrogen and neutralises bases. Uses: metal pickling, chloride manufacture and
+                    laboratory reagent.</li>
+                <li class="answer">Acidify the sample with dilute nitric acid, then add silver nitrate. A white AgCl
+                    precipitate indicates chloride ions.</li>
+                <li class="answer">2KClO₃ → 2KCl + 3O₂.</li>
+                <li class="answer">Use a fume cupboard and appropriate PPE; never inhale chlorine; never mix bleach with
+                    acids or ammonia; keep oxidisers away from combustible materials.</li>
+            </ol>
+            <footer><b>End of lesson note.</b> Equations and preparation methods are presented for syllabus learning.
+                Practical preparation or handling of chlorine and strong oxidising chemicals must only be performed by
+                trained personnel in an approved laboratory.</footer>
+        </article>
+    </main>
+</body>
+
+</html>

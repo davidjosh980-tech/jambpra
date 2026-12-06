@@ -1,0 +1,82 @@
+<%- include('../../partials/nav') %>
+<form action="/submit" method="post" class="pt-20 mr-64">
+    <div class="relative w-full flex items-center justify-center card">
+        <aside class="flex flex-col items-center fixed top-20 left-8">
+                <div class="bg-white rounded-full py-5 px-2">
+                    <i class="fa-solid fa-user fa-8x"></i>
+                </div>
+                <div>
+                    <p class="text-black text-2xl mt-12 font-bold flex flex-col items-center">REG. NUMBER: <br><span
+                            class="text-4xl text-white"></span></p>
+                </div>
+                <div class="flex w-full justify-center">
+                    <button formaction="/submit" formmethod="POST"
+                        class="submit text-blue-600 py-3 px-16 rounded-xl font-bold bg-white mt-4">SUBMIT</button>
+                </div>
+        </aside>
+        <div class="w-[64%] flex items-center justify-between px-20 gap-40 ml-20">
+            <div class="">
+                <div class="flex items-center justify-between mb-12">
+                    <a class="text-5xl font-bold text-blue-600" href="/phycbt">Physics</a>
+                    <div class="flex flex-col items-center">
+                        <%- include('../../partials/timer') %>
+                    </div>
+                </div>
+                <div class="flex items-center justify-around mb-6">
+                    <a class="text-xl font-bold text-white rounded-xl p-3 bg-blue-600" href="/mathcbt">Maths</a>
+                    <a class="text-xl font-bold text-white rounded-xl p-3 bg-blue-600" href="/engcbt">English</a>
+                    <a class="text-xl font-bold text-white rounded-xl p-3 bg-blue-600" href="/chemcbt">Chemistry</a>
+                </div>
+                <% questions.forEach((q)=> { %>
+                    <div>
+                        <div class="flex items-start">
+                            <span class="text-2xl bg-blue-600 p-4 mr-4 rounded-full font-extrabold">
+                                <%= q.id %>
+                            </span>
+
+                            <input type="hidden" name="currentIndex" value="<%= q.id %>">
+                            <div class="text-start text-blue-600 text-xl font-bold">
+                                <p class="questions">
+                                    <%= q.question %>
+                                </p>
+                            </div>
+                        </div>
+
+                        <% ['option_a', 'option_b' , 'option_c' , 'option_d' ].forEach(option=> { %>
+                            <label class="mb-3 flex cursor-pointer text-white items-center gap-3">
+                                <input type="radio" name="physics[<%= q.id %>]" value="<%= q[option] %>">
+                                <span>
+                                    <%= q[option] %>
+                                </span>
+                            </label>
+                        <% }); %>
+                    </div>
+                <% }); %>
+            </div>
+        </div>
+    </div>
+</form>
+
+<script>
+    let time = 2 * 60 * 60; // 2 hours in seconds
+
+    const timer = document.getElementById("timer");
+
+    const interval = setInterval(() => {
+        let hours = Math.floor(time / 3600);
+        let minutes = Math.floor((time % 3600) / 60);
+        let seconds = time % 60;
+
+        timer.textContent =
+            String(hours).padStart(2, "0") + ":" +
+            String(minutes).padStart(2, "0") + ":" +
+            String(seconds).padStart(2, "0");
+
+        if (time === 0) {
+            clearInterval(interval);
+            alert("Time is up!");
+        }
+
+        time--;
+    }, 1000);
+</script>

@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Chemistry: Periodic Table and Periodicity</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #586579;
+            --blue: #174ea6;
+            --pale: #edf4ff;
+            --line: #d8e1ee;
+            --gold: #fff5d9;
+            --green: #eaf8ef;
+            --paper: #fff
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f3f6fb;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        .wrap {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 16px 60px
+        }
+
+        .sheet {
+            background: var(--paper);
+            padding: clamp(18px, 4vw, 42px);
+            border-radius: 16px;
+            box-shadow: 0 8px 28px #15294b12
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.25;
+            color: #102b54
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 42px);
+            margin: 8px 0
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 42px;
+            padding-bottom: 9px;
+            border-bottom: 2px solid var(--line)
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 27px
+        }
+
+        h4 {
+            font-size: 17px;
+            margin-top: 20px
+        }
+
+        p {
+            margin: 10px 0
+        }
+
+        li {
+            margin: 5px 0
+        }
+
+        a {
+            color: var(--blue)
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            font-size: 12px
+        }
+
+        .lead {
+            font-size: 18px;
+            color: #35445c
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .toc {
+            background: var(--pale);
+            border: 1px solid #d7e6ff;
+            padding: 18px 22px;
+            border-radius: 12px;
+            margin: 25px 0
+        }
+
+        .toc ol {
+            columns: 2;
+            column-gap: 35px;
+            padding-left: 22px
+        }
+
+        .toc li {
+            break-inside: avoid
+        }
+
+        .note,
+        .example,
+        .warning {
+            padding: 14px 17px;
+            border-radius: 10px;
+            margin: 16px 0
+        }
+
+        .note {
+            background: var(--pale);
+            border-left: 4px solid var(--blue)
+        }
+
+        .example {
+            background: var(--green);
+            border-left: 4px solid #25834a
+        }
+
+        .warning {
+            background: var(--gold);
+            border-left: 4px solid #d49b17
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 10px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eaf1fb;
+            color: #16335e
+        }
+
+        .formula {
+            background: #f5f7fb;
+            border: 1px solid var(--line);
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-weight: 700;
+            overflow-wrap: anywhere
+        }
+
+        .diagram {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 18px auto;
+            background: #fbfdff;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 10px
+        }
+
+        .small {
+            font-size: 14px;
+            color: var(--muted)
+        }
+
+        .pill {
+            display: inline-block;
+            background: #e8effb;
+            color: #174ea6;
+            padding: 3px 9px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .q {
+            margin: 14px 0;
+            padding: 13px 15px;
+            border: 1px solid var(--line);
+            border-radius: 9px
+        }
+
+        .answer {
+            color: #1c6138;
+            font-weight: 600
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media(max-width:650px) {
+            .wrap {
+                padding: 10px
+            }
+
+            .sheet {
+                padding: 18px 15px;
+                border-radius: 10px
+            }
+
+            .toc ol {
+                columns: 1
+            }
+
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: normal
+            }
+
+            h2 {
+                font-size: 22px
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .wrap {
+                max-width: none;
+                padding: 0
+            }
+
+            .sheet {
+                box-shadow: none;
+                padding: 0
+            }
+
+            .toc {
+                break-inside: avoid
+            }
+
+            h2,
+            h3 {
+                break-after: avoid
+            }
+
+            table,
+            .example,
+            .note {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <article class="sheet">
+            <div class="eyebrow">Senior Secondary Chemistry • SS3</div>
+            <h1>The Periodic Table and Periodicity</h1>
+            <p class="lead">A comprehensive lesson on the arrangement of elements, electronic configuration, groups and
+                periods, classification of elements, periodic trends, and important families of the periodic table.</p>
+            <p class="meta">Study note • Definitions • Explanations • Tables • Worked examples • Revision questions</p>
+
+            <div class="toc"><strong>Contents</strong>
+                <ol>
+                    <li>Meaning and development of the periodic table</li>
+                    <li>Modern periodic law and arrangement</li>
+                    <li>Electronic configuration as the basis</li>
+                    <li>Groups, periods and blocks</li>
+                    <li>Metals, metalloids and non-metals</li>
+                    <li>Atomic and ionic radii</li>
+                    <li>Periodic properties and trends</li>
+                    <li>Families of elements</li>
+                    <li>Groups 1 and 2</li>
+                    <li>Groups 13–18 (old Groups 3–8)</li>
+                    <li>Transition elements</li>
+                    <li>Lanthanides and actinides</li>
+                    <li>Worked examples</li>
+                    <li>Revision questions and answers</li>
+                </ol>
+            </div>
+
+            <h2>1. Meaning and development of the periodic table</h2>
+            <p>The <b>periodic table</b> is an organised arrangement of chemical elements in order of increasing atomic
+                number, such that elements with similar chemical properties appear in the same vertical columns.</p>
+            <p>An <b>element</b> is a pure substance made up of atoms having the same atomic number. Each element has a
+                name, symbol and atomic number.</p>
+            <h3>Early attempts to classify elements</h3>
+            <ul>
+                <li><b>Dobereiner's triads:</b> he grouped some elements in threes with similar properties. The atomic
+                    mass of the middle element was approximately the average of the other two. The system could
+                    accommodate only a few elements.</li>
+                <li><b>Newlands' law of octaves:</b> when elements were arranged by increasing atomic mass, he observed
+                    that every eighth element had similar properties. It worked mainly for lighter elements and left no
+                    suitable gaps for undiscovered elements.</li>
+                <li><b>Mendeleev's periodic table:</b> he arranged elements mainly by increasing atomic mass and placed
+                    elements with similar properties together. He left gaps for undiscovered elements and correctly
+                    predicted some of their properties. Some placements did not fit a strict atomic-mass order.</li>
+                <li><b>Moseley's contribution:</b> work on X-ray spectra showed that atomic number, rather than atomic
+                    mass, is the correct basis for arranging elements.</li>
+            </ul>
+            <h3>Modern periodic law</h3>
+            <div class="formula">The physical and chemical properties of elements are periodic functions of their atomic
+                numbers.</div>
+            <p>This means that when elements are arranged in increasing atomic number, similar patterns of properties
+                recur at regular intervals because similar outer-electron arrangements recur.</p>
+
+            <h2>2. The modern periodic table</h2>
+            <p>The modern periodic table contains <b>7 horizontal periods</b> and <b>18 vertical groups</b>. Elements
+                are placed in order of increasing atomic number from left to right and from top to bottom.</p>
+            <ul>
+                <li><b>Periods</b> are horizontal rows.</li>
+                <li><b>Groups</b> are vertical columns.</li>
+                <li>The table is divided into s, p, d and f blocks according to the subshell receiving the last
+                    electron.</li>
+            </ul>
+            <svg class="diagram" viewBox="0 0 720 300" role="img"
+                aria-label="Simplified periodic table showing s, d, p and f blocks">
+                <rect x="25" y="30" width="110" height="65" rx="7" fill="#cfe3ff" /><text x="80" y="67"
+                    text-anchor="middle" font-size="18" font-weight="bold" fill="#153d73">s-block</text>
+                <rect x="145" y="105" width="300" height="65" rx="7" fill="#d9f1df" /><text x="295" y="142"
+                    text-anchor="middle" font-size="18" font-weight="bold" fill="#205b35">d-block</text>
+                <rect x="455" y="30" width="240" height="140" rx="7" fill="#ffe8c7" /><text x="575" y="105"
+                    text-anchor="middle" font-size="18" font-weight="bold" fill="#80500c">p-block</text>
+                <rect x="145" y="195" width="550" height="38" rx="7" fill="#eadcff" /><text x="420" y="220"
+                    text-anchor="middle" font-size="16" font-weight="bold" fill="#55328a">f-block: lanthanides and
+                    actinides</text>
+                <text x="80" y="260" text-anchor="middle" font-size="13" fill="#35445c">Groups 1–2</text><text x="295"
+                    y="260" text-anchor="middle" font-size="13" fill="#35445c">Groups 3–12</text><text x="575" y="260"
+                    text-anchor="middle" font-size="13" fill="#35445c">Groups 13–18</text>
+            </svg>
+            <p class="small">This is a block diagram, not a cell-by-cell periodic table. Helium is placed in Group 18
+                because of its chemical behaviour, although its electron configuration is 1s².</p>
+
+            <h2>3. Electronic configuration as the basis of the periodic table</h2>
+            <p><b>Electronic configuration</b> is the arrangement of electrons in the shells and subshells of an atom.
+                The atomic number of a neutral atom gives its number of electrons.</p>
+            <h3>Shells, subshells and orbitals</h3>
+            <ul>
+                <li>Principal shells are labelled n = 1, 2, 3, 4, and so on, or K, L, M, N.</li>
+                <li>Subshells are s, p, d and f.</li>
+                <li>An orbital can hold a maximum of two electrons with opposite spins.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Subshell</th>
+                    <th>Number of orbitals</th>
+                    <th>Maximum electrons</th>
+                </tr>
+                <tr>
+                    <td>s</td>
+                    <td>1</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>p</td>
+                    <td>3</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>d</td>
+                    <td>5</td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td>f</td>
+                    <td>7</td>
+                    <td>14</td>
+                </tr>
+            </table>
+            <h3>Rules for filling electrons</h3>
+            <ol>
+                <li><b>Aufbau principle:</b> electrons occupy lower-energy orbitals before higher-energy orbitals.</li>
+                <li><b>Pauli exclusion principle:</b> an orbital holds at most two electrons, and they must have
+                    opposite spins.</li>
+                <li><b>Hund's rule:</b> orbitals of equal energy are occupied singly before electrons pair up.</li>
+            </ol>
+            <p>The usual filling order begins: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d,
+                7p.</p>
+            <div class="example"><b>Example 1: Sodium, atomic number 11</b><br>It has 11 electrons: 1s² 2s² 2p⁶ 3s¹, or
+                shell arrangement 2,8,1. It has three occupied shells, so it is in Period 3. It has one outer-shell
+                electron, so it is in Group 1.</div>
+            <div class="example"><b>Example 2: Chlorine, atomic number 17</b><br>Configuration: 1s² 2s² 2p⁶ 3s² 3p⁵, or
+                2,8,7. It has three occupied shells (Period 3) and seven valence electrons (Group 17, formerly Group 7).
+            </div>
+            <div class="note"><b>Important:</b> for main-group elements, the number of occupied shells gives the period.
+                The number of outer-shell electrons helps identify the group. Transition elements require consideration
+                of both ns and (n−1)d electrons, so the simple outer-shell rule is not sufficient for them.</div>
+
+            <h2>4. Groups, periods and blocks</h2>
+            <h3>Groups</h3>
+            <p>A group is a vertical column. Main-group elements in the same group generally have the same number of
+                valence electrons and similar chemical properties. Down a group, atoms gain additional occupied electron
+                shells.</p>
+            <h3>Periods</h3>
+            <p>A period is a horizontal row. Elements in the same period have the same number of occupied principal
+                shells. Across a period, the atomic number increases by one for each successive element.</p>
+            <table>
+                <tr>
+                    <th>Period</th>
+                    <th>Number of elements</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>H, He</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>8</td>
+                    <td>Li to Ne</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>8</td>
+                    <td>Na to Ar</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>18</td>
+                    <td>K to Kr</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>18</td>
+                    <td>Rb to Xe</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>32</td>
+                    <td>Cs to Rn, including lanthanides</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Up to 32 positions</td>
+                    <td>Fr onward, including actinides</td>
+                </tr>
+            </table>
+            <h3>Blocks</h3>
+            <ul>
+                <li><b>s-block:</b> Groups 1 and 2, plus helium by electron configuration.</li>
+                <li><b>p-block:</b> Groups 13–18, except helium.</li>
+                <li><b>d-block:</b> Groups 3–12; these are the transition series in the usual school-level
+                    classification.</li>
+                <li><b>f-block:</b> lanthanide and actinide series, shown separately below the main body to keep the
+                    table compact.</li>
+            </ul>
+
+            <h2>5. Metals, metalloids and non-metals</h2>
+            <table>
+                <tr>
+                    <th>Class</th>
+                    <th>Position</th>
+                    <th>Common properties</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Metals</td>
+                    <td>Left and centre</td>
+                    <td>Usually shiny; conduct heat and electricity; malleable and ductile; usually lose electrons to
+                        form positive ions.</td>
+                    <td>Na, Mg, Al, Fe, Cu</td>
+                </tr>
+                <tr>
+                    <td>Non-metals</td>
+                    <td>Upper right, plus hydrogen</td>
+                    <td>Usually poor conductors; solid non-metals are often brittle; many form covalent compounds; tend
+                        to gain or share electrons.</td>
+                    <td>H, C, N, O, S, Cl</td>
+                </tr>
+                <tr>
+                    <td>Metalloids</td>
+                    <td>Along the zigzag boundary</td>
+                    <td>Have a mixture of metallic and non-metallic properties; many are semiconductors.</td>
+                    <td>B, Si, Ge, As, Sb, Te</td>
+                </tr>
+            </table>
+            <p>These are general patterns, not rules without exceptions. For example, graphite (a form of carbon)
+                conducts electricity, and mercury is a metal that is liquid at ordinary room temperature.</p>
+            <h3>Uses of metalloids</h3>
+            <p>Silicon and germanium are important in semiconductor devices. Boron compounds are used in heat-resistant
+                glass and detergents. Some metalloids are used in alloys and electronic materials.</p>
+
+            <h2>6. Atomic and ionic sizes</h2>
+            <h3>Atomic radius</h3>
+            <p>An atom has no sharp outer boundary because its electron cloud gradually becomes less dense. Atomic
+                radius is therefore defined using measured distances between nuclei in bonded or neighbouring atoms. For
+                a covalent bond between identical atoms, the covalent radius is half the internuclear distance.</p>
+            <h3>Ionic radius</h3>
+            <p>Ionic radius is the effective size of an ion in an ionic crystal. When an atom loses electrons to form a
+                positive ion (cation), its radius generally decreases. When an atom gains electrons to form a negative
+                ion (anion), its radius generally increases.</p>
+            <div class="example"><b>Example:</b> Na⁺ is smaller than Na because sodium loses its third-shell electron.
+                Cl⁻ is larger than Cl because the added electron increases electron–electron repulsion in the outer
+                shell.</div>
+            <h3>Isoelectronic species</h3>
+            <p>Isoelectronic species have the same number of electrons. Among isoelectronic ions, the one with the
+                greater nuclear charge is generally smaller because the same electron cloud is attracted more strongly.
+            </p>
+            <div class="example"><b>Example:</b> O²⁻, F⁻, Na⁺ and Mg²⁺ each have 10 electrons. Their sizes decrease in
+                the order:<br><b>O²⁻ &gt; F⁻ &gt; Na⁺ &gt; Mg²⁺</b>, because nuclear charge increases from 8 to 12.
+            </div>
+
+            <h2>7. Periodicity of atomic properties</h2>
+            <p><b>Periodicity</b> is the regular repetition of similar properties at intervals when elements are
+                arranged by increasing atomic number. The patterns arise mainly from recurring valence-electron
+                configurations and changes in nuclear attraction and shielding.</p>
+            <h3>Effective nuclear charge and shielding</h3>
+            <ul>
+                <li><b>Nuclear charge:</b> the positive charge of the nucleus, equal to +Z for atomic number Z.</li>
+                <li><b>Shielding:</b> inner electrons reduce the attraction that outer electrons feel from the nucleus.
+                </li>
+                <li><b>Effective nuclear attraction:</b> the net pull experienced by an electron after shielding is
+                    considered.</li>
+            </ul>
+            <h3>Major periodic trends</h3>
+            <table>
+                <tr>
+                    <th>Property</th>
+                    <th>Across a period (left to right)</th>
+                    <th>Down a group</th>
+                </tr>
+                <tr>
+                    <td>Atomic radius</td>
+                    <td>Generally decreases</td>
+                    <td>Generally increases</td>
+                </tr>
+                <tr>
+                    <td>First ionisation energy</td>
+                    <td>Generally increases</td>
+                    <td>Generally decreases</td>
+                </tr>
+                <tr>
+                    <td>Electronegativity</td>
+                    <td>Generally increases</td>
+                    <td>Generally decreases</td>
+                </tr>
+                <tr>
+                    <td>Metallic character</td>
+                    <td>Generally decreases</td>
+                    <td>Generally increases</td>
+                </tr>
+                <tr>
+                    <td>Non-metallic character</td>
+                    <td>Generally increases</td>
+                    <td>Generally decreases</td>
+                </tr>
+            </table>
+            <p class="small">These are general trends. There are important exceptions, especially in ionisation energies
+                and some transition-element properties.</p>
+            <h3>7.1 Ionisation energy</h3>
+            <p><b>First ionisation energy</b> is the minimum energy required to remove one electron from each atom in
+                one mole of gaseous atoms to form one mole of gaseous 1+ ions.</p>
+            <div class="formula">X(g) → X⁺(g) + e⁻</div>
+            <p>It generally increases across a period because nuclear attraction increases and atomic radius usually
+                decreases. It generally decreases down a group because the outer electron is farther from the nucleus
+                and more shielded.</p>
+            <p>Successive ionisation energies remove further electrons from the same ion. A very large jump often occurs
+                after all valence electrons have been removed, because the next electron comes from an inner shell.</p>
+            <h3>7.2 Electron affinity / electron-gain enthalpy</h3>
+            <p>Electron affinity describes the energy change when a gaseous atom gains an electron. In many introductory
+                texts, electron affinity is stated as energy released; thermodynamic treatments often use electron-gain
+                enthalpy, where an exothermic change has a negative value. Halogens generally have a strong tendency to
+                gain an electron. Exact trends have exceptions.</p>
+            <h3>7.3 Electronegativity</h3>
+            <p>Electronegativity is the ability of an atom in a chemical bond to attract the shared pair of electrons
+                towards itself. Fluorine is the most electronegative element. Electronegativity generally increases
+                across a period and decreases down a group.</p>
+            <h3>7.4 Metallic and non-metallic character</h3>
+            <p>Metallic character is the tendency to lose electrons and form cations. It generally increases down a
+                group and towards the left of a period. Non-metallic character, associated with gaining or sharing
+                electrons, generally increases towards the upper right of the periodic table (excluding noble gases in
+                the usual comparison).</p>
+            <h3>7.5 Reactivity</h3>
+            <ul>
+                <li><b>Group 1 metals:</b> reactivity generally increases down the group because the outer electron is
+                    farther from the nucleus and easier to remove.</li>
+                <li><b>Group 17 halogens:</b> reactivity generally decreases down the group because attraction for an
+                    incoming electron becomes weaker.</li>
+            </ul>
+            <h3>7.6 Nature of oxides across Period 3</h3>
+            <p>Across a period, oxides generally change from strongly basic metallic oxides through amphoteric oxides to
+                acidic non-metal oxides.</p>
+            <table>
+                <tr>
+                    <th>Oxide</th>
+                    <th>General nature</th>
+                </tr>
+                <tr>
+                    <td>Na₂O, MgO</td>
+                    <td>Basic</td>
+                </tr>
+                <tr>
+                    <td>Al₂O₃</td>
+                    <td>Amphoteric (reacts with both acids and bases)</td>
+                </tr>
+                <tr>
+                    <td>SiO₂, P₄O₁₀, SO₃, Cl₂O₇</td>
+                    <td>Acidic</td>
+                </tr>
+            </table>
+
+            <h2>8. Families of elements</h2>
+            <p>A <b>family</b> is a group of elements with similar outer-electron arrangements and related chemical
+                properties. The main families are discussed below. Older school texts often number the representative
+                groups 1 to 8; the modern IUPAC numbering is 1–18.</p>
+            <table>
+                <tr>
+                    <th>Older notation</th>
+                    <th>Modern group</th>
+                    <th>Family</th>
+                    <th>Valence pattern (typical)</th>
+                </tr>
+                <tr>
+                    <td>Group 1 / IA</td>
+                    <td>1</td>
+                    <td>Alkali metals</td>
+                    <td>ns¹</td>
+                </tr>
+                <tr>
+                    <td>Group 2 / IIA</td>
+                    <td>2</td>
+                    <td>Alkaline earth metals</td>
+                    <td>ns²</td>
+                </tr>
+                <tr>
+                    <td>Group 3 / IIIA</td>
+                    <td>13</td>
+                    <td>Boron family</td>
+                    <td>ns²np¹</td>
+                </tr>
+                <tr>
+                    <td>Group 4 / IVA</td>
+                    <td>14</td>
+                    <td>Carbon family</td>
+                    <td>ns²np²</td>
+                </tr>
+                <tr>
+                    <td>Group 5 / VA</td>
+                    <td>15</td>
+                    <td>Nitrogen family (pnictogens)</td>
+                    <td>ns²np³</td>
+                </tr>
+                <tr>
+                    <td>Group 6 / VIA</td>
+                    <td>16</td>
+                    <td>Oxygen family (chalcogens)</td>
+                    <td>ns²np⁴</td>
+                </tr>
+                <tr>
+                    <td>Group 7 / VIIA</td>
+                    <td>17</td>
+                    <td>Halogens</td>
+                    <td>ns²np⁵</td>
+                </tr>
+                <tr>
+                    <td>Group 8 / VIIIA</td>
+                    <td>18</td>
+                    <td>Noble gases</td>
+                    <td>ns²np⁶ (helium is 1s²)</td>
+                </tr>
+            </table>
+
+            <h2>9. Group 1: Alkali metals</h2>
+            <p>Members include lithium (Li), sodium (Na), potassium (K), rubidium (Rb), caesium (Cs) and francium (Fr).
+                Hydrogen is placed above Group 1 because it has one electron, but it is a non-metal and is not an alkali
+                metal.</p>
+            <h3>Properties</h3>
+            <ul>
+                <li>They have one valence electron and commonly form +1 ions.</li>
+                <li>They are soft, silvery metals when freshly cut, and are relatively low in density compared with many
+                    other metals.</li>
+                <li>They are highly reactive and are not found free in nature.</li>
+                <li>They react with water to form alkaline hydroxides and hydrogen gas.</li>
+                <li>Reactivity generally increases down the group.</li>
+            </ul>
+            <div class="formula">2Na + 2H₂O → 2NaOH + H₂</div>
+            <p>They react with oxygen to form oxides and, depending on the metal and conditions, peroxides or
+                superoxides. They react with halogens to form ionic salts, e.g. 2Na + Cl₂ → 2NaCl.</p>
+            <h3>Uses</h3>
+            <ul>
+                <li>Lithium compounds are used in rechargeable batteries and some specialised materials.</li>
+                <li>Sodium compounds are used in glass, soaps, food processing and chemical manufacture.</li>
+                <li>Potassium compounds are important in fertilisers.</li>
+            </ul>
+            <div class="warning"><b>Safety:</b> alkali metals react vigorously with water. Do not handle or experiment
+                with them outside a properly equipped laboratory under teacher supervision.</div>
+
+            <h2>10. Group 2: Alkaline earth metals</h2>
+            <p>Members are beryllium (Be), magnesium (Mg), calcium (Ca), strontium (Sr), barium (Ba) and radium (Ra).
+                They have two outer electrons and commonly form +2 ions.</p>
+            <h3>Properties and trends</h3>
+            <ul>
+                <li>They are metals, generally harder and less reactive than Group 1 metals in the same period.</li>
+                <li>Reactivity generally increases down the group.</li>
+                <li>They form basic oxides and hydroxides, although beryllium compounds show significant covalent and
+                    amphoteric behaviour.</li>
+                <li>Many form ionic compounds with non-metals.</li>
+            </ul>
+            <p>Examples of reactions:</p>
+            <div class="formula">2Mg + O₂ → 2MgO</div>
+            <div class="formula">Ca + 2H₂O → Ca(OH)₂ + H₂</div>
+            <p>Magnesium reacts very slowly with cold water but more readily with steam. Calcium reacts with cold water
+                more readily.</p>
+            <h3>Uses</h3>
+            <ul>
+                <li>Magnesium is used in lightweight alloys and bright flares.</li>
+                <li>Calcium compounds are used in cement, plaster and agriculture; calcium is also essential in bones
+                    and teeth.</li>
+                <li>Barium sulfate is used as a contrast material in some medical imaging procedures.</li>
+            </ul>
+
+            <h2>11. Groups 13–18: the main p-block families</h2>
+            <h3>11.1 Group 13: Boron family (older Group 3)</h3>
+            <p>Members include boron (B), aluminium (Al), gallium (Ga), indium (In), thallium (Tl) and nihonium (Nh).
+                Their common outer configuration is ns²np¹. The common oxidation state is +3, while the +1 state becomes
+                more important for heavier members.</p>
+            <ul>
+                <li>Boron is a metalloid; the others are metals.</li>
+                <li>Aluminium is light, corrosion-resistant because of its protective oxide layer, and a good conductor.
+                </li>
+                <li>Aluminium forms Al³⁺ in many compounds; Al₂O₃ and Al(OH)₃ are amphoteric.</li>
+            </ul>
+            <p><b>Uses:</b> aluminium is used in aircraft, cooking utensils, cans and electrical cables; boron compounds
+                are used in heat-resistant glass and detergents.</p>
+            <h3>11.2 Group 14: Carbon family (older Group 4)</h3>
+            <p>Members include carbon (C), silicon (Si), germanium (Ge), tin (Sn), lead (Pb) and flerovium (Fl). Their
+                outer configuration is ns²np². Common oxidation states include +4 and +2; the +2 state becomes more
+                stable for heavier members.</p>
+            <ul>
+                <li>Carbon is a non-metal and forms a huge variety of covalent compounds.</li>
+                <li>Silicon and germanium are metalloids and important semiconductors.</li>
+                <li>Tin and lead are metals.</li>
+            </ul>
+            <p><b>Allotropy of carbon:</b> diamond has a strong three-dimensional covalent network and is very hard;
+                graphite has layers that slide and delocalised electrons that allow electrical conduction; graphene is a
+                single layer of carbon atoms; fullerenes form cage-like structures.</p>
+            <p><b>Uses:</b> carbon is used in fuels, electrodes and materials; silicon is used in computer chips and
+                solar cells; tin is used in coatings and alloys.</p>
+            <h3>11.3 Group 15: Nitrogen family (older Group 5)</h3>
+            <p>Members include nitrogen (N), phosphorus (P), arsenic (As), antimony (Sb), bismuth (Bi) and moscovium
+                (Mc). Their outer configuration is ns²np³. Common oxidation states include −3, +3 and +5, though
+                stability varies down the group.</p>
+            <ul>
+                <li>Nitrogen is a diatomic gas (N₂) and makes up about 78% of dry air by volume.</li>
+                <li>Phosphorus exists in different allotropes, including white and red phosphorus.</li>
+                <li>Arsenic and antimony are metalloids; bismuth is a metal.</li>
+            </ul>
+            <p><b>Uses:</b> nitrogen is used in fertiliser manufacture and inert atmospheres; phosphorus compounds are
+                used in fertilisers and matches; bismuth compounds have specialised industrial and medicinal uses.</p>
+            <h3>11.4 Group 16: Oxygen family / chalcogens (older Group 6)</h3>
+            <p>Members include oxygen (O), sulfur (S), selenium (Se), tellurium (Te), polonium (Po) and livermorium
+                (Lv). Their outer configuration is ns²np⁴. They commonly show oxidation state −2, while heavier members
+                also show positive oxidation states.</p>
+            <ul>
+                <li>Oxygen is a diatomic gas and supports combustion, although it is not itself a fuel.</li>
+                <li>Sulfur is a yellow solid used to manufacture sulfuric acid and in vulcanisation of rubber.</li>
+                <li>Metallic character generally increases down the group.</li>
+            </ul>
+            <h3>11.5 Group 17: Halogens (older Group 7)</h3>
+            <p>Members are fluorine (F), chlorine (Cl), bromine (Br), iodine (I), astatine (At) and tennessine (Ts).
+                Their outer configuration is ns²np⁵. They need one electron to complete their outer p subshell and
+                commonly form −1 ions.</p>
+            <table>
+                <tr>
+                    <th>Element</th>
+                    <th>State at room temperature</th>
+                    <th>Appearance (approximate)</th>
+                </tr>
+                <tr>
+                    <td>Fluorine</td>
+                    <td>Gas</td>
+                    <td>Pale yellow</td>
+                </tr>
+                <tr>
+                    <td>Chlorine</td>
+                    <td>Gas</td>
+                    <td>Greenish-yellow</td>
+                </tr>
+                <tr>
+                    <td>Bromine</td>
+                    <td>Liquid</td>
+                    <td>Red-brown</td>
+                </tr>
+                <tr>
+                    <td>Iodine</td>
+                    <td>Solid</td>
+                    <td>Grey-black; purple vapour on heating</td>
+                </tr>
+            </table>
+            <ul>
+                <li>They exist as diatomic molecules, e.g. F₂ and Cl₂.</li>
+                <li>They are reactive non-metals and powerful oxidising agents, especially fluorine.</li>
+                <li>Reactivity and oxidising power generally decrease down the group.</li>
+                <li>They react with metals to form salts, e.g. 2Na + Cl₂ → 2NaCl.</li>
+                <li>A more reactive halogen displaces a less reactive halide from solution, e.g. Cl₂ + 2KBr → 2KCl +
+                    Br₂.</li>
+            </ul>
+            <p><b>Uses:</b> chlorine is used in controlled water disinfection and chemical manufacture; iodine is used
+                in antiseptics and nutrition; fluorides help protect teeth. Halogens and their compounds must be handled
+                safely because many are toxic or corrosive.</p>
+            <h3>11.6 Group 18: Noble gases (older Group 8 or 0)</h3>
+            <p>Members include helium (He), neon (Ne), argon (Ar), krypton (Kr), xenon (Xe), radon (Rn) and oganesson
+                (Og). Their outer shells are full: helium has 1s², while the others have ns²np⁶.</p>
+            <ul>
+                <li>They are colourless, odourless, monatomic gases under ordinary conditions.</li>
+                <li>They have very low chemical reactivity because their outer electron shells are filled.</li>
+                <li>They have low boiling points; boiling points generally increase down the group.</li>
+                <li>Some heavier noble gases, especially xenon, form compounds under suitable conditions. Therefore,
+                    “completely inert” is not strictly correct.</li>
+            </ul>
+            <p><b>Uses:</b> helium in balloons and cryogenic applications; neon in signs; argon in welding and light
+                bulbs; krypton and xenon in specialised lamps; radioactive radon is hazardous and is not used casually.
+            </p>
+
+            <h2>12. Transition elements</h2>
+            <p>Transition elements are d-block elements that form at least one ion with an incomplete d subshell. They
+                occupy Groups 3–12 in the central part of the periodic table. Not every d-block element meets the strict
+                definition; zinc, cadmium and mercury are commonly treated as d-block elements but are not transition
+                elements under the incomplete-d-subshell definition.</p>
+            <h3>General properties</h3>
+            <ul>
+                <li>They are metals with high melting points and densities in many cases.</li>
+                <li>They often show variable oxidation states because ns and (n−1)d electrons can participate in
+                    bonding.</li>
+                <li>Many form coloured ions or compounds.</li>
+                <li>Many act as catalysts, e.g. iron in the Haber process and vanadium(V) oxide in the Contact process.
+                </li>
+                <li>Many form complex ions and coordination compounds.</li>
+                <li>They often form alloys with one another and other metals.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Element</th>
+                    <th>Example oxidation states</th>
+                    <th>Common application</th>
+                </tr>
+                <tr>
+                    <td>Iron (Fe)</td>
+                    <td>+2, +3</td>
+                    <td>Steel manufacture; catalyst in Haber process</td>
+                </tr>
+                <tr>
+                    <td>Copper (Cu)</td>
+                    <td>+1, +2</td>
+                    <td>Electrical wiring and alloys</td>
+                </tr>
+                <tr>
+                    <td>Chromium (Cr)</td>
+                    <td>+2, +3, +6</td>
+                    <td>Stainless steel and plating</td>
+                </tr>
+                <tr>
+                    <td>Manganese (Mn)</td>
+                    <td>Several, including +2 and +7</td>
+                    <td>Steel production; compounds as oxidising agents</td>
+                </tr>
+                <tr>
+                    <td>Nickel (Ni)</td>
+                    <td>+2, +3</td>
+                    <td>Alloys and catalysts</td>
+                </tr>
+            </table>
+            <p><b>Why are many transition compounds coloured?</b> In many transition-metal ions, d orbitals have
+                different energies. Absorption of particular wavelengths of visible light can promote d electrons
+                between these energy levels; the remaining transmitted or reflected light gives the observed colour. Not
+                every transition-metal compound is coloured.</p>
+            <p><b>Why do they show variable oxidation states?</b> The energies of the outer s and nearby d electrons are
+                similar enough that different numbers of these electrons can be involved in bonding.</p>
+
+            <h2>13. Lanthanides and actinides</h2>
+            <p>The lanthanides and actinides are the two f-block series, usually displayed in two rows below the main
+                periodic table.</p>
+            <h3>13.1 Lanthanides</h3>
+            <p>The lanthanides are the 4f series, commonly described as elements from lanthanum (La) to lutetium (Lu),
+                although some table conventions discuss the series beginning with cerium. They are often called
+                rare-earth elements, though several are not especially rare in the Earth's crust.</p>
+            <ul>
+                <li>They are silvery metals with broadly similar chemical properties.</li>
+                <li>The +3 oxidation state is common.</li>
+                <li>They are relatively electropositive and many tarnish in air.</li>
+                <li>The gradual decrease in ionic size across the series is called the <b>lanthanide contraction</b>. It
+                    results from increasing nuclear charge and imperfect shielding by 4f electrons.</li>
+            </ul>
+            <p><b>Uses:</b> selected lanthanides are used in strong permanent magnets, rechargeable batteries, phosphors
+                in displays and lighting, glass polishing and catalysts.</p>
+            <h3>13.2 Actinides</h3>
+            <p>The actinides are the 5f series, commonly described from actinium (Ac) to lawrencium (Lr). Many are
+                radioactive; several later actinides are synthetic or extremely scarce.</p>
+            <ul>
+                <li>They are metallic and radioactive.</li>
+                <li>They show a wider range of oxidation states than the lanthanides.</li>
+                <li>Uranium and plutonium are important in nuclear energy and weapons; their handling is strictly
+                    controlled.</li>
+                <li>Thorium and uranium occur naturally; many heavier actinides are produced in nuclear reactions.</li>
+            </ul>
+            <p><b>Actinide contraction:</b> a general decrease in size across the actinide series, associated with
+                increasing nuclear charge and imperfect shielding by 5f electrons.</p>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Lanthanides</th>
+                    <th>Actinides</th>
+                </tr>
+                <tr>
+                    <td>Subshell being filled</td>
+                    <td>4f</td>
+                    <td>5f</td>
+                </tr>
+                <tr>
+                    <td>Radioactivity</td>
+                    <td>Most are not strongly radioactive; promethium has no stable isotopes</td>
+                    <td>All are radioactive</td>
+                </tr>
+                <tr>
+                    <td>Common oxidation state</td>
+                    <td>+3</td>
+                    <td>Variable; +3 is common, but several others occur</td>
+                </tr>
+                <tr>
+                    <td>Examples</td>
+                    <td>Ce, Nd, Eu, Gd</td>
+                    <td>Th, U, Pu, Am</td>
+                </tr>
+            </table>
+
+            <h2>14. Worked examples</h2>
+            <div class="example"><b>Example 1: Identify the group and period of an element with configuration
+                    2,8,2.</b><br>There are three occupied shells, so it is in Period 3. It has two outer electrons, so
+                it is in Group 2. The element is magnesium (Mg).</div>
+            <div class="example"><b>Example 2: An element has atomic number 16. Find its electronic configuration, group
+                    and period.</b><br>It has 16 electrons: 2,8,6 or 1s² 2s² 2p⁶ 3s² 3p⁴. Three shells means Period 3;
+                six valence electrons means Group 16 (older Group 6). The element is sulfur.</div>
+            <div class="example"><b>Example 3: Which is larger, Mg or Mg²⁺?</b><br>Mg is larger. Mg loses its two outer
+                3s electrons to form Mg²⁺, leaving a smaller electron cloud and reducing electron–electron repulsion.
+            </div>
+            <div class="example"><b>Example 4: Arrange O²⁻, F⁻, Na⁺ and Mg²⁺ in decreasing size.</b><br>All have 10
+                electrons. Increasing nuclear charge pulls the same number of electrons more strongly. Therefore: O²⁻
+                &gt; F⁻ &gt; Na⁺ &gt; Mg²⁺.</div>
+            <div class="example"><b>Example 5: Explain why potassium is more reactive than sodium.</b><br>Both are Group
+                1 metals. Potassium's outer electron is in a shell farther from the nucleus and is more shielded. It is
+                removed more easily, so potassium reacts more readily.</div>
+            <div class="example"><b>Example 6: Explain why chlorine is more reactive than iodine.</b><br>Both are
+                halogens. Chlorine has a smaller atomic radius and less shielding than iodine, so its nucleus attracts
+                an incoming electron more strongly. Chlorine is therefore the stronger oxidising agent.</div>
+            <div class="example"><b>Example 7: An element is in Period 4 and Group 17. Identify it.</b><br>Group 17 is
+                the halogen family. The Period 4 halogen is bromine (Br).</div>
+
+            <h2>15. Summary of key facts</h2>
+            <ul>
+                <li>The modern periodic table is arranged by increasing atomic number.</li>
+                <li>There are 7 periods and 18 groups.</li>
+                <li>For main-group elements, occupied shells indicate the period and valence electrons help identify the
+                    group.</li>
+                <li>Across a period, atomic radius generally decreases, while ionisation energy and electronegativity
+                    generally increase.</li>
+                <li>Down a group, atomic radius generally increases, while first ionisation energy and electronegativity
+                    generally decrease.</li>
+                <li>Metals are mainly on the left and centre; non-metals are mainly on the right; metalloids lie near
+                    the zigzag boundary.</li>
+                <li>Group 1 elements form +1 ions; Group 2 elements commonly form +2 ions; Group 17 elements commonly
+                    form −1 ions; Group 18 elements have full valence shells.</li>
+                <li>Transition elements often show variable oxidation states, coloured compounds and catalytic activity.
+                </li>
+                <li>Lanthanides fill the 4f subshell; actinides fill the 5f subshell.</li>
+            </ul>
+
+            <h2>16. Revision questions</h2>
+            <div class="q"><b>1.</b> State the modern periodic law.</div>
+            <div class="q"><b>2.</b> Distinguish between a group and a period.</div>
+            <div class="q"><b>3.</b> State the number of groups and periods in the modern periodic table.</div>
+            <div class="q"><b>4.</b> Write the electronic configuration of an element with atomic number 13. State its
+                group and period.</div>
+            <div class="q"><b>5.</b> Explain why atomic radius generally decreases across a period.</div>
+            <div class="q"><b>6.</b> Explain why atomic radius generally increases down a group.</div>
+            <div class="q"><b>7.</b> Define first ionisation energy and state its general trend across a period.</div>
+            <div class="q"><b>8.</b> What is the difference between a cation and an anion? How does their size compare
+                with the neutral atom?</div>
+            <div class="q"><b>9.</b> Arrange N³⁻, O²⁻, F⁻ and Na⁺ in decreasing ionic size. Explain your answer.</div>
+            <div class="q"><b>10.</b> Give three physical properties commonly associated with metals.</div>
+            <div class="q"><b>11.</b> Name the family in Group 17 and state two of its properties.</div>
+            <div class="q"><b>12.</b> Why does the reactivity of Group 1 metals increase down the group?</div>
+            <div class="q"><b>13.</b> Why does the oxidising power of halogens generally decrease down Group 17?</div>
+            <div class="q"><b>14.</b> State four characteristic properties of transition elements.</div>
+            <div class="q"><b>15.</b> Distinguish between lanthanides and actinides.</div>
+            <div class="q"><b>16.</b> What is lanthanide contraction?</div>
+            <div class="q"><b>17.</b> Explain why noble gases are generally unreactive. Give one example of a noble-gas
+                compound.</div>
+            <div class="q"><b>18.</b> Identify the element in Period 3, Group 2 and write its electron configuration.
+            </div>
+
+            <h2>17. Answers to revision questions</h2>
+            <ol>
+                <li class="answer">The properties of elements are periodic functions of their atomic numbers.</li>
+                <li class="answer">A group is a vertical column; a period is a horizontal row.</li>
+                <li class="answer">18 groups and 7 periods.</li>
+                <li class="answer">Aluminium: 1s² 2s² 2p⁶ 3s² 3p¹ or 2,8,3; Group 13 (older Group 3), Period 3.</li>
+                <li class="answer">Nuclear charge increases across the period while added electrons enter the same main
+                    shell, so the effective attraction generally increases and pulls electrons closer.</li>
+                <li class="answer">Each step down adds an occupied shell, increasing distance and shielding.</li>
+                <li class="answer">Energy needed to remove one electron from each atom in one mole of gaseous atoms. It
+                    generally increases across a period.</li>
+                <li class="answer">A cation is positive and forms by electron loss; an anion is negative and forms by
+                    electron gain. Cations are generally smaller and anions generally larger than their parent atoms.
+                </li>
+                <li class="answer">N³⁻ &gt; O²⁻ &gt; F⁻ &gt; Na⁺. They are isoelectronic, and increasing nuclear charge
+                    decreases size.</li>
+                <li class="answer">Typical answers: lustrous, malleable, ductile, good conductors of heat and
+                    electricity.</li>
+                <li class="answer">Halogens; they are reactive non-metals, diatomic, commonly form −1 ions, and their
+                    reactivity decreases down the group.</li>
+                <li class="answer">The outer electron becomes farther from the nucleus and more shielded, so it is
+                    easier to remove.</li>
+                <li class="answer">The attraction for an incoming electron generally becomes weaker down the group
+                    because atomic size and shielding increase.</li>
+                <li class="answer">Any four: variable oxidation states, coloured compounds, catalytic activity,
+                    complex-ion formation, high density, high melting points, alloy formation.</li>
+                <li class="answer">Lanthanides fill 4f orbitals and commonly show +3; actinides fill 5f orbitals, are
+                    all radioactive and show more variable oxidation states.</li>
+                <li class="answer">The gradual decrease in atomic/ionic size across the lanthanide series due to
+                    increasing nuclear charge and imperfect 4f shielding.</li>
+                <li class="answer">They have filled valence shells, making electron loss or gain unfavourable. Xenon
+                    forms compounds such as XeF₂ and XeF₄.</li>
+                <li class="answer">Magnesium (Mg): 1s² 2s² 2p⁶ 3s² or 2,8,2.</li>
+            </ol>
+            <footer><b>End of lesson note.</b> Use the worked examples and revision questions to test your
+                understanding. Remember that periodic trends are general patterns and some elements show exceptions.
+            </footer>
+        </article>
+    </main>
+</body>
+
+</html>

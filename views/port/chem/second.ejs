@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SS3 Chemistry — Acids, Bases and Salts</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f3f6fb;
+            color: #172033;
+            font: 16px/1.7 system-ui, Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102a56, #175cd3);
+            color: white;
+            padding: 38px 20px
+        }
+
+        header div,
+        main {
+            max-width: 950px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            line-height: 1.15;
+            margin: 0 0 10px
+        }
+
+        header p {
+            margin: 0;
+            color: #e4edff
+        }
+
+        main {
+            padding: 20px 14px 50px
+        }
+
+        section,
+        .toc {
+            background: white;
+            border: 1px solid #dce3ee;
+            border-radius: 14px;
+            padding: 20px;
+            margin: 18px 0
+        }
+
+        h2 {
+            color: #123b78;
+            border-bottom: 2px solid #e7efff;
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: #174ea6;
+            margin: 22px 0 7px
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: .94rem
+        }
+
+        td,
+        th {
+            border: 1px solid #dce3ee;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3ff
+        }
+
+        .eq,
+        .formula {
+            background: #edf4ff;
+            padding: 9px 12px;
+            border-left: 4px solid #155eef;
+            border-radius: 6px;
+            display: block;
+            margin: 10px 0;
+            overflow-wrap: anywhere
+        }
+
+        .example {
+            background: #effbf4;
+            border-left: 4px solid #16a36a;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        .note {
+            background: #fff8e8;
+            border-left: 4px solid #e5a000;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        .toc a {
+            color: #174ea6;
+            text-decoration: none
+        }
+
+        .toc ul {
+            columns: 2;
+            padding-left: 22px
+        }
+
+        .small {
+            color: #596579;
+            font-size: .9rem
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        svg {
+            max-width: 100%;
+            height: auto;
+            background: #f8fbff;
+            border: 1px solid #dce3ee;
+            border-radius: 9px;
+            margin: 12px 0
+        }
+
+        @media(max-width:600px) {
+            section {
+                padding: 15px
+            }
+
+            .toc ul {
+                columns: 1
+            }
+
+            table {
+                font-size: .83rem
+            }
+
+            td,
+            th {
+                padding: 6px
+            }
+        }
+
+        @media print {
+            body {
+                background: white
+            }
+
+            section {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Acids, Bases and Salts</h1>
+            <p>Complete SS3 Chemistry study note covering properties, preparation, uses, pH, salts, water of
+                crystallisation, ionic equations and electrical conductance.</p>
+        </div>
+    </header>
+    <main>
+        <nav class="toc"><b>Contents</b>
+            <ul>
+                <li><a href="#intro">1. Definitions and introduction</a></li>
+                <li><a href="#acid">2. Acids: classes and properties</a></li>
+                <li><a href="#acidprep">3. Preparation and uses of acids</a></li>
+                <li><a href="#base">4. Bases and alkalis</a></li>
+                <li><a href="#baseprep">5. Preparation and uses of bases</a></li>
+                <li><a href="#salt">6. Salts and classes</a></li>
+                <li><a href="#saltprep">7. Preparation and uses of salts</a></li>
+                <li><a href="#water">8. Water of crystallisation</a></li>
+                <li><a href="#air">9. Efflorescence, deliquescence and hygroscopy</a></li>
+                <li><a href="#ph">10. Acidity, indicators and pH</a></li>
+                <li><a href="#ionic">11. Ionic reactions and equations</a></li>
+                <li><a href="#conduct">12. Electrical conductance</a></li>
+                <li><a href="#practical">13. Tests, calculations and safety</a></li>
+                <li><a href="#revision">14. Revision questions and answers</a></li>
+            </ul>
+        </nav>
+
+        <section id="intro">
+            <h2>1. Definitions and introduction</h2>
+            <h3>Acids</h3>
+            <p>An acid is a substance that produces hydrogen ions, H<sup>+</sup>, in aqueous solution. In water,
+                H<sup>+</sup> combines with water molecules to form hydronium ions, H<sub>3</sub>O<sup>+</sup>. By the
+                Brønsted–Lowry definition, an acid is a proton donor.</p>
+            <div class="formula">HCl(aq) + H₂O(l) → H₃O⁺(aq) + Cl⁻(aq)</div>
+            <h3>Bases and alkalis</h3>
+            <p>A base neutralises an acid or accepts a proton (H<sup>+</sup>). An alkali is a base that dissolves in
+                water to produce hydroxide ions, OH<sup>−</sup>. Every alkali is a base, but not every base is an
+                alkali. For example, CuO is a base but is insoluble; NaOH is an alkali.</p>
+            <div class="formula">NaOH(aq) → Na⁺(aq) + OH⁻(aq)</div>
+            <h3>Salts</h3>
+            <p>A salt is an ionic compound in which the replaceable hydrogen ion(s) of an acid have been wholly or
+                partly replaced by metal ions or ammonium ions (NH₄⁺). A common way to form a salt is neutralisation.
+            </p>
+            <div class="formula">Acid + Base → Salt + Water<br>HCl + NaOH → NaCl + H₂O</div>
+        </section>
+
+        <section id="acid">
+            <h2>2. Acids: classes and properties</h2>
+            <h3>2.1 Classification of acids</h3>
+            <p><b>By source:</b> Organic acids commonly contain carbon and occur in living things or foods: ethanoic
+                acid (vinegar), citric acid (citrus fruits), methanoic acid. Mineral/inorganic acids include
+                hydrochloric acid, sulphuric acid and nitric acid.</p>
+            <p><b>By basicity:</b> Basicity is the number of ionisable hydrogen ions released by one molecule, not the
+                total number of hydrogen atoms.</p>
+            <table>
+                <tr>
+                    <th>Class</th>
+                    <th>Meaning</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Monobasic</td>
+                    <td>One ionisable H⁺</td>
+                    <td>HCl, HNO₃, CH₃COOH</td>
+                </tr>
+                <tr>
+                    <td>Dibasic</td>
+                    <td>Two ionisable H⁺</td>
+                    <td>H₂SO₄, H₂CO₃</td>
+                </tr>
+                <tr>
+                    <td>Tribasic</td>
+                    <td>Three ionisable H⁺</td>
+                    <td>H₃PO₄</td>
+                </tr>
+            </table>
+            <p><b>By strength:</b> Strong acids ionise almost completely in water, e.g. HCl, HNO₃ and the first
+                ionisation of H₂SO₄. Weak acids ionise partially, e.g. ethanoic acid, carbonic acid and phosphoric acid.
+            </p>
+            <div class="note"><b>Strength is not concentration.</b> Strength describes the extent of ionisation;
+                concentration is the amount of acid per volume of solution. A dilute strong acid may be less
+                concentrated than a concentrated weak acid.</div>
+            <h3>2.2 Physical properties</h3>
+            <ul>
+                <li>Many common acids dissolve in water.</li>
+                <li>Aqueous solutions conduct electricity because they contain mobile ions.</li>
+                <li>Acidic solutions have pH below 7 at 25°C.</li>
+                <li>Many dilute acids are colourless, although colour depends on the acid and impurities.</li>
+                <li>They have a sour taste, but laboratory chemicals must never be tasted.</li>
+                <li>Concentrated acids may be corrosive and damage skin, eyes, fabrics and metals.</li>
+            </ul>
+            <h3>2.3 Chemical properties</h3>
+            <table>
+                <tr>
+                    <th>Reaction</th>
+                    <th>General products</th>
+                    <th>Balanced example</th>
+                </tr>
+                <tr>
+                    <td>With reactive metals</td>
+                    <td>Salt + hydrogen</td>
+                    <td>Zn + 2HCl → ZnCl₂ + H₂</td>
+                </tr>
+                <tr>
+                    <td>With bases/alkalis</td>
+                    <td>Salt + water</td>
+                    <td>HCl + NaOH → NaCl + H₂O</td>
+                </tr>
+                <tr>
+                    <td>With basic oxides</td>
+                    <td>Salt + water</td>
+                    <td>CuO + 2HCl → CuCl₂ + H₂O</td>
+                </tr>
+                <tr>
+                    <td>With carbonates</td>
+                    <td>Salt + water + CO₂</td>
+                    <td>CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂</td>
+                </tr>
+                <tr>
+                    <td>With hydrogencarbonates</td>
+                    <td>Salt + water + CO₂</td>
+                    <td>NaHCO₃ + HCl → NaCl + H₂O + CO₂</td>
+                </tr>
+            </table>
+            <p>Acids turn blue litmus red. Hydrogen gives a squeaky pop with a lighted splint (teacher demonstration).
+                Carbon dioxide turns limewater milky.</p>
+        </section>
+
+        <section id="acidprep">
+            <h2>3. Preparation and uses of acids</h2>
+            <h3>Hydrochloric acid</h3>
+            <p>Hydrogen chloride gas is dissolved in water. In a laboratory preparation, sodium chloride reacts with
+                concentrated sulphuric acid:</p>
+            <div class="formula">NaCl(s) + H₂SO₄(conc) → NaHSO₄(s) + HCl(g)</div>
+            <p>HCl gas is very soluble in water; its aqueous solution is hydrochloric acid. Do not collect HCl gas over
+                water.</p>
+            <h3>Sulphuric acid — Contact Process</h3>
+            <ol>
+                <li>Burn sulphur or roast sulphide ores: <span class="eq">S + O₂ → SO₂</span>.</li>
+                <li>Purify and dry SO₂, then oxidise it using vanadium(V) oxide catalyst at about 450°C: <span
+                        class="eq">2SO₂ + O₂ ⇌ 2SO₃</span>.</li>
+                <li>Absorb SO₃ in concentrated H₂SO₄ to form oleum; carefully dilute oleum with water to obtain H₂SO₄.
+                    Direct absorption in water produces acid mist.</li>
+            </ol>
+            <h3>Nitric acid — Ostwald Process</h3>
+            <p>Ammonia is oxidised over a platinum-rhodium catalyst to nitrogen monoxide; this is oxidised to nitrogen
+                dioxide, which is absorbed in water in the presence of oxygen to form nitric acid. Overall simplified
+                equation:</p>
+            <div class="formula">4NH₃ + 8O₂ → 4HNO₃ + 4H₂O</div>
+            <h3>Ethanoic acid</h3>
+            <p>It can be produced by oxidation of ethanol by oxygen using suitable bacteria:</p>
+            <div class="formula">CH₃CH₂OH + O₂ → CH₃COOH + H₂O</div>
+            <h3>Uses of acids</h3>
+            <ul>
+                <li><b>Sulphuric acid:</b> fertilisers, detergents, dyes, petroleum refining and lead-acid batteries.
+                </li>
+                <li><b>Hydrochloric acid:</b> cleaning/pickling metals, manufacture of chloride salts, laboratory
+                    reagent; it is also present in gastric juice.</li>
+                <li><b>Nitric acid:</b> fertilisers such as ammonium nitrate, dyes and explosives manufacture.</li>
+                <li><b>Ethanoic acid:</b> vinegar, food preservation and chemical manufacture.</li>
+                <li><b>Citric acid:</b> food/drink acidulant, flavouring and descaling products.</li>
+                <li><b>Phosphoric acid:</b> phosphate fertilisers and some food-processing applications.</li>
+            </ul>
+        </section>
+
+        <section id="base">
+            <h2>4. Bases and alkalis</h2>
+            <h3>4.1 Classes</h3>
+            <ul>
+                <li><b>Soluble bases (alkalis):</b> sodium hydroxide, potassium hydroxide, aqueous ammonia and soluble
+                    barium hydroxide.</li>
+                <li><b>Insoluble or sparingly soluble bases:</b> copper(II) oxide, iron(III) oxide, magnesium hydroxide
+                    and calcium hydroxide (slightly soluble).</li>
+            </ul>
+            <p>Strong alkalis such as NaOH and KOH dissociate almost completely. Aqueous ammonia is a weak alkali
+                because it reacts only partially with water.</p>
+            <h3>4.2 Physical properties</h3>
+            <ul>
+                <li>Solid bases may be powders or crystals; alkalis form aqueous solutions.</li>
+                <li>Alkali solutions feel slippery, but never touch chemicals to identify them.</li>
+                <li>Alkalis turn red litmus blue and have pH above 7 at 25°C.</li>
+                <li>Soluble alkalis conduct electricity due to mobile ions.</li>
+                <li>Some hydroxides are coloured: Cu(OH)₂ is blue; Fe(OH)₃ is reddish-brown.</li>
+            </ul>
+            <h3>4.3 Chemical properties</h3>
+            <ol>
+                <li>Neutralise acids: <span class="eq">2HCl + Mg(OH)₂ → MgCl₂ + 2H₂O</span>.</li>
+                <li>Alkalis react with ammonium salts on warming to release ammonia: <span class="eq">NH₄Cl + NaOH →
+                        NaCl + NH₃ + H₂O</span>.</li>
+                <li>Some alkalis react with acidic oxides: <span class="eq">2NaOH + CO₂ → Na₂CO₃ + H₂O</span>.</li>
+                <li>Some hydroxides decompose on heating: <span class="eq">Cu(OH)₂ → CuO + H₂O</span>.</li>
+                <li>Alkalis precipitate insoluble metal hydroxides: <span class="eq">Cu²⁺ + 2OH⁻ → Cu(OH)₂(s)</span>.
+                </li>
+            </ol>
+        </section>
+
+        <section id="baseprep">
+            <h2>5. Preparation and uses of bases</h2>
+            <h3>Preparation</h3>
+            <p><b>Sodium hydroxide:</b> industrial electrolysis of purified concentrated brine in a membrane cell:</p>
+            <div class="formula">2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)</div>
+            <p><b>Calcium hydroxide (slaked lime):</b> add water carefully to calcium oxide (quicklime):</p>
+            <div class="formula">CaO(s) + H₂O(l) → Ca(OH)₂(s)</div>
+            <p><b>Magnesium hydroxide:</b> precipitate it from a soluble magnesium salt and alkali:</p>
+            <div class="formula">MgCl₂(aq) + 2NaOH(aq) → Mg(OH)₂(s) + 2NaCl(aq)</div>
+            <p><b>Aqueous ammonia:</b> dissolve ammonia gas in water:</p>
+            <div class="formula">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</div>
+            <h3>Uses</h3>
+            <ul>
+                <li><b>NaOH:</b> soap, paper, detergents, drain cleaners and petroleum refining.</li>
+                <li><b>KOH:</b> soft soap, alkaline batteries and chemical manufacture.</li>
+                <li><b>Ca(OH)₂:</b> neutralising acidic soil, mortar/plaster, water treatment and limewater test.</li>
+                <li><b>Mg(OH)₂:</b> antacid (milk of magnesia) and flame-retardant materials.</li>
+                <li><b>Aqueous ammonia:</b> cleaning, fertiliser manufacture and laboratory reagent.</li>
+            </ul>
+        </section>
+
+        <section id="salt">
+            <h2>6. Salts and their classes</h2>
+            <table>
+                <tr>
+                    <th>Class</th>
+                    <th>Description</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Normal salt</td>
+                    <td>All replaceable acidic H⁺ ions are replaced.</td>
+                    <td>NaCl, Na₂SO₄, KNO₃</td>
+                </tr>
+                <tr>
+                    <td>Acid salt</td>
+                    <td>Only some replaceable H⁺ ions of a polybasic acid are replaced; ionisable hydrogen remains.</td>
+                    <td>NaHSO₄, NaHCO₃, KH₂PO₄</td>
+                </tr>
+                <tr>
+                    <td>Basic salt</td>
+                    <td>Contains hydroxide groups due to incomplete neutralisation.</td>
+                    <td>Cu₂(OH)₂CO₃</td>
+                </tr>
+                <tr>
+                    <td>Double salt</td>
+                    <td>Two simple salts crystallised together in a definite ratio; separates into component ions in
+                        solution.</td>
+                    <td>Potash alum, KAl(SO₄)₂·12H₂O</td>
+                </tr>
+                <tr>
+                    <td>Complex salt</td>
+                    <td>Contains a complex ion that remains together in solution.</td>
+                    <td>K₄[Fe(CN)₆]</td>
+                </tr>
+            </table>
+            <div class="note">An acid salt is not necessarily acidic in solution. NaHCO₃ is an acid salt by composition,
+                but its solution is mildly alkaline.</div>
+            <h3>Naming salts</h3>
+            <p>The cation is named first, then the anion: NaCl, sodium chloride; CaSO₄, calcium sulphate; KNO₃,
+                potassium nitrate; NH₄Cl, ammonium chloride; CuSO₄, copper(II) sulphate.</p>
+            <h3>General solubility rules</h3>
+            <ul>
+                <li>All common sodium, potassium and ammonium salts are soluble.</li>
+                <li>All common nitrates are soluble.</li>
+                <li>Most chlorides are soluble; AgCl and PbCl₂ are notable exceptions (PbCl₂ dissolves more in hot
+                    water).</li>
+                <li>Most sulphates are soluble; BaSO₄ and PbSO₄ are insoluble; CaSO₄ is sparingly soluble.</li>
+                <li>Most carbonates and hydroxides are insoluble except those of Group 1 metals and ammonium; some
+                    others are slightly soluble.</li>
+            </ul>
+        </section>
+
+        <section id="saltprep">
+            <h2>7. Preparation and uses of salts</h2>
+            <h3>Preparation methods</h3>
+            <p><b>A. Acid + reactive metal:</b> add excess metal to dilute acid; filter off unused metal; evaporate some
+                water and cool to crystallise.</p>
+            <div class="formula">Zn + H₂SO₄(dil) → ZnSO₄ + H₂</div>
+            <p><b>B. Acid + insoluble base/metal oxide:</b> warm acid; add excess insoluble base; filter; concentrate
+                the filtrate and cool.</p>
+            <div class="formula">CuO + H₂SO₄ → CuSO₄ + H₂O</div>
+            <p><b>C. Acid + carbonate:</b> add excess insoluble carbonate until effervescence stops; filter and
+                crystallise.</p>
+            <div class="formula">CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂</div>
+            <p><b>D. Acid + alkali (titration):</b> because both reactants are soluble, use an indicator and titration
+                to find exact neutralisation volumes. Repeat without indicator to prepare pure crystals.</p>
+            <div class="formula">HNO₃ + KOH → KNO₃ + H₂O</div>
+            <p><b>E. Precipitation/double decomposition:</b> mix two suitable soluble salt solutions; filter, wash and
+                dry the insoluble salt.</p>
+            <div class="formula">AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)</div>
+            <p><b>F. Direct combination:</b> some salts form by direct reaction of elements, e.g. <span class="eq">2Na +
+                    Cl₂ → 2NaCl</span>.</p>
+            <h3>Uses of salts</h3>
+            <ul>
+                <li><b>NaCl:</b> food seasoning/preservation; manufacture of chlorine, hydrogen and NaOH.</li>
+                <li><b>Ammonium and nitrate salts:</b> nitrogen fertilisers.</li>
+                <li><b>Potassium salts:</b> fertilisers and chemical manufacture.</li>
+                <li><b>CaCO₃:</b> cement/lime, building materials and reducing soil acidity.</li>
+                <li><b>CaSO₄:</b> plaster of Paris and casts.</li>
+                <li><b>CuSO₄:</b> laboratory reagent and controlled fungicide/algaecide use.</li>
+                <li><b>NaHCO₃:</b> baking powder formulations, antacid and some fire extinguishers.</li>
+                <li><b>AgNO₃:</b> laboratory reagent and certain medical applications.</li>
+            </ul>
+        </section>
+
+        <section id="water">
+            <h2>8. Water of crystallisation</h2>
+            <p>Water of crystallisation is a definite number of water molecules incorporated into the crystal structure
+                of a salt. It is shown by a dot in the formula.</p>
+            <table>
+                <tr>
+                    <th>Hydrated salt</th>
+                    <th>Common name / appearance</th>
+                    <th>On heating</th>
+                </tr>
+                <tr>
+                    <td>CuSO₄·5H₂O</td>
+                    <td>Blue copper(II) sulphate pentahydrate</td>
+                    <td>Becomes white anhydrous CuSO₄</td>
+                </tr>
+                <tr>
+                    <td>Na₂CO₃·10H₂O</td>
+                    <td>Washing soda crystals</td>
+                    <td>Loses water to form anhydrous Na₂CO₃</td>
+                </tr>
+                <tr>
+                    <td>MgSO₄·7H₂O</td>
+                    <td>Epsom salt</td>
+                    <td>Loses water</td>
+                </tr>
+                <tr>
+                    <td>CaSO₄·2H₂O</td>
+                    <td>Gypsum</td>
+                    <td>Partly dehydrates to plaster of Paris, 2CaSO₄·H₂O</td>
+                </tr>
+                <tr>
+                    <td>CoCl₂·6H₂O</td>
+                    <td>Pink hydrated cobalt(II) chloride</td>
+                    <td>Becomes blue anhydrous CoCl₂</td>
+                </tr>
+            </table>
+            <div class="formula">CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g)</div>
+            <p>Adding water to white anhydrous CuSO₄ turns it blue and releases heat. Anhydrous copper(II) sulphate is
+                used to test for water.</p>
+            <div class="example"><b>Worked calculation:</b> 12.0 g of MgSO₄·xH₂O leaves 5.86 g of anhydrous MgSO₄. Find
+                x.<br>Water lost = 12.0 − 5.86 = 6.14 g; moles H₂O = 6.14/18 = 0.341 mol.<br>Molar mass MgSO₄ = 24.3 +
+                32.1 + 64 = 120.4 g mol⁻¹; moles MgSO₄ = 5.86/120.4 = 0.0487 mol.<br>Ratio water : MgSO₄ = 0.341 :
+                0.0487 ≈ 7 : 1. Therefore x = 7; formula MgSO₄·7H₂O.</div>
+        </section>
+
+        <section id="air">
+            <h2>9. Efflorescence, deliquescence and hygroscopy</h2>
+            <table>
+                <tr>
+                    <th>Term</th>
+                    <th>Meaning</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td><b>Efflorescent</b></td>
+                    <td>Hydrated crystals lose some or all of their water of crystallisation to air and may become
+                        powdery.</td>
+                    <td>Washing soda, Na₂CO₃·10H₂O; Glauber's salt, Na₂SO₄·10H₂O.</td>
+                </tr>
+                <tr>
+                    <td><b>Deliquescent</b></td>
+                    <td>Absorb water vapour so strongly that they dissolve in the absorbed water to form a solution.
+                    </td>
+                    <td>CaCl₂, NaOH, KOH.</td>
+                </tr>
+                <tr>
+                    <td><b>Hygroscopic</b></td>
+                    <td>Absorb moisture from air but do not necessarily dissolve in it.</td>
+                    <td>Silica gel, concentrated H₂SO₄; anhydrous CaCl₂ also absorbs moisture strongly.</td>
+                </tr>
+            </table>
+            <ul>
+                <li>Efflorescence: water leaves the substance.</li>
+                <li>Hygroscopy: moisture enters the substance.</li>
+                <li>Deliquescence: moisture enters until the substance dissolves.</li>
+            </ul>
+            <p>Silica gel and anhydrous calcium chloride are used as drying agents. Concentrated sulphuric acid dries
+                gases that do not react with it. Store moisture-sensitive substances in tightly closed containers.</p>
+        </section>
+
+        <section id="ph">
+            <h2>10. Measurement of acidity, indicators and pH</h2>
+            <h3>10.1 Indicators</h3>
+            <p>An indicator changes colour according to the acidity or alkalinity of a solution.</p>
+            <table>
+                <tr>
+                    <th>Indicator</th>
+                    <th>Acid</th>
+                    <th>Neutral</th>
+                    <th>Alkali</th>
+                </tr>
+                <tr>
+                    <td>Blue litmus</td>
+                    <td>Red</td>
+                    <td>Blue</td>
+                    <td>Blue</td>
+                </tr>
+                <tr>
+                    <td>Red litmus</td>
+                    <td>Red</td>
+                    <td>Red</td>
+                    <td>Blue</td>
+                </tr>
+                <tr>
+                    <td>Methyl orange</td>
+                    <td>Red</td>
+                    <td>Yellow near neutral</td>
+                    <td>Yellow</td>
+                </tr>
+                <tr>
+                    <td>Phenolphthalein</td>
+                    <td>Colourless</td>
+                    <td>Colourless</td>
+                    <td>Pink</td>
+                </tr>
+                <tr>
+                    <td>Bromothymol blue</td>
+                    <td>Yellow</td>
+                    <td>Green</td>
+                    <td>Blue</td>
+                </tr>
+                <tr>
+                    <td>Universal indicator</td>
+                    <td>Red/orange/yellow</td>
+                    <td>Green near pH 7</td>
+                    <td>Blue/purple</td>
+                </tr>
+            </table>
+            <h3>10.2 The pH scale</h3>
+            <p>pH measures hydrogen-ion activity. At this level it is commonly calculated using hydrogen-ion
+                concentration:</p>
+            <div class="formula">pH = −log₁₀[H⁺]</div>
+            <p>For dilute aqueous solutions, [H⁺] is in mol dm⁻³. At 25°C: acidic pH is below 7; neutral pH is 7;
+                alkaline pH is above 7.</p>
+            <svg viewBox="0 0 720 130" role="img" aria-label="pH scale from zero to fourteen">
+                <defs>
+                    <linearGradient id="g">
+                        <stop stop-color="#d92d20" />
+                        <stop offset=".35" stop-color="#fdb022" />
+                        <stop offset=".5" stop-color="#12b76a" />
+                        <stop offset=".72" stop-color="#1570ef" />
+                        <stop offset="1" stop-color="#6941c6" />
+                    </linearGradient>
+                </defs><text x="20" y="20" font-size="14">Acidic</text><text x="360" y="20" text-anchor="middle"
+                    font-size="14">Neutral</text><text x="700" y="20" text-anchor="end" font-size="14">Alkaline</text>
+                <rect x="20" y="32" width="680" height="30" rx="7" fill="url(#g)" />
+                <g font-size="12" text-anchor="middle" fill="#172033"><text x="20" y="83">0</text><text x="68"
+                        y="83">1</text><text x="117" y="83">2</text><text x="165" y="83">3</text><text x="214"
+                        y="83">4</text><text x="263" y="83">5</text><text x="311" y="83">6</text><text x="360"
+                        y="83">7</text><text x="409" y="83">8</text><text x="457" y="83">9</text><text x="506"
+                        y="83">10</text><text x="554" y="83">11</text><text x="603" y="83">12</text><text x="651"
+                        y="83">13</text><text x="700" y="83">14</text></g><text x="20" y="111" font-size="11">Increasing
+                    acidity</text><text x="700" y="111" text-anchor="end" font-size="11">Increasing alkalinity</text>
+            </svg>
+            <p>Each pH unit represents a tenfold change in hydrogen-ion concentration. A pH 2 solution has about ten
+                times the [H⁺] of a pH 3 solution under comparable conditions.</p>
+            <h3>10.3 Worked pH calculations</h3>
+            <div class="example"><b>Example 1:</b> Find pH of 0.001 mol dm⁻³ HCl, assuming complete ionisation.<br>[H⁺]
+                = 10⁻³ mol dm⁻³; pH = −log₁₀(10⁻³) = <b>3</b>.</div>
+            <div class="example"><b>Example 2:</b> [H⁺] = 1 × 10⁻⁵ mol dm⁻³. pH = −log₁₀(10⁻⁵) = <b>5</b>, so it is
+                acidic.</div>
+            <div class="example"><b>Example 3:</b> pH = 4. [H⁺] = 10⁻⁴ mol dm⁻³.</div>
+            <p>At 25°C for dilute aqueous solutions, pH + pOH = 14 and pOH = −log₁₀[OH⁻].</p>
+            <h3>10.4 Measuring pH</h3>
+            <ol>
+                <li><b>Litmus:</b> indicates acid or alkali, not an exact pH.</li>
+                <li><b>Universal indicator:</b> compare its colour with a chart for approximate pH.</li>
+                <li><b>pH paper:</b> dip into solution and match the colour chart.</li>
+                <li><b>pH meter:</b> electronic instrument for more accurate measurement; calibrate with buffer
+                    solutions, rinse electrode between samples and blot gently.</li>
+            </ol>
+            <p>Diluting an acid generally lowers [H⁺] and raises its pH. Temperature can also affect ionisation and the
+                neutral pH of water.</p>
+        </section>
+
+        <section id="ionic">
+            <h2>11. Ionic reactions and equations</h2>
+            <p>A full ionic equation shows strong electrolytes in solution as ions. Spectator ions remain unchanged on
+                both sides. A net ionic equation removes spectator ions and shows only the reacting particles.</p>
+            <h3>How to write ionic equations</h3>
+            <ol>
+                <li>Write a balanced molecular equation with state symbols.</li>
+                <li>Split soluble strong electrolytes (soluble salts, strong acids and strong alkalis) into ions.</li>
+                <li>Do not split solids, liquids, gases, weak acids or weak electrolytes.</li>
+                <li>Cancel ions that appear unchanged on both sides.</li>
+                <li>Check that atoms and total charge balance.</li>
+            </ol>
+            <h3>Neutralisation</h3>
+            <p>Molecular: <span class="eq">HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)</span>.</p>
+            <p>Full ionic: <span class="eq">H⁺ + Cl⁻ + Na⁺ + OH⁻ → Na⁺ + Cl⁻ + H₂O</span>.</p>
+            <div class="formula">Net ionic: H⁺(aq) + OH⁻(aq) → H₂O(l)</div>
+            <p>For weak ethanoic acid, keep the acid undissociated:</p>
+            <div class="formula">CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)</div>
+            <h3>Precipitation reactions</h3>
+            <p>Silver chloride forms as a white precipitate:</p>
+            <div class="formula">Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</div>
+            <p>Barium sulphate forms as a white precipitate:</p>
+            <div class="formula">Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)</div>
+            <h3>Gas-forming ionic reactions</h3>
+            <div class="formula">2H⁺(aq) + CO₃²⁻(aq) → CO₂(g) + H₂O(l)<br>H⁺(aq) + HCO₃⁻(aq) → CO₂(g) +
+                H₂O(l)<br>NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)</div>
+            <h3>Displacement and hydroxide precipitation</h3>
+            <div class="formula">Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)<br>Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)<br>Fe³⁺(aq) +
+                3OH⁻(aq) → Fe(OH)₃(s)</div>
+            <div class="note">State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water. Ionic equations
+                must conserve both atoms and charge.</div>
+        </section>
+
+        <section id="conduct">
+            <h2>12. Electrical conductance of acids, bases and salts</h2>
+            <h3>12.1 Meaning</h3>
+            <p>Electrical conductance is the ability of a material or solution to allow electric current to pass. In
+                aqueous solutions and molten ionic compounds, current is carried by moving ions. In metals, it is
+                carried by electrons.</p>
+            <h3>12.2 Electrolytes and non-electrolytes</h3>
+            <ul>
+                <li><b>Electrolytes:</b> substances whose molten state or aqueous solution conducts because mobile ions
+                    are present. Examples: aqueous HCl, NaOH, NaCl; molten lead(II) bromide.</li>
+                <li><b>Non-electrolytes:</b> do not produce mobile ions in solution and conduct negligibly. Examples:
+                    sugar solution and ethanol. Pure water is an extremely poor conductor.</li>
+            </ul>
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Ion formation</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Strong electrolyte</td>
+                    <td>Almost complete ionisation/dissociation</td>
+                    <td>HCl, HNO₃, NaOH, NaCl solutions</td>
+                </tr>
+                <tr>
+                    <td>Weak electrolyte</td>
+                    <td>Partial ionisation</td>
+                    <td>CH₃COOH, aqueous NH₃</td>
+                </tr>
+                <tr>
+                    <td>Non-electrolyte</td>
+                    <td>No appreciable ionisation</td>
+                    <td>Sugar solution, ethanol</td>
+                </tr>
+            </table>
+            <h3>12.3 Why these substances conduct</h3>
+            <ul>
+                <li>Acids in water form mobile H₃O⁺/H⁺ and negative ions.</li>
+                <li>Soluble bases produce mobile OH⁻ and positive ions.</li>
+                <li>Soluble salts dissociate into positive and negative ions.</li>
+                <li>Solid ionic salts generally do not conduct because their ions are fixed in a lattice.</li>
+                <li>Molten salts conduct because their ions can move freely.</li>
+            </ul>
+            <p>Strong/weak electrolyte describes the extent of ion formation; concentrated/dilute describes the amount
+                of solute per volume. A dilute strong electrolyte may conduct less than a concentrated strong
+                electrolyte.</p>
+            <h3>12.4 Simple conductivity experiment</h3>
+            <ol>
+                <li>Connect a low-voltage DC source, bulb or conductivity meter, and two inert electrodes.</li>
+                <li>Dip electrodes into the sample without allowing them to touch.</li>
+                <li>Rinse electrodes with distilled water between samples.</li>
+                <li>Test equal volumes and comparable concentrations of dilute HCl, NaOH, NaCl, ethanoic acid and sugar
+                    solution.</li>
+                <li>Record bulb brightness or meter reading. Greater reading generally indicates greater conductance in
+                    that setup.</li>
+            </ol>
+            <h3>12.5 Factors affecting conductance</h3>
+            <ul>
+                <li>Concentration/number of mobile ions.</li>
+                <li>Charge and mobility of ions.</li>
+                <li>Temperature (usually higher temperature increases ionic mobility in solution).</li>
+                <li>Electrode area and distance between electrodes.</li>
+                <li>Nature of solvent and dissolved substance.</li>
+            </ul>
+            <h3>12.6 Electrolysis link</h3>
+            <p>During electrolysis, cations move to the cathode and gain electrons; anions move to the anode and lose
+                electrons. For molten lead(II) bromide:</p>
+            <div class="formula">Cathode: Pb²⁺ + 2e⁻ → Pb<br>Anode: 2Br⁻ → Br₂ + 2e⁻</div>
+            <div class="note"><b>Safety:</b> use low voltage, small dilute samples and teacher supervision. Never use
+                mains electricity.</div>
+        </section>
+
+        <section id="practical">
+            <h2>13. Tests, calculations and practical precautions</h2>
+            <h3>13.1 Common tests</h3>
+            <table>
+                <tr>
+                    <th>Gas / ion</th>
+                    <th>Test</th>
+                    <th>Observation</th>
+                </tr>
+                <tr>
+                    <td>Hydrogen</td>
+                    <td>Lighted splint at test-tube mouth (teacher demonstration)</td>
+                    <td>Squeaky pop</td>
+                </tr>
+                <tr>
+                    <td>Carbon dioxide</td>
+                    <td>Bubble through limewater</td>
+                    <td>Turns milky</td>
+                </tr>
+                <tr>
+                    <td>Ammonia</td>
+                    <td>Damp red litmus near gas</td>
+                    <td>Turns blue</td>
+                </tr>
+                <tr>
+                    <td>Chloride</td>
+                    <td>Acidify with dilute nitric acid, add AgNO₃</td>
+                    <td>White AgCl precipitate</td>
+                </tr>
+                <tr>
+                    <td>Sulphate</td>
+                    <td>Acidify with dilute HCl, add BaCl₂</td>
+                    <td>White BaSO₄ precipitate</td>
+                </tr>
+                <tr>
+                    <td>Carbonate</td>
+                    <td>Add dilute acid; test gas with limewater</td>
+                    <td>Effervescence; limewater milky</td>
+                </tr>
+                <tr>
+                    <td>Cu²⁺</td>
+                    <td>Add NaOH dropwise</td>
+                    <td>Blue Cu(OH)₂ precipitate</td>
+                </tr>
+                <tr>
+                    <td>Fe²⁺</td>
+                    <td>Add NaOH</td>
+                    <td>Green precipitate, turns brown on standing</td>
+                </tr>
+                <tr>
+                    <td>Fe³⁺</td>
+                    <td>Add NaOH</td>
+                    <td>Reddish-brown precipitate</td>
+                </tr>
+                <tr>
+                    <td>NH₄⁺</td>
+                    <td>Add NaOH and warm gently</td>
+                    <td>NH₃ evolved; damp red litmus turns blue</td>
+                </tr>
+            </table>
+            <h3>13.2 Formulae and worked calculation</h3>
+            <div class="formula">Concentration (mol dm⁻³) = moles ÷ volume (dm³)<br>Moles = mass (g) ÷ molar mass (g
+                mol⁻¹)<br>pH = −log₁₀[H⁺]; [H⁺] = 10⁻ᵖᴴ<br>For titration: n = CV, then apply the balanced-equation mole
+                ratio.</div>
+            <div class="example"><b>Titration example:</b> 25.0 cm³ of 0.100 mol dm⁻³ NaOH is neutralised by 20.0 cm³
+                HCl. Find [HCl].<br>HCl + NaOH → NaCl + H₂O (1:1).<br>Moles NaOH = 0.100 × 25.0/1000 = 0.00250 mol. So
+                moles HCl = 0.00250 mol.<br>Volume HCl = 0.0200 dm³. Concentration = 0.00250/0.0200 = <b>0.125 mol
+                    dm⁻³</b>.</div>
+            <h3>13.3 Safety</h3>
+            <ul>
+                <li>Wear eye protection and a lab coat; use gloves when instructed.</li>
+                <li>Never taste chemicals or smell them directly.</li>
+                <li>When diluting concentrated acid, add acid slowly to water, never water to acid; stir and cool.</li>
+                <li>Use small quantities and follow teacher instructions. Concentrated acids and strong alkalis are
+                    corrosive.</li>
+                <li>Wash splashes immediately with plenty of water and report accidents.</li>
+                <li>Dispose of chemicals as instructed; never mix unknown chemicals.</li>
+            </ul>
+        </section>
+
+        <section id="revision">
+            <h2>14. Revision questions and answers</h2>
+            <h3>Questions</h3>
+            <ol>
+                <li>Define an acid using the Brønsted–Lowry concept.</li>
+                <li>Differentiate between a base and an alkali, with examples.</li>
+                <li>Classify HCl, H₂SO₄ and H₃PO₄ by basicity.</li>
+                <li>State four chemical properties of acids and give balanced equations.</li>
+                <li>Explain why acid strength differs from acid concentration.</li>
+                <li>Describe the Contact Process.</li>
+                <li>State three physical and three chemical properties of alkalis.</li>
+                <li>Write the equation for preparing slaked lime.</li>
+                <li>Explain normal, acid, basic and double salts with examples.</li>
+                <li>Describe preparation of copper(II) sulphate crystals from CuO and dilute H₂SO₄.</li>
+                <li>Define water of crystallisation and give three examples.</li>
+                <li>Distinguish efflorescent, deliquescent and hygroscopic substances.</li>
+                <li>Calculate pH of 0.0001 mol dm⁻³ HCl, assuming complete ionisation.</li>
+                <li>A solution has pH 9. State its nature and [H⁺].</li>
+                <li>Write the net ionic equation for strong acid/strong alkali neutralisation.</li>
+                <li>Write the net ionic equation for silver chloride precipitation.</li>
+                <li>Why does solid NaCl not conduct, but molten NaCl does?</li>
+                <li>Differentiate strong and weak electrolytes.</li>
+                <li>25.0 cm³ of 0.20 mol dm⁻³ NaOH neutralises 20.0 cm³ HCl. Find [HCl].</li>
+                <li>State tests for CO₂, NH₃ and chloride ions.</li>
+            </ol>
+            <h3>Answers / marking guide</h3>
+            <ol>
+                <li>An acid is a proton (H⁺) donor.</li>
+                <li>A base accepts H⁺/neutralises acid; an alkali is a water-soluble base producing OH⁻. CuO is a base;
+                    NaOH is an alkali.</li>
+                <li>HCl monobasic; H₂SO₄ dibasic; H₃PO₄ tribasic.</li>
+                <li>With metals: Zn + 2HCl → ZnCl₂ + H₂; bases: HCl + NaOH → NaCl + H₂O; oxides: CuO + 2HCl → CuCl₂ +
+                    H₂O; carbonates: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.</li>
+                <li>Strength is extent of ionisation; concentration is amount of solute per volume.</li>
+                <li>Burn sulphur to SO₂; oxidise SO₂ to SO₃ with V₂O₅ at about 450°C; absorb SO₃ in concentrated acid to
+                    form oleum, then carefully dilute.</li>
+                <li>Physical: pH above 7, turn red litmus blue, aqueous alkalis conduct. Chemical: neutralise acids,
+                    react with acidic oxides, precipitate metal hydroxides / release NH₃ from ammonium salts.</li>
+                <li>CaO + H₂O → Ca(OH)₂.</li>
+                <li>Normal: NaCl; acid: NaHSO₄; basic: Cu₂(OH)₂CO₃; double: KAl(SO₄)₂·12H₂O.</li>
+                <li>Warm acid; add excess CuO; filter off excess; concentrate filtrate and cool to crystallise; collect
+                    and dry crystals.</li>
+                <li>Fixed water molecules in crystal; e.g. CuSO₄·5H₂O, Na₂CO₃·10H₂O, MgSO₄·7H₂O.</li>
+                <li>Efflorescent loses crystal water; deliquescent absorbs moisture until it dissolves; hygroscopic
+                    absorbs moisture but need not dissolve.</li>
+                <li>pH = −log(10⁻⁴) = 4.</li>
+                <li>Alkaline; [H⁺] = 10⁻⁹ mol dm⁻³.</li>
+                <li>H⁺ + OH⁻ → H₂O.</li>
+                <li>Ag⁺ + Cl⁻ → AgCl(s).</li>
+                <li>Solid ions are fixed in the lattice; molten ions are mobile and carry charge.</li>
+                <li>Strong electrolytes ionise/dissociate almost completely; weak electrolytes ionise partially.</li>
+                <li>Moles NaOH = 0.20 × 25/1000 = 0.0050 mol. Ratio 1:1, so HCl moles = 0.0050. [HCl] = 0.0050/0.020 =
+                    <b>0.25 mol dm⁻³</b>.</li>
+                <li>CO₂ turns limewater milky; NH₃ turns damp red litmus blue; chloride gives white AgCl with acidified
+                    AgNO₃.</li>
+            </ol>
+            <div class="note"><b>Exam checklist:</b> Learn the definitions and distinctions; balance equations; practise
+                salt preparation and titration calculations; understand pH; identify spectator ions; explain electrolyte
+                conductance; and include state symbols.</div>
+        </section>
+        <p class="small">SS3 Chemistry • Self-contained HTML • No external libraries or internet connection required.
+        </p>
+    </main>
+</body>
+
+</html>

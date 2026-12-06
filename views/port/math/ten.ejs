@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Mathematics: Bearings</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #596579;
+            --blue: #174ea6;
+            --pale: #eef4ff;
+            --line: #d8dfeb;
+            --gold: #fff5d9;
+            --green: #eaf8ef
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fa;
+            color: var(--ink);
+            font: 16px/1.68 Arial, Helvetica, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102b55, #1e5a9f);
+            color: white;
+            padding: 42px 22px
+        }
+
+        header .wrap,
+        main {
+            max-width: 1000px;
+            margin: auto
+        }
+
+        .kicker {
+            text-transform: uppercase;
+            letter-spacing: .13em;
+            font-size: .78rem;
+            font-weight: bold;
+            opacity: .85
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.12;
+            margin: .45rem 0
+        }
+
+        header p {
+            max-width: 780px;
+            color: #e5efff
+        }
+
+        main {
+            padding: 24px 18px 60px
+        }
+
+        nav,
+        .topic,
+        .card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 16px 0;
+            box-shadow: 0 3px 14px #1720330a
+        }
+
+        nav ul {
+            columns: 2;
+            margin: 8px 0 0;
+            padding-left: 22px
+        }
+
+        a {
+            color: var(--blue)
+        }
+
+        h2 {
+            font-size: 1.55rem;
+            color: #153e78;
+            border-bottom: 2px solid var(--pale);
+            padding-bottom: 8px;
+            margin-top: 0
+        }
+
+        h3 {
+            font-size: 1.12rem;
+            color: #244d80;
+            margin-bottom: 5px
+        }
+
+        p {
+            margin: .55rem 0
+        }
+
+        .formula {
+            background: #f0f5ff;
+            border-left: 4px solid var(--blue);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 7px;
+            font-family: "Courier New", monospace;
+            overflow-wrap: anywhere
+        }
+
+        .note {
+            background: var(--gold);
+            border-left: 4px solid #d79b16;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        .tip {
+            background: var(--green);
+            border-left: 4px solid #27834a;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: .95rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3fc
+        }
+
+        ol,
+        ul {
+            padding-left: 25px
+        }
+
+        .solution {
+            background: #fafbfd;
+            border: 1px dashed #aebbd0;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 10px 0
+        }
+
+        .small {
+            font-size: .9rem;
+            color: var(--muted)
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px
+        }
+
+        @media(max-width:650px) {
+            nav ul {
+                columns: 1
+            }
+
+            table {
+                font-size: .85rem
+            }
+
+            th,
+            td {
+                padding: 6px
+            }
+
+            .topic,
+            .card,
+            nav {
+                padding: 15px
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                font-size: 11pt
+            }
+
+            header {
+                padding: 25px
+            }
+
+            main {
+                max-width: none;
+                padding: 10px
+            }
+
+            .topic,
+            .card,
+            nav {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="kicker">Senior Secondary School 3 · Mathematics</div>
+            <h1>SS3 Mathematics: Bearings</h1>
+            <p>A complete note on compass directions, three-figure bearings, drawing and measuring bearings, back
+                bearings, scale drawings, components and trigonometry.</p>
+            <p><strong>How to study:</strong> Learn the definitions and rules, follow the worked examples, then attempt
+                the exercises without looking at the answers.</p>
+        </div>
+    </header>
+    <main>
+        <nav><strong>Contents</strong>
+            <ul>
+                <li><a href="#basics">1. Direction and bearings</a></li>
+                <li><a href="#measuring">2. Measuring and drawing</a></li>
+                <li><a href="#reverse">3. Back bearings</a></li>
+                <li><a href="#angles">4. Angles and triangles</a></li>
+                <li><a href="#distance">5. Scale drawings</a></li>
+                <li><a href="#coordinates">6. Components</a></li>
+                <li><a href="#trig">7. Trigonometry</a></li>
+                <li><a href="#practice">8. Revision exercises</a></li>
+                <li><a href="#answers">9. Answers</a></li>
+            </ul>
+        </nav>
+        <section class="topic" id="basics">
+            <h2>1. Direction, compass points and bearings</h2>
+            <p>A <strong>bearing</strong> is the direction of one point from another, measured clockwise from the north
+                line at the starting point. In school mathematics, bearings are normally written as three figures from
+                000° to 360°.</p>
+            <p class='note'>Diagram tip: sketch a compass cross at the starting point (N at the top, E right, S bottom,
+                W left), then measure clockwise from north.</p>
+            <table>
+                <tr>
+                    <th>Direction</th>
+                    <th>Bearing</th>
+                </tr>
+                <tr>
+                    <td>North</td>
+                    <td>000° or 360°</td>
+                </tr>
+                <tr>
+                    <td>East</td>
+                    <td>090°</td>
+                </tr>
+                <tr>
+                    <td>South</td>
+                    <td>180°</td>
+                </tr>
+                <tr>
+                    <td>West</td>
+                    <td>270°</td>
+                </tr>
+                <tr>
+                    <td>North-east</td>
+                    <td>045°</td>
+                </tr>
+                <tr>
+                    <td>South-east</td>
+                    <td>135°</td>
+                </tr>
+                <tr>
+                    <td>South-west</td>
+                    <td>225°</td>
+                </tr>
+                <tr>
+                    <td>North-west</td>
+                    <td>315°</td>
+                </tr>
+            </table>
+            <div class="note"><strong>Key rule:</strong> Always draw a north arrow at the starting point. Measure
+                clockwise from that north line—not from the horizontal page edge or from the destination.</div>
+            <h3>How to write a bearing</h3>
+            <p>Use three digits: 7° becomes 007°, 65° becomes 065°, and 120° remains 120°. Bearings greater than 360°
+                are reduced by subtracting 360°; negative bearings are made positive by adding 360°.
+        </section>
+        <section class="topic" id="measuring">
+            <h2>2. Measuring and drawing bearings</h2>
+            <ol>
+                <li>Mark the starting point and draw a vertical north line through it.</li>
+                <li>Place the centre of a protractor on the starting point.</li>
+                <li>Align 0° with north and read clockwise.</li>
+                <li>Draw a ray at the required angle and label the bearing.</li>
+                <li>Use a ruler and a stated scale if distance is involved.</li>
+            </ol>
+            <div class="solution"><strong>Example:</strong> Draw the direction 065° from point A. Draw north at A,
+                measure 65° clockwise from north, then draw the ray. The direction lies between north and east.</div>
+            <h3>Reading a bearing from a diagram</h3>
+            <p>Identify the point from which the direction is being measured. Find its north line, then measure
+                clockwise to the line joining the two points. Do not read the angle at the destination unless the
+                question asks for the reverse bearing.
+        </section>
+        <section class="topic" id="reverse">
+            <h2>3. Back bearings (reverse bearings)</h2>
+            <p>The back bearing is the direction from the second point back to the first. It differs from the forward
+                bearing by 180°.</p>
+            <div class="formula">If θ &lt; 180°: back bearing = θ + 180°<br>If θ ≥ 180°: back bearing = θ − 180°</div>
+            <table>
+                <tr>
+                    <th>Forward bearing</th>
+                    <th>Back bearing</th>
+                </tr>
+                <tr>
+                    <td>040°</td>
+                    <td>220°</td>
+                </tr>
+                <tr>
+                    <td>125°</td>
+                    <td>305°</td>
+                </tr>
+                <tr>
+                    <td>210°</td>
+                    <td>030°</td>
+                </tr>
+                <tr>
+                    <td>315°</td>
+                    <td>135°</td>
+                </tr>
+            </table>
+            <div class="solution"><strong>Example:</strong> B is on a bearing of 072° from A. The bearing of A from B is
+                072°+180°=<strong>252°.</strong></div>
+        </section>
+        <section class="topic" id="angles">
+            <h2>4. Angles and bearings in triangles</h2>
+            <p>When two routes and a north line form a triangle, use angle facts and the triangle angle sum. Interior
+                angles of a triangle add up to 180°. Angles on a straight line add to 180°; angles around a point add to
+                360°.</p>
+            <div class="solution"><strong>Example:</strong> From A, B is on bearing 060° and C is on bearing 140°. The
+                angle BAC is 140°−60°=<strong>80°</strong>, provided both bearings are measured clockwise from the same
+                north line at A.</div>
+            <p>If the routes start at different points, first use back bearings or parallel-line angle facts to transfer
+                directions correctly. Do not simply subtract bearings measured at different locations.
+        </section>
+        <section class="topic" id="distance">
+            <h2>5. Bearings and distance: scale drawings</h2>
+            <p>A scale drawing represents real distances using a fixed ratio. For example, a scale of 1 cm to 5 km means
+                every centimetre on the drawing represents 5 km on the ground.</p>
+            <div class="formula">Real distance = drawing distance × scale factor<br>Drawing distance = real distance ÷
+                scale factor</div>
+            <ol>
+                <li>Convert units consistently.</li>
+                <li>Choose a suitable scale and write it down.</li>
+                <li>Draw each bearing from the correct starting point.</li>
+                <li>Measure the required distance along the ray.</li>
+                <li>Join points where necessary and measure the requested distance or angle.</li>
+            </ol>
+            <div class="solution"><strong>Example:</strong> At a scale of 1 cm represents 4 km, a journey of 28 km is
+                drawn as 28÷4=<strong>7 cm.</strong></div>
+        </section>
+        <section class="topic" id="coordinates">
+            <h2>6. Bearings using north/east components</h2>
+            <p>For more advanced questions, represent a journey by its northward and eastward components. If a distance
+                d is travelled on bearing θ (clockwise from north):</p>
+            <div class="formula">North component = d cos θ<br>East component = d sin θ</div>
+            <p>The signs matter: east is positive and west negative; north is positive and south negative. Add the
+                components of successive journeys to obtain the final displacement.</p>
+            <div class="solution"><strong>Example:</strong> A person travels 10 km due east and then 10 km due north.
+                The final displacement from the start is √(10²+10²)=√200=10√2 km. The direction is 45° east of north, so
+                the bearing is <strong>045°</strong>.</div>
+            <h3>Finding a bearing from components</h3>
+            <p>For east component E and north component N, calculate the angle clockwise from north using tan θ = E/N
+                when N is positive, then use the signs/quadrant to identify the correct bearing. A calculator's inverse
+                tangent alone may return a negative or acute angle; interpret the direction carefully.
+        </section>
+        <section class="topic" id="trig">
+            <h2>7. Bearings and trigonometry</h2>
+            <p>Use sine rule, cosine rule and right-angled trigonometry when a route triangle is not a simple
+                scale-drawing question.</p>
+            <div class="formula">Sine rule: a/sin A = b/sin B = c/sin C<br>Cosine rule: c² = a² + b² − 2ab cos C<br>Area
+                of triangle = ½ ab sin C</div>
+            <div class="solution"><strong>Example:</strong> Two paths from a point are 6 km and 8 km, with an included
+                angle of 90°. The distance between their endpoints is √(6²+8²)=√100=<strong>10 km</strong>.</div>
+            <p>For a non-right triangle, identify the included angle correctly before using the cosine rule. The angle
+                between two bearings from the same point is found by taking their smaller difference (or its supplement
+                if appropriate to the diagram).
+        </section>
+        <section class="topic" id="practice">
+            <h2>8. Revision exercises</h2>
+            <ol>
+                <li>Write the bearings of east, south and north-west.</li>
+                <li>Express 8° as a three-figure bearing.</li>
+                <li>Find the back bearing of 065°.</li>
+                <li>Find the back bearing of 247°.</li>
+                <li>A is on a bearing of 118° from B. Find the bearing of B from A.</li>
+                <li>From P, Q is on bearing 035° and R is on bearing 125°. Find angle QPR.</li>
+                <li>A ship travels 12 km due east. What is its bearing?</li>
+                <li>On a scale of 1 cm to 3 km, how long should a 24 km journey be drawn?</li>
+                <li>A walker travels 5 km north and 12 km east. Find the displacement.</li>
+                <li>For the journey in question 9, find the bearing of the endpoint from the start, to the nearest
+                    degree.</li>
+                <li>Two sides of a triangle are 7 cm and 9 cm with included angle 60°. Find the third side.</li>
+                <li>Explain why a bearing must be measured from north at the point of observation.</li>
+            </ol>
+        </section>
+        <section class="topic" id="answers">
+            <h2>9. Answers and selected workings</h2>
+            <ol>
+                <li>090°, 180°, 315°.</li>
+                <li>008°.</li>
+                <li>245°.</li>
+                <li>067°.</li>
+                <li>118°+180°=298°.</li>
+                <li>125°−35°=90°.</li>
+                <li>090°.</li>
+                <li>24÷3=8 cm.</li>
+                <li>√(5²+12²)=13 km.</li>
+                <li>tan θ=12/5; θ≈67°; bearing 067°.</li>
+                <li>c²=7²+9²−2(7)(9)cos60°=49+81−63=67; c=√67≈8.19 cm.</li>
+                <li>North provides the standard reference direction, making bearings consistent and comparable at each
+                    location.</li>
+            </ol>
+            <div class="tip"><strong>Exam checklist:</strong> Use a north line at every relevant point; write three
+                figures; measure clockwise; calculate back bearings with ±180°; use the correct triangle angle; label
+                distances and units.</div>
+        </section>
+        <footer>SS3 Mathematics · SS3 Mathematics: Bearings · End of notes</footer>
+    </main>
+</body>
+
+</html>

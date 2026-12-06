@@ -1,0 +1,2210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Comprehensive SS3 English Language and JAMB Use of English study notes covering the syllabus, explanations, examples and practice questions.">
+    <title>SS3 English Language & JAMB Use of English — Complete Study Notes</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #5d687c;
+            --brand: #174ea6;
+            --brand2: #eaf1ff;
+            --line: #dce3ee;
+            --paper: #fff;
+            --bg: #f4f7fb;
+            --good: #e8f6ee;
+            --warn: #fff5df
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 16px/1.72 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102b57, #1c5db5);
+            color: #fff;
+            padding: 54px 22px
+        }
+
+        header .wrap {
+            max-width: 1100px;
+            margin: auto
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.4rem);
+            line-height: 1.12;
+            margin: 12px 0
+        }
+
+        header p {
+            max-width: 780px;
+            color: #e5edff
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: .14em;
+            font-size: .78rem;
+            font-weight: 800
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 22px
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 265px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+            margin-top: 28px
+        }
+
+        nav {
+            position: sticky;
+            top: 16px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 18px;
+            max-height: calc(100vh - 32px);
+            overflow: auto
+        }
+
+        nav strong {
+            display: block;
+            margin-bottom: 8px
+        }
+
+        nav a {
+            display: block;
+            text-decoration: none;
+            color: #33435d;
+            padding: 5px 8px;
+            border-radius: 7px;
+            font-size: .9rem
+        }
+
+        nav a:hover {
+            background: var(--brand2);
+            color: var(--brand)
+        }
+
+        main {
+            min-width: 0
+        }
+
+        .panel,
+        section {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 15px;
+            padding: 26px;
+            margin-bottom: 22px;
+            box-shadow: 0 3px 14px #13294b08
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            line-height: 1.25;
+            margin: 0 0 14px;
+            color: #153d79
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin: 26px 0 8px;
+            color: #203c68
+        }
+
+        h4 {
+            font-size: 1.05rem;
+            margin: 20px 0 6px
+        }
+
+        p {
+            margin: 9px 0
+        }
+
+        ul,
+        ol {
+            padding-left: 25px
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--brand2);
+            color: var(--brand);
+            padding: 3px 9px;
+            border-radius: 99px;
+            font-size: .78rem;
+            font-weight: 700;
+            margin: 2px
+        }
+
+        .note {
+            background: #eef4ff;
+            border-left: 4px solid #3776d0;
+            padding: 13px 16px;
+            margin: 15px 0;
+            border-radius: 7px
+        }
+
+        .tip {
+            background: var(--good);
+            border-left: 4px solid #27945a;
+            padding: 13px 16px;
+            margin: 15px 0;
+            border-radius: 7px
+        }
+
+        .warning {
+            background: var(--warn);
+            border-left: 4px solid #d99a18;
+            padding: 13px 16px;
+            margin: 15px 0;
+            border-radius: 7px
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: .94rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 11px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3fc
+        }
+
+        code,
+        .ipa {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            background: #f0f3f8;
+            padding: 2px 5px;
+            border-radius: 4px
+        }
+
+        .example {
+            background: #f7f9fc;
+            border: 1px solid var(--line);
+            padding: 13px 16px;
+            border-radius: 9px;
+            margin: 12px 0
+        }
+
+        .answer {
+            color: #17613a;
+            font-weight: 700
+        }
+
+        .small {
+            font-size: .9rem;
+            color: var(--muted)
+        }
+
+        .tocgrid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px
+        }
+
+        .tocgrid a {
+            padding: 12px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            text-decoration: none;
+            color: var(--brand);
+            font-weight: 650
+        }
+
+        footer {
+            padding: 30px 22px;
+            text-align: center;
+            color: var(--muted)
+        }
+
+        button {
+            border: 0;
+            background: var(--brand);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700
+        }
+
+        @media(max-width:850px) {
+            .layout {
+                grid-template-columns: 1fr
+            }
+
+            nav {
+                position: static;
+                max-height: none
+            }
+
+            .tocgrid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                font-size: 11pt
+            }
+
+            .layout {
+                display: block
+            }
+
+            nav {
+                display: none
+            }
+
+            .panel,
+            section {
+                box-shadow: none;
+                break-inside: avoid;
+                border: 0;
+                padding: 12px
+            }
+
+            header {
+                background: #fff;
+                color: #111;
+                padding: 20px 0
+            }
+
+            header p {
+                color: #333
+            }
+
+            a {
+                color: #111
+            }
+
+            button {
+                display: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="eyebrow">SS3 • UTME • Complete learning handbook</div>
+            <h1>English Language &<br>JAMB Use of English</h1>
+            <p>A detailed study note for senior secondary school students preparing for JAMB UTME. Learn the concepts,
+                study worked examples, practise exam-style questions and revise with the syllabus checklist.</p>
+            <span class="tag">Comprehension & Summary</span><span class="tag">Lexis & Structure</span><span
+                class="tag">Oral Forms</span>
+        </div>
+    </header>
+    <div class="wrap layout">
+        <nav aria-label="Table of contents">
+            <strong>CONTENTS</strong>
+            <a href="#start">How to use this note</a>
+            <a href="#syllabus">JAMB syllabus checklist</a>
+            <a href="#comprehension">A. Comprehension & Summary</a>
+            <a href="#passage-types">Passage types</a>
+            <a href="#reading-skills">Reading skills and inference</a>
+            <a href="#summary">Summary and synthesis</a>
+            <a href="#cloze">Cloze tests</a>
+            <a href="#lexis">B. Lexis and Structure</a>
+            <a href="#meaning">Meaning and vocabulary</a>
+            <a href="#wordclasses">Word classes</a>
+            <a href="#phrases-clauses">Phrases and clauses</a>
+            <a href="#sentences">Sentence patterns</a>
+            <a href="#verbs">Verbs, tense and aspect</a>
+            <a href="#concord">Concord and number</a>
+            <a href="#mood-degree">Mood, degree and tags</a>
+            <a href="#mechanics">Punctuation and spelling</a>
+            <a href="#usage">Usage, figures and idioms</a>
+            <a href="#oral">C. Oral Forms</a>
+            <a href="#phonetics">Speech sounds and vowels</a>
+            <a href="#consonants">Consonants and clusters</a>
+            <a href="#rhymes">Rhymes and homophones</a>
+            <a href="#stress">Word and emphatic stress</a>
+            <a href="#intonation">Intonation</a>
+            <a href="#exam">Exam technique</a>
+            <a href="#practice">Practice questions</a>
+            <a href="#answers">Answers and explanations</a>
+            <a href="#checklist">Final revision checklist</a>
+        </nav>
+        <main>
+            <div class="panel" id="start">
+                <h2>How to use this handbook</h2>
+                <p>Read one topic at a time. Do not only memorise definitions: understand why an answer is correct,
+                    notice how the word or structure works in a sentence, and practise applying the rule. Read passages
+                    daily and say pronunciation examples aloud.</p>
+                <div class="note"><b>Important about the syllabus:</b> JAMB organises Use of English under three broad
+                    sections: Comprehension and Summary, Lexis and Structure, and Oral Forms. The detailed explanations
+                    below unpack every listed syllabus area and teach supporting grammar skills needed to answer
+                    questions. JAMB can change the prescribed reading text and examination format from one UTME year to
+                    another. Confirm the current year's text and instructions on the official JAMB/IBASS portal before
+                    the examination.</div>
+                <p><b>Learning goals:</b> communicate effectively in spoken and written English; understand passages and
+                    writers' intentions; use vocabulary and grammar accurately; and recognise standard pronunciation,
+                    stress and intonation.</p>
+            </div>
+
+            <section id="syllabus">
+                <h2>JAMB syllabus: complete topic checklist</h2>
+                <p>Use this checklist to track the official topic families and their subtopics. The syllabus wording may
+                    differ slightly between editions, but these are the core areas.</p>
+                <table>
+                    <tr>
+                        <th>Section</th>
+                        <th>Topics to master</th>
+                    </tr>
+                    <tr>
+                        <td><b>A. Comprehension and Summary</b></td>
+                        <td>Description; narration; exposition; argumentation/persuasion; comprehension of whole or
+                            parts of passages; words, phrases, clauses, sentences, figures of speech and idioms in
+                            context; coherence and logical reasoning; deduction and inference; writer's intention, mood,
+                            attitude and opinion; approved reading text; synthesis of ideas.</td>
+                    </tr>
+                    <tr>
+                        <td><b>B. Lexis and Structure</b></td>
+                        <td>Synonyms; antonyms; homonyms; clause and sentence patterns; word classes and functions;
+                            mood; tense; aspect; number; agreement/concord; positive, comparative and superlative
+                            degree; question tags; punctuation and spelling/mechanics; ordinary, figurative and
+                            idiomatic usage.</td>
+                    </tr>
+                    <tr>
+                        <td><b>C. Oral Forms</b></td>
+                        <td>Vowels (monophthongs and diphthongs; some syllabus editions also discuss triphthongs);
+                            consonants, including clusters; rhymes, including homophones; word stress in monosyllabic
+                            and polysyllabic words; emphatic stress in connected speech and intonation.</td>
+                    </tr>
+                </table>
+                <div class="warning"><b>Do not confuse a topic list with a guaranteed question allocation.</b> The
+                    number and distribution of questions can change. Use the current official examination instructions,
+                    not an old online mark breakdown.</div>
+            </section>
+
+            <section id="comprehension">
+                <h2>SECTION A — COMPREHENSION AND SUMMARY</h2>
+                <p>Comprehension is the ability to understand what a writer communicates, both directly and indirectly.
+                    A candidate must understand the main message, supporting details, vocabulary in context, the
+                    relationship between ideas and the writer's purpose.</p>
+                <h3>1. Main idea, topic and supporting details</h3>
+                <p>The <b>topic</b> is the subject being discussed. The <b>main idea</b> is what the writer says about
+                    that subject. A <b>topic sentence</b> often states the main idea of a paragraph, usually near the
+                    beginning, though it can appear elsewhere or be implied. Supporting details include explanations,
+                    facts, examples, reasons and illustrations.</p>
+                <div class="example"><b>Example passage:</b> “Many students read only when an examination is near. This
+                    habit makes learning stressful because there is little time to understand difficult ideas. Regular
+                    reading, on the other hand, improves memory and allows students to ask questions before a
+                    test.”<br><b>Topic:</b> Students' reading habits.<br><b>Main idea:</b> Regular reading is more
+                    effective than last-minute reading.<br><b>Supporting details:</b> It reduces stress, improves memory
+                    and gives time to ask questions.</div>
+                <p><b>How to answer:</b> identify repeated ideas; ask “What is the paragraph mainly saying?”;
+                    distinguish the general point from one example; avoid choosing an option that is true but too
+                    narrow.</p>
+                <h3>2. Passage types</h3>
+                <div id="passage-types">
+                    <h4>A. Description</h4>
+                    <p>A descriptive passage creates a picture of a person, place, object, event or experience. It uses
+                        sensory details—what can be seen, heard, smelt, tasted or touched—and precise adjectives.</p>
+                    <p><b>Features:</b> vivid details, spatial arrangement, adjectives, sensory language and a clear
+                        impression. <b>Purpose:</b> to help readers imagine the subject.</p>
+                    <div class="example">“The old library stood at the end of the quiet road. Its tall windows were
+                        dusty, and the wooden shelves carried the smell of ageing paper.” This is description because it
+                        gives sensory details of a place.</div>
+                    <h4>B. Narration</h4>
+                    <p>A narrative tells a story or recounts events. It usually has characters, setting, a sequence of
+                        events, a conflict or problem, and an outcome. Events may be told chronologically or through
+                        flashbacks.</p>
+                    <p><b>Features:</b> action verbs, time expressions, characters, dialogue, cause and effect.
+                        Questions may ask what happened first, why a character acted, or what lesson an event suggests.
+                    </p>
+                    <h4>C. Exposition</h4>
+                    <p>An expository passage explains, informs or teaches. It may describe how something works, explain
+                        a process, define a concept or present information.</p>
+                    <p><b>Features:</b> definitions, facts, examples, classifications, explanations and linking words
+                        such as “therefore”, “firstly”, “because” and “for instance”. The writer's main aim is to make
+                        an idea clear, not necessarily to persuade.</p>
+                    <h4>D. Argumentation and persuasion</h4>
+                    <p>An argumentative passage presents a position and supports it with reasons or evidence. Persuasion
+                        attempts to influence the reader's belief or action. A writer may acknowledge an opposing view
+                        and then challenge it.</p>
+                    <p><b>Key terms:</b> claim/thesis (the position), evidence (support), reasoning (the link between
+                        evidence and claim), counterargument (opposing view), rebuttal (response to the opposing view),
+                        conclusion (final position).</p>
+                    <div class="example">“Schools should provide more reading time. Students who read widely develop
+                        vocabulary and independent thinking. Although some argue that the timetable is already full, a
+                        short daily reading period can improve performance across subjects.” Position: schools should
+                        provide more reading time. Counterargument: timetable is full. Rebuttal: a short period can
+                        still help.</div>
+                </div>
+                <h3 id="reading-skills">3. Reading skills and question types</h3>
+                <h4>Literal comprehension</h4>
+                <p>The answer is stated directly in the passage. Find the relevant sentence and restate it accurately.
+                    Do not add information from personal experience.</p>
+                <h4>Inference and implied meaning</h4>
+                <p>An inference is a reasonable conclusion drawn from clues rather than directly stated. Combine what
+                    the passage says with ordinary logic. An inference must be supported by the text; it is not a guess
+                    or an outside fact.</p>
+                <div class="example">“Ada checked the dark clouds, packed her books in a waterproof bag and hurried
+                    home.” The passage does not say it rained. A sound inference is that Ada expected rain.</div>
+                <h4>Deduction</h4>
+                <p>Deduction uses given facts to reach a logical conclusion. If every member of a group has a stated
+                    quality, and a person belongs to that group, the quality applies to that person. In reading
+                    questions, select only conclusions that necessarily or strongly follow from the evidence.</p>
+                <h4>Writer's purpose and intention</h4>
+                <p>Ask why the writer wrote the passage: to inform, explain, describe, entertain, criticise, warn,
+                    advise, defend a position or persuade. A passage can have more than one purpose, but choose the
+                    dominant one.</p>
+                <h4>Tone, mood and attitude</h4>
+                <ul>
+                    <li><b>Tone:</b> the writer's manner or voice—e.g. formal, humorous, sarcastic, angry, optimistic,
+                        critical, sympathetic.</li>
+                    <li><b>Mood:</b> the feeling or atmosphere created for the reader—e.g. tense, cheerful, gloomy,
+                        peaceful.</li>
+                    <li><b>Attitude:</b> the writer's position towards a subject—e.g. approval, disapproval, concern,
+                        admiration or doubt.</li>
+                </ul>
+                <p>Look for loaded words, adjectives, punctuation and the overall direction of the passage. Do not call
+                    a passage “angry” simply because it discusses a serious subject.</p>
+                <h4>Coherence and logical reasoning</h4>
+                <p>Coherence means that ideas connect logically and make sense as a whole. Follow pronouns to their
+                    references, identify cause and effect, compare contrasting points, and notice sequence. Watch
+                    connectors:</p>
+                <table>
+                    <tr>
+                        <th>Relationship</th>
+                        <th>Common connectors</th>
+                    </tr>
+                    <tr>
+                        <td>Addition</td>
+                        <td>Furthermore, moreover, also, in addition</td>
+                    </tr>
+                    <tr>
+                        <td>Contrast</td>
+                        <td>However, although, whereas, nevertheless</td>
+                    </tr>
+                    <tr>
+                        <td>Cause/reason</td>
+                        <td>Because, since, as, owing to</td>
+                    </tr>
+                    <tr>
+                        <td>Result</td>
+                        <td>Therefore, consequently, hence, thus</td>
+                    </tr>
+                    <tr>
+                        <td>Example</td>
+                        <td>For instance, for example, such as</td>
+                    </tr>
+                    <tr>
+                        <td>Sequence</td>
+                        <td>First, subsequently, meanwhile, finally</td>
+                    </tr>
+                    <tr>
+                        <td>Concession</td>
+                        <td>Admittedly, even though, despite</td>
+                    </tr>
+                </table>
+                <h4>Meaning in context</h4>
+                <p>A word may have several dictionary meanings. Choose the meaning that fits the sentence and passage.
+                    Read the words before and after it, identify the subject, and replace the word with each option to
+                    see which preserves the meaning.</p>
+                <h4>Grammatical function in a passage</h4>
+                <p>Questions may ask what a word, phrase or clause does. Identify whether it names, describes, modifies,
+                    links, acts as subject/object, gives a reason, or supplies time/place/condition. Do not identify a
+                    word class from spelling alone: “light” can be a noun, verb or adjective depending on use.</p>
+
+                <h3>4. Figures of speech in comprehension</h3>
+                <p>Figures of speech communicate ideas in imaginative or non-literal ways. In a passage question,
+                    explain what the expression means in that context.</p>
+                <table>
+                    <tr>
+                        <th>Figure</th>
+                        <th>Meaning</th>
+                        <th>Example and interpretation</th>
+                    </tr>
+                    <tr>
+                        <td>Simile</td>
+                        <td>Comparison using “like” or “as”.</td>
+                        <td>“He ran like the wind” — he ran very fast.</td>
+                    </tr>
+                    <tr>
+                        <td>Metaphor</td>
+                        <td>Direct comparison without “like/as”.</td>
+                        <td>“Time is a thief” — time seems to take moments or opportunities away.</td>
+                    </tr>
+                    <tr>
+                        <td>Personification</td>
+                        <td>Human quality given to a non-human thing.</td>
+                        <td>“The wind whispered” — the wind made a soft sound.</td>
+                    </tr>
+                    <tr>
+                        <td>Hyperbole</td>
+                        <td>Deliberate exaggeration.</td>
+                        <td>“I have told you a thousand times” — repeated many times.</td>
+                    </tr>
+                    <tr>
+                        <td>Irony</td>
+                        <td>Contrast between appearance/expectation and reality; verbal irony may say the opposite of
+                            what is meant.</td>
+                        <td>Calling a very messy room “wonderfully tidy”.</td>
+                    </tr>
+                    <tr>
+                        <td>Oxymoron</td>
+                        <td>Two apparently contradictory words placed together.</td>
+                        <td>“Deafening silence”.</td>
+                    </tr>
+                    <tr>
+                        <td>Onomatopoeia</td>
+                        <td>Words imitate sounds.</td>
+                        <td>Buzz, hiss, bang, tick-tock.</td>
+                    </tr>
+                    <tr>
+                        <td>Alliteration</td>
+                        <td>Repetition of initial consonant sounds.</td>
+                        <td>“Wild winds whistle”.</td>
+                    </tr>
+                    <tr>
+                        <td>Assonance</td>
+                        <td>Repetition of vowel sounds.</td>
+                        <td>Similar vowel sounds in nearby words.</td>
+                    </tr>
+                    <tr>
+                        <td>Metonymy</td>
+                        <td>One related thing stands for another.</td>
+                        <td>“The crown” may mean the monarchy.</td>
+                    </tr>
+                    <tr>
+                        <td>Synecdoche</td>
+                        <td>A part represents the whole, or the whole represents a part.</td>
+                        <td>“All hands on deck” means all people should help.</td>
+                    </tr>
+                    <tr>
+                        <td>Euphemism</td>
+                        <td>A mild expression replaces a harsh one.</td>
+                        <td>“Passed away” for “died”.</td>
+                    </tr>
+                    <tr>
+                        <td>Rhetorical question</td>
+                        <td>A question asked for effect, not an answer.</td>
+                        <td>“Who does not want peace?” implies everyone wants peace.</td>
+                    </tr>
+                    <tr>
+                        <td>Paradox</td>
+                        <td>An apparently contradictory statement that may reveal a truth.</td>
+                        <td>“Less is more.”</td>
+                    </tr>
+                </table>
+                <h3>5. Approved reading text</h3>
+                <p>JAMB may prescribe a particular literary text for a given UTME year. Read the exact title and author
+                    announced for your examination year; do not assume that a book used in a previous year remains the
+                    prescribed text. Read the complete book rather than relying only on a summary.</p>
+                <p>For a prescribed novel, prepare: plot sequence; setting (time and place); major and minor characters;
+                    character traits and motivations; relationships; themes; conflicts; narrative point of view; style;
+                    symbols; significant incidents; and the consequences of characters' decisions.</p>
+                <div class="tip"><b>Reading-text method:</b> after each chapter, write a five-line summary, list new
+                    characters, record important events and explain how the chapter develops a theme. Practise questions
+                    that ask “why”, “what does this reveal?” and “what would most likely happen next?”</div>
+            </section>
+
+            <section id="summary">
+                <h2>6. Summary and synthesis of ideas</h2>
+                <p>A summary is a short, accurate statement of the important points in a passage. It removes examples,
+                    repetition, illustrations and minor details while preserving the writer's central information.
+                    <b>Synthesis</b> means combining separate but related pieces of information into one coherent
+                    statement.</p>
+                <h3>How to summarise effectively</h3>
+                <ol>
+                    <li>Read the whole passage to understand its subject and direction.</li>
+                    <li>Read again and identify the main points, often one key idea per paragraph.</li>
+                    <li>Separate essential points from examples, stories, repetition and decorative description.</li>
+                    <li>Combine related points without changing their meaning.</li>
+                    <li>Use your own clear words where possible; retain technical terms that cannot be replaced
+                        accurately.</li>
+                    <li>Check that each sentence expresses a distinct point and that the summary is grammatical.</li>
+                </ol>
+                <p><b>Example:</b> Original ideas: “Exercise strengthens the heart. It helps control body weight. It can
+                    reduce stress. People who exercise regularly may sleep better.”</p>
+                <div class="example"><b>Possible summary:</b> Regular exercise improves physical health, helps manage
+                    weight and stress, and may improve sleep.</div>
+                <h3>What to avoid</h3>
+                <ul>
+                    <li>Do not add your personal opinion or information absent from the passage.</li>
+                    <li>Do not copy long sections unnecessarily.</li>
+                    <li>Do not include every example when the general point is enough.</li>
+                    <li>Do not distort the writer's meaning by making a claim stronger or weaker.</li>
+                    <li>Do not repeat the same point in different words.</li>
+                </ul>
+                <h3>Synthesis</h3>
+                <p>If a passage gives several causes, effects or recommendations, combine them into a single complete
+                    statement. For example, “poor lighting”, “uncomfortable chairs” and “noise” may be synthesised as
+                    “unfavourable study conditions”. A good synthesis preserves all relevant ideas without becoming a
+                    list of unrelated fragments.</p>
+            </section>
+
+            <section id="cloze">
+                <h2>7. Cloze tests</h2>
+                <p>A cloze passage contains gaps where words have been removed. The candidate selects the word that best
+                    completes each gap. Questions test vocabulary, grammar, collocation, prepositions, connectors,
+                    tense, concord and meaning in context.</p>
+                <h3>Method</h3>
+                <ol>
+                    <li>Read the entire passage before answering; understand its topic and tone.</li>
+                    <li>Read the sentence containing the gap and the sentence before and after it.</li>
+                    <li>Decide what kind of word is needed: noun, verb, adjective, adverb, preposition, conjunction or
+                        pronoun.</li>
+                    <li>Check grammar: subject–verb agreement, tense, countability and sentence structure.</li>
+                    <li>Check collocation: which words naturally occur together?</li>
+                    <li>Insert the option and reread the complete sentence and passage.</li>
+                </ol>
+                <h3>Common collocations and fixed combinations</h3>
+                <table>
+                    <tr>
+                        <th>Correct expression</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>depend on</td>
+                        <td>Success may depend on preparation.</td>
+                    </tr>
+                    <tr>
+                        <td>interested in</td>
+                        <td>She is interested in science.</td>
+                    </tr>
+                    <tr>
+                        <td>responsible for</td>
+                        <td>He is responsible for the report.</td>
+                    </tr>
+                    <tr>
+                        <td>insist on</td>
+                        <td>They insisted on payment.</td>
+                    </tr>
+                    <tr>
+                        <td>accuse someone of</td>
+                        <td>He was accused of cheating.</td>
+                    </tr>
+                    <tr>
+                        <td>congratulate someone on</td>
+                        <td>We congratulated her on her success.</td>
+                    </tr>
+                    <tr>
+                        <td>prefer X to Y</td>
+                        <td>I prefer tea to coffee.</td>
+                    </tr>
+                    <tr>
+                        <td>capable of</td>
+                        <td>She is capable of solving it.</td>
+                    </tr>
+                    <tr>
+                        <td>comply with</td>
+                        <td>Everyone must comply with the rules.</td>
+                    </tr>
+                    <tr>
+                        <td>different from</td>
+                        <td>This answer is different from mine.</td>
+                    </tr>
+                </table>
+                <div class="warning"><b>Common trap:</b> an option may be grammatically possible but unsuitable in
+                    meaning or collocation. Always use the whole passage as context.</div>
+            </section>
+
+            <section id="lexis">
+                <h2>SECTION B — LEXIS AND STRUCTURE</h2>
+                <p><b>Lexis</b> concerns vocabulary and word meaning. <b>Structure</b> concerns how words are formed and
+                    arranged to make grammatical sentences. JAMB tests whether you can choose accurate words and
+                    recognise correct English patterns.</p>
+            </section>
+
+            <section id="meaning">
+                <h2>8. Synonyms, antonyms, homonyms and vocabulary</h2>
+                <h3>Synonyms</h3>
+                <p>Synonyms are words with the same or nearly the same meaning. They are rarely interchangeable in every
+                    sentence because register, intensity and collocation may differ. Choose a synonym that fits the
+                    context.</p>
+                <table>
+                    <tr>
+                        <th>Word</th>
+                        <th>Possible synonym</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Abandon</td>
+                        <td>Desert, forsake</td>
+                        <td>They abandoned the plan.</td>
+                    </tr>
+                    <tr>
+                        <td>Abundant</td>
+                        <td>Plentiful</td>
+                        <td>Water was abundant.</td>
+                    </tr>
+                    <tr>
+                        <td>Brief</td>
+                        <td>Concise, short</td>
+                        <td>Give a brief answer.</td>
+                    </tr>
+                    <tr>
+                        <td>Candid</td>
+                        <td>Frank, honest</td>
+                        <td>She gave a candid opinion.</td>
+                    </tr>
+                    <tr>
+                        <td>Diligent</td>
+                        <td>Hard-working, industrious</td>
+                        <td>A diligent student.</td>
+                    </tr>
+                    <tr>
+                        <td>Hostile</td>
+                        <td>Unfriendly, antagonistic</td>
+                        <td>A hostile reaction.</td>
+                    </tr>
+                    <tr>
+                        <td>Obsolete</td>
+                        <td>Outdated</td>
+                        <td>An obsolete machine.</td>
+                    </tr>
+                    <tr>
+                        <td>Reluctant</td>
+                        <td>Unwilling, hesitant</td>
+                        <td>He was reluctant to speak.</td>
+                    </tr>
+                    <tr>
+                        <td>Vigilant</td>
+                        <td>Watchful, alert</td>
+                        <td>Remain vigilant.</td>
+                    </tr>
+                    <tr>
+                        <td>Mitigate</td>
+                        <td>Reduce, lessen</td>
+                        <td>Measures may mitigate risk.</td>
+                    </tr>
+                </table>
+                <h3>Antonyms</h3>
+                <p>Antonyms are words with opposite meanings. Some are absolute opposites (dead/alive); others are
+                    gradable (hot/cold) or relational (teacher/student, buy/sell). In a sentence, the required opposite
+                    must fit the intended sense.</p>
+                <table>
+                    <tr>
+                        <th>Word</th>
+                        <th>Antonym</th>
+                    </tr>
+                    <tr>
+                        <td>Expand</td>
+                        <td>Contract</td>
+                    </tr>
+                    <tr>
+                        <td>Generous</td>
+                        <td>Stingy</td>
+                    </tr>
+                    <tr>
+                        <td>Optimistic</td>
+                        <td>Pessimistic</td>
+                    </tr>
+                    <tr>
+                        <td>Scarce</td>
+                        <td>Abundant</td>
+                    </tr>
+                    <tr>
+                        <td>Transparent</td>
+                        <td>Opaque</td>
+                    </tr>
+                    <tr>
+                        <td>Permanent</td>
+                        <td>Temporary</td>
+                    </tr>
+                    <tr>
+                        <td>Conceal</td>
+                        <td>Reveal</td>
+                    </tr>
+                    <tr>
+                        <td>Compulsory</td>
+                        <td>Optional</td>
+                    </tr>
+                    <tr>
+                        <td>Artificial</td>
+                        <td>Natural</td>
+                    </tr>
+                    <tr>
+                        <td>Hostile</td>
+                        <td>Friendly</td>
+                    </tr>
+                </table>
+                <h3>Homonyms, homophones and homographs</h3>
+                <ul>
+                    <li><b>Homonyms:</b> words that share the same form or pronunciation but have different meanings.
+                        Usage of the term varies in linguistic descriptions; for examination purposes, study the
+                        distinctions below.</li>
+                    <li><b>Homophones:</b> words that sound alike but have different spellings and meanings:
+                        <i>right/write</i>, <i>sea/see</i>, <i>brake/break</i>, <i>flour/flower</i>.</li>
+                    <li><b>Homographs:</b> words spelt alike but with different meanings, sometimes different
+                        pronunciations: <i>lead</i> (guide) / <i>lead</i> (metal); <i>tear</i> (rip) / <i>tear</i> (from
+                        the eye).</li>
+                </ul>
+                <p>Use the sentence to decide which meaning is intended. “The wind blew” and “Please wind the clock” use
+                    the same spelling with different pronunciation and meaning.</p>
+                <h3>Word formation</h3>
+                <p>Words can be formed through <b>prefixes</b> (added at the beginning), <b>suffixes</b> (added at the
+                    end), compounding, conversion and other processes.</p>
+                <table>
+                    <tr>
+                        <th>Process</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Prefix</td>
+                        <td>un + happy = unhappy; re + write = rewrite</td>
+                    </tr>
+                    <tr>
+                        <td>Suffix</td>
+                        <td>kind + ness = kindness; teach + er = teacher</td>
+                    </tr>
+                    <tr>
+                        <td>Compounding</td>
+                        <td>tooth + brush = toothbrush; school + bag = schoolbag</td>
+                    </tr>
+                    <tr>
+                        <td>Conversion</td>
+                        <td>“to email” (verb) from “email” (noun)</td>
+                    </tr>
+                    <tr>
+                        <td>Clipping</td>
+                        <td>examination → exam; laboratory → lab</td>
+                    </tr>
+                    <tr>
+                        <td>Blending</td>
+                        <td>smoke + fog = smog</td>
+                    </tr>
+                </table>
+                <p>Learn word families: decide / decision / decisive / decisively; educate / education / educational /
+                    educator; succeed / success / successful / successfully. The suffix often changes the word class.
+                </p>
+                <h3>Register and collocation</h3>
+                <p><b>Register</b> is the level or style of language appropriate to a situation (formal, informal,
+                    technical, conversational). <b>Collocation</b> is the natural pairing of words, such as “heavy
+                    rain”, “make a decision”, “commit a crime” and “strong argument”. Avoid translating expressions
+                    word-for-word from another language.</p>
+            </section>
+
+            <section id="wordclasses">
+                <h2>9. Word classes (parts of speech) and their functions</h2>
+                <p>A word class describes the grammatical role a word can play. The same word may belong to different
+                    classes in different sentences.</p>
+                <h3>Nouns</h3>
+                <p>A noun names a person, place, thing, idea or quality. Types include proper nouns (Lagos), common
+                    nouns (city), concrete nouns (table), abstract nouns (honesty), collective nouns (team), countable
+                    nouns (book/books) and uncountable nouns (water, advice, furniture).</p>
+                <p><b>Functions:</b> subject (“<u>The teacher</u> arrived”), object (“I greeted <u>the teacher</u>”),
+                    complement (“Ada is <u>a doctor</u>”), and object of a preposition (“in <u>the room</u>”).</p>
+                <p><b>Countability:</b> say “much information”, “a piece of advice”, “many books”. In standard English,
+                    <i>information, advice, furniture, equipment</i> are generally uncountable and do not normally take
+                    plural -s.</p>
+                <h3>Pronouns</h3>
+                <p>A pronoun replaces a noun or noun phrase. Personal: I, you, he, she, it, we, they. Object forms: me,
+                    him, her, us, them. Possessive: mine, yours, hers, ours, theirs. Reflexive: myself, yourself,
+                    themselves. Demonstrative: this, that, these, those. Relative: who, whom, whose, which, that.
+                    Indefinite: someone, anybody, each, few.</p>
+                <p>Pronouns must have clear references and agree in number/person. “Each student must bring his or her
+                    card” is traditionally singular; singular “they” is also widely used in contemporary English when
+                    appropriate.</p>
+                <h3>Verbs</h3>
+                <p>A verb expresses an action, event or state: run, think, become, seem. Main verbs carry the central
+                    meaning; auxiliary/helping verbs (be, have, do) help form tense, aspect, voice and questions; modal
+                    auxiliaries (can, could, may, might, must, shall, should, will, would) express ability, possibility,
+                    permission, obligation or willingness.</p>
+                <p><b>Transitive verbs</b> take an object (“She opened the door”). <b>Intransitive verbs</b> do not take
+                    a direct object (“The baby slept”). Some verbs can be both: “She reads” / “She reads novels”.
+                    <b>Linking verbs</b> connect the subject to a complement: “He seems tired.”</p>
+                <h3>Adjectives</h3>
+                <p>An adjective describes a noun or pronoun: a <i>bright</i> student; the road is <i>narrow</i>. It can
+                    appear before a noun (attributive) or after a linking verb (predicative). Adjectives can express
+                    quality, size, age, colour, origin, material and other properties.</p>
+                <h3>Adverbs</h3>
+                <p>An adverb modifies a verb, adjective, another adverb or a whole clause: “She spoke <i>clearly</i>”;
+                    “very tall”; “quite slowly”; “Fortunately, nobody was hurt.” Adverbs express manner, time, place,
+                    frequency, degree or viewpoint. Not every adverb ends in -ly: fast, hard, well, often.</p>
+                <p>Distinguish <i>good</i> (adjective) from <i>well</i> (usually adverb): “She is a good singer”; “She
+                    sings well.”</p>
+                <h3>Prepositions</h3>
+                <p>A preposition shows relationships of time, place, direction, cause or means: in, on, at, under,
+                    between, among, through, by, for, from, with, during. It usually introduces a prepositional phrase.
+                </p>
+                <ul>
+                    <li><b>Time:</b> at 7 o'clock; on Monday; in July; since 2020; for two years.</li>
+                    <li><b>Place:</b> at the gate; on the table; in the room; between two houses; among friends.</li>
+                    <li><b>Movement:</b> to the market; into the room; across the road; through the tunnel.</li>
+                </ul>
+                <h3>Conjunctions</h3>
+                <p>Conjunctions join words, phrases or clauses. Coordinating conjunctions (for, and, nor, but, or, yet,
+                    so) join equal grammatical units. Subordinating conjunctions (because, although, if, when, while,
+                    unless, since) introduce dependent clauses. Correlative pairs include either…or, neither…nor,
+                    both…and, not only…but also.</p>
+                <h3>Determiners and articles</h3>
+                <p>Determiners come before nouns and identify or quantify them: a, an, the, this, those, my, each, some,
+                    many, much, few, several. <b>A/an</b> introduce a non-specific singular countable noun; <b>the</b>
+                    refers to something identifiable or already known. Use <i>an</i> before a vowel sound, not simply a
+                    vowel letter: an hour, a university.</p>
+                <h3>Interjections</h3>
+                <p>Interjections express sudden feeling: Oh! Alas! Hurray! Ouch! They are often separated from the rest
+                    of the sentence by punctuation.</p>
+            </section>
+
+            <section id="phrases-clauses">
+                <h2>10. Phrases and clauses</h2>
+                <h3>Phrases</h3>
+                <p>A phrase is a group of related words functioning as a unit but not containing a complete
+                    subject–finite verb combination. Common types:</p>
+                <ul>
+                    <li><b>Noun phrase:</b> “the tall boy in the corner” — functions as a noun.</li>
+                    <li><b>Verb phrase:</b> “has been working” — main verb plus auxiliaries.</li>
+                    <li><b>Adjective phrase:</b> “very proud of her result” — describes a noun or subject.</li>
+                    <li><b>Adverbial phrase:</b> “with great care” — modifies an action or clause.</li>
+                    <li><b>Prepositional phrase:</b> “under the old bridge” — begins with a preposition.</li>
+                    <li><b>Infinitive phrase:</b> “to pass the examination” — begins with an infinitive.</li>
+                    <li><b>Gerund phrase:</b> “Swimming every morning” — -ing form functioning as a noun.</li>
+                </ul>
+                <h3>Clauses</h3>
+                <p>A clause contains a subject and a verb. An <b>independent/main clause</b> can stand alone: “The
+                    candidates arrived.” A <b>dependent/subordinate clause</b> cannot stand alone in the same way:
+                    “because the bus was late”.</p>
+                <h4>Noun clause</h4>
+                <p>Functions like a noun: “<u>What she said</u> surprised us.” It can be a subject, object or
+                    complement.</p>
+                <h4>Adjectival/relative clause</h4>
+                <p>Describes a noun: “The girl <u>who won the prize</u> is my sister.” Relative pronouns include who,
+                    whom, whose, which and that. A defining relative clause identifies which person or thing; a
+                    non-defining clause adds extra information and is normally separated by commas.</p>
+                <h4>Adverbial clause</h4>
+                <p>Functions as an adverb and expresses time, reason, condition, concession, purpose, result or place:
+                    “I stayed indoors <u>because it was raining</u>.”</p>
+                <h3>Finite and non-finite clauses</h3>
+                <p>A finite verb shows tense and often agrees with its subject: “She <i>works</i>.” Non-finite verb
+                    forms do not independently show tense: “to work”, “working”, “written”. They occur in infinitive,
+                    -ing and participial constructions.</p>
+                <h3>Common clause errors</h3>
+                <ul>
+                    <li><b>Fragment:</b> “Because the rain was heavy.” This is incomplete on its own. Add a main clause:
+                        “Because the rain was heavy, we stayed inside.”</li>
+                    <li><b>Run-on:</b> “I was tired I went home.” Join with a full stop, semicolon or conjunction.</li>
+                    <li><b>Dangling modifier:</b> “Walking to school, the rain began.” This wrongly suggests the rain
+                        was walking. Write: “While I was walking to school, the rain began.”</li>
+                </ul>
+            </section>
+
+            <section id="sentences">
+                <h2>11. Sentence structure and patterns</h2>
+                <p>A sentence expresses a complete thought and normally contains at least a subject and a finite verb.
+                    The subject tells who or what the sentence is about; the predicate says something about the subject.
+                </p>
+                <h3>Sentence types by purpose</h3>
+                <ul>
+                    <li><b>Declarative:</b> makes a statement — “The lesson has started.”</li>
+                    <li><b>Interrogative:</b> asks a question — “Has the lesson started?”</li>
+                    <li><b>Imperative:</b> gives a command/request — “Open your book.” The subject “you” is usually
+                        understood.</li>
+                    <li><b>Exclamatory:</b> expresses strong feeling — “What a wonderful result!”</li>
+                </ul>
+                <h3>Sentence types by structure</h3>
+                <ul>
+                    <li><b>Simple:</b> one independent clause — “The students revised.”</li>
+                    <li><b>Compound:</b> two or more independent clauses — “The students revised, and the teacher marked
+                        their work.”</li>
+                    <li><b>Complex:</b> one independent clause plus at least one dependent clause — “The students
+                        revised because the test was near.”</li>
+                    <li><b>Compound-complex:</b> at least two independent clauses and at least one dependent clause —
+                        “The students revised because the test was near, and the teacher offered help.”</li>
+                </ul>
+                <h3>Basic sentence patterns</h3>
+                <table>
+                    <tr>
+                        <th>Pattern</th>
+                        <th>Meaning</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>S + V</td>
+                        <td>Subject + Verb</td>
+                        <td>The baby cried.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + C</td>
+                        <td>Subject + Verb + Complement</td>
+                        <td>She is happy.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + A</td>
+                        <td>Subject + Verb + Adverbial</td>
+                        <td>He lives in Kano.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + O</td>
+                        <td>Subject + Verb + Object</td>
+                        <td>They built a house.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + O + O</td>
+                        <td>Subject + Verb + Indirect Object + Direct Object</td>
+                        <td>She gave me a book.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + O + C</td>
+                        <td>Subject + Verb + Object + Complement</td>
+                        <td>They elected him captain.</td>
+                    </tr>
+                    <tr>
+                        <td>S + V + O + A</td>
+                        <td>Subject + Verb + Object + Adverbial</td>
+                        <td>Put the bag on the chair.</td>
+                    </tr>
+                </table>
+                <p><b>Object:</b> receives the action (“She kicked <i>the ball</i>”). <b>Complement:</b> completes the
+                    meaning by identifying or describing a subject/object (“He became <i>a doctor</i>”; “They made him
+                    <i>chairman</i>”). <b>Adverbial:</b> supplies information such as place, time, manner or direction.
+                </p>
+                <h3>Active and passive voice</h3>
+                <p>In active voice, the subject performs the action: “The teacher praised the student.” In passive
+                    voice, the receiver becomes the subject: “The student was praised by the teacher.” Form the passive
+                    with the appropriate form of <i>be</i> + past participle. The agent may be omitted if unknown or
+                    unimportant.</p>
+                <p>Only verbs that take an object normally form a direct passive: “The window was broken.” An
+                    intransitive verb such as “arrive” does not normally form a passive.</p>
+                <h3>Direct and reported speech</h3>
+                <p>Direct speech gives the exact words: She said, “I am tired.” Reported/indirect speech reports the
+                    message: She said that she was tired. When the reporting verb is in the past, pronouns, time
+                    expressions and tense may shift depending on context.</p>
+                <table>
+                    <tr>
+                        <th>Direct speech</th>
+                        <th>Common reported form</th>
+                    </tr>
+                    <tr>
+                        <td>am/is</td>
+                        <td>was</td>
+                    </tr>
+                    <tr>
+                        <td>are</td>
+                        <td>were</td>
+                    </tr>
+                    <tr>
+                        <td>have/has</td>
+                        <td>had</td>
+                    </tr>
+                    <tr>
+                        <td>will</td>
+                        <td>would</td>
+                    </tr>
+                    <tr>
+                        <td>can</td>
+                        <td>could</td>
+                    </tr>
+                    <tr>
+                        <td>may</td>
+                        <td>might</td>
+                    </tr>
+                    <tr>
+                        <td>today</td>
+                        <td>that day</td>
+                    </tr>
+                    <tr>
+                        <td>tomorrow</td>
+                        <td>the following day</td>
+                    </tr>
+                    <tr>
+                        <td>yesterday</td>
+                        <td>the previous day</td>
+                    </tr>
+                </table>
+                <p>Example: “I will return tomorrow,” he said. → He said that he would return the following day.
+                    Backshift is not always necessary for a fact that remains true: “The teacher said that water boils
+                    at 100°C at standard atmospheric pressure.”</p>
+            </section>
+
+            <section id="verbs">
+                <h2>12. Tense, aspect and verb forms</h2>
+                <p><b>Tense</b> locates an event in time (present, past or future meaning). <b>Aspect</b> shows how the
+                    event is viewed—as a fact, in progress, completed or continuing over a period. English uses verb
+                    forms and auxiliaries to express these meanings.</p>
+                <h3>Present forms</h3>
+                <table>
+                    <tr>
+                        <th>Form</th>
+                        <th>Structure</th>
+                        <th>Use and example</th>
+                    </tr>
+                    <tr>
+                        <td>Simple present</td>
+                        <td>base verb; -s/-es for he/she/it</td>
+                        <td>Habits, facts, schedules: “She reads daily.”</td>
+                    </tr>
+                    <tr>
+                        <td>Present continuous</td>
+                        <td>am/is/are + -ing</td>
+                        <td>Action in progress or temporary situation: “She is reading.”</td>
+                    </tr>
+                    <tr>
+                        <td>Present perfect</td>
+                        <td>has/have + past participle</td>
+                        <td>Past action linked to now: “She has finished.”</td>
+                    </tr>
+                    <tr>
+                        <td>Present perfect continuous</td>
+                        <td>has/have been + -ing</td>
+                        <td>Duration continuing to now or with present result: “She has been reading for an hour.”</td>
+                    </tr>
+                </table>
+                <h3>Past forms</h3>
+                <table>
+                    <tr>
+                        <th>Form</th>
+                        <th>Structure</th>
+                        <th>Use and example</th>
+                    </tr>
+                    <tr>
+                        <td>Simple past</td>
+                        <td>past form</td>
+                        <td>Completed past event: “She read yesterday.”</td>
+                    </tr>
+                    <tr>
+                        <td>Past continuous</td>
+                        <td>was/were + -ing</td>
+                        <td>Action in progress at a past time: “She was reading at noon.”</td>
+                    </tr>
+                    <tr>
+                        <td>Past perfect</td>
+                        <td>had + past participle</td>
+                        <td>Earlier of two past events: “She had left before I arrived.”</td>
+                    </tr>
+                    <tr>
+                        <td>Past perfect continuous</td>
+                        <td>had been + -ing</td>
+                        <td>Duration before a past point: “She had been reading for an hour when I called.”</td>
+                    </tr>
+                </table>
+                <h3>Future meanings</h3>
+                <ul>
+                    <li><b>will + base:</b> prediction, decision or willingness — “I will help you.”</li>
+                    <li><b>be going to + base:</b> prior intention or evidence-based prediction — “It is going to rain.”
+                    </li>
+                    <li><b>present continuous:</b> arranged future — “We are meeting tomorrow.”</li>
+                    <li><b>simple present:</b> timetables — “The train leaves at six.”</li>
+                    <li><b>future continuous:</b> will be + -ing — “I will be studying at eight.”</li>
+                    <li><b>future perfect:</b> will have + past participle — “I will have finished by Friday.”</li>
+                </ul>
+                <h3>Regular and irregular verbs</h3>
+                <p>Regular verbs usually form the past and past participle with -ed: work/worked/worked. Irregular verbs
+                    change in different ways: go/went/gone; write/wrote/written; see/saw/seen; take/took/taken;
+                    choose/chose/chosen. Learn the three principal forms.</p>
+                <h3>Common tense errors</h3>
+                <ul>
+                    <li>Incorrect: “She has went.” Correct: “She has gone.”</li>
+                    <li>Incorrect: “I am knowing him.” Usually correct: “I know him.” Stative verbs such as know,
+                        believe, own and understand are not normally used in continuous forms.</li>
+                    <li>Incorrect: “When I will arrive, I will call.” Correct: “When I arrive, I will call.” Use present
+                        form in many future time clauses.</li>
+                    <li>Use present perfect with a period continuing to now: “I have lived here for five years.” Use
+                        simple past with a finished past time: “I lived there in 2020.”</li>
+                </ul>
+                <h3>Modal verbs</h3>
+                <p>Modals are followed by the base form of a verb (without “to”, except expressions such as ought to).
+                    <i>Can/could</i> express ability or possibility; <i>may/might</i> possibility or permission;
+                    <i>must</i> strong obligation or logical certainty; <i>should/ought to</i> advice or expectation;
+                    <i>would</i> willingness, imagined situations or polite requests. Modal choice changes the strength
+                    and meaning of a sentence.</p>
+            </section>
+
+            <section id="concord">
+                <h2>13. Number and concord (subject–verb agreement)</h2>
+                <p><b>Concord</b> is grammatical agreement between words, especially the subject and its verb. In the
+                    present simple, a third-person singular subject normally takes a verb ending in -s/-es: “The boy
+                    plays”; plural subjects take the base form: “The boys play.”</p>
+                <h3>Important concord rules</h3>
+                <ol>
+                    <li><b>Singular subject, singular verb:</b> The child is happy.</li>
+                    <li><b>Plural subject, plural verb:</b> The children are happy.</li>
+                    <li><b>Two subjects joined by “and” usually take a plural verb:</b> John and Mary are here. If they
+                        refer to one combined idea/unit, a singular verb may be possible: Bread and butter is my usual
+                        breakfast.</li>
+                    <li><b>With either…or / neither…nor,</b> the verb commonly agrees with the nearer subject: Neither
+                        the teacher nor the students are ready; neither the students nor the teacher is ready.</li>
+                    <li><b>Each, every, everyone, everybody, someone, nobody, either and neither</b> are grammatically
+                        singular in standard agreement: Everybody is present.</li>
+                    <li><b>“One of” + plural noun</b> normally takes a singular verb: One of the boys is absent.</li>
+                    <li><b>“A number of”</b> takes a plural verb: A number of students are absent. <b>“The number
+                            of”</b> takes a singular verb: The number of students is increasing.</li>
+                    <li><b>Collective nouns</b> can take singular agreement when the group acts as one unit; plural
+                        agreement may occur when members are considered individually, especially in British usage.
+                        Follow the meaning and maintain consistency.</li>
+                    <li><b>Amounts, periods and distances</b> treated as one unit take singular verbs: Ten kilometres is
+                        a long distance.</li>
+                    <li><b>Titles of books, subjects and names of organisations</b> often take singular verbs:
+                        Mathematics is difficult; The United Nations is an organisation.</li>
+                    <li><b>There is/there are:</b> agree with the real subject that follows: There is a book; There are
+                        two books.</li>
+                    <li><b>Uncountable nouns</b> usually take singular verbs: The information is useful; The furniture
+                        is expensive.</li>
+                    <li><b>Relative pronoun agreement:</b> the verb in a relative clause agrees with the noun it refers
+                        to: She is one of the students who work hard; She is the only one of the students who works
+                        hard.</li>
+                </ol>
+                <h3>Number</h3>
+                <p>Most countable nouns form plurals with -s or -es: book/books, box/boxes. Some change spelling:
+                    city/cities, leaf/leaves (but not every -f word changes). Irregular plurals include man/men,
+                    woman/women, child/children, tooth/teeth, foot/feet, mouse/mice, sheep/sheep. Some nouns are
+                    normally plural (scissors, trousers) and may take “a pair of”.</p>
+                <div class="example"><b>Exam trap:</b> “The quality of the players are good” is wrong because the
+                    subject is “quality”, not “players”. Correct: “The quality of the players is good.”</div>
+            </section>
+
+            <section id="mood-degree">
+                <h2>14. Mood, degree and question tags</h2>
+                <h3>Grammatical mood</h3>
+                <p>Mood shows the speaker's attitude or the kind of clause being expressed.</p>
+                <ul>
+                    <li><b>Indicative:</b> statements and ordinary questions — “She is at home”; “Is she at home?”</li>
+                    <li><b>Imperative:</b> commands, instructions or requests — “Please sit down.”</li>
+                    <li><b>Subjunctive:</b> formal recommendations, demands, wishes or hypothetical/unreal situations —
+                        “They recommended that he be present”; “If I were you, I would apologise.”</li>
+                </ul>
+                <h3>Degrees of comparison</h3>
+                <p>Adjectives and some adverbs have positive, comparative and superlative forms.</p>
+                <table>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Use</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Positive</td>
+                        <td>Basic quality</td>
+                        <td>tall, careful, good</td>
+                    </tr>
+                    <tr>
+                        <td>Comparative</td>
+                        <td>Compares two</td>
+                        <td>taller, more careful, better</td>
+                    </tr>
+                    <tr>
+                        <td>Superlative</td>
+                        <td>Highest/lowest in a group</td>
+                        <td>tallest, most careful, best</td>
+                    </tr>
+                </table>
+                <p>Short adjectives often take -er/-est: small, smaller, smallest. Longer adjectives commonly use
+                    more/most: more intelligent, most intelligent. Irregular forms: good/better/best; bad/worse/worst;
+                    far/farther or further/farthest or furthest; little/less/least; many/much/more/most.</p>
+                <p><b>Avoid double comparison:</b> not “more better” or “most fastest”. Use “better” and “fastest”. Use
+                    “than” after a comparative: “Musa is taller than Tunde.” Use “the” commonly before a superlative:
+                    “the tallest student”.</p>
+                <h3>Question tags</h3>
+                <p>A question tag is a short question added to a statement, often to seek confirmation. A positive
+                    statement usually takes a negative tag; a negative statement usually takes a positive tag.</p>
+                <table>
+                    <tr>
+                        <th>Statement</th>
+                        <th>Tag</th>
+                    </tr>
+                    <tr>
+                        <td>You are ready,</td>
+                        <td>aren't you?</td>
+                    </tr>
+                    <tr>
+                        <td>She isn't coming,</td>
+                        <td>is she?</td>
+                    </tr>
+                    <tr>
+                        <td>They have arrived,</td>
+                        <td>haven't they?</td>
+                    </tr>
+                    <tr>
+                        <td>He can swim,</td>
+                        <td>can't he?</td>
+                    </tr>
+                    <tr>
+                        <td>We should leave,</td>
+                        <td>shouldn't we?</td>
+                    </tr>
+                    <tr>
+                        <td>They went home,</td>
+                        <td>didn't they?</td>
+                    </tr>
+                </table>
+                <p>Use the same auxiliary in the tag. If there is no auxiliary in a simple present or past statement,
+                    use do/does/did. The pronoun in the tag replaces the subject. Special forms: “I am late, aren't I?”;
+                    “Let's go, shall we?”; “Open the door, will you?”; “Nobody called, did they?”</p>
+            </section>
+
+            <section id="mechanics">
+                <h2>15. Mechanics: punctuation, capitalisation and spelling</h2>
+                <p>Mechanics are the conventions that make written English clear and accurate. JAMB may test punctuation
+                    and spelling directly or within a sentence.</p>
+                <h3>Punctuation marks</h3>
+                <table>
+                    <tr>
+                        <th>Mark</th>
+                        <th>Function</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Full stop (.)</td>
+                        <td>Ends a statement or many abbreviations.</td>
+                        <td>The lesson is over.</td>
+                    </tr>
+                    <tr>
+                        <td>Comma (,)</td>
+                        <td>Separates items, introductory elements and non-essential information; helps prevent
+                            misreading.</td>
+                        <td>After lunch, we revised.</td>
+                    </tr>
+                    <tr>
+                        <td>Semicolon (;)</td>
+                        <td>Joins closely related independent clauses or separates complex list items.</td>
+                        <td>It was late; we continued working.</td>
+                    </tr>
+                    <tr>
+                        <td>Colon (:)</td>
+                        <td>Introduces an explanation, list or example.</td>
+                        <td>Bring three items: a pen, a ruler and a book.</td>
+                    </tr>
+                    <tr>
+                        <td>Apostrophe (')</td>
+                        <td>Shows possession or omitted letters.</td>
+                        <td>the girl's bag; don't</td>
+                    </tr>
+                    <tr>
+                        <td>Quotation marks (“ ”)</td>
+                        <td>Mark direct speech or quoted words.</td>
+                        <td>She said, “I agree.”</td>
+                    </tr>
+                    <tr>
+                        <td>Question mark (?)</td>
+                        <td>Ends a direct question.</td>
+                        <td>Where are you going?</td>
+                    </tr>
+                    <tr>
+                        <td>Exclamation mark (!)</td>
+                        <td>Shows strong emotion or force.</td>
+                        <td>What a surprise!</td>
+                    </tr>
+                    <tr>
+                        <td>Hyphen (-)</td>
+                        <td>Joins some compound words or parts of words.</td>
+                        <td>well-known writer</td>
+                    </tr>
+                    <tr>
+                        <td>Dash (—)</td>
+                        <td>Marks a break or adds emphasis/parenthetical information.</td>
+                        <td>One thing mattered—honesty.</td>
+                    </tr>
+                    <tr>
+                        <td>Brackets ( )</td>
+                        <td>Enclose extra information.</td>
+                        <td>The meeting (which was delayed) began.</td>
+                    </tr>
+                    <tr>
+                        <td>Ellipsis (…)</td>
+                        <td>Shows omitted words or a trailing-off thought.</td>
+                        <td>“I thought that…”</td>
+                    </tr>
+                </table>
+                <h3>Comma rules to remember</h3>
+                <ul>
+                    <li>Use commas between items in a list: pens, books and paper.</li>
+                    <li>Use a comma after many introductory clauses/phrases: “Although it was raining, we left.”</li>
+                    <li>Use commas around non-essential information: “My uncle, who lives in Abuja, is visiting.”</li>
+                    <li>Do not join two complete sentences with only a comma (comma splice). Use a full stop, semicolon
+                        or conjunction.</li>
+                    <li>A comma can change meaning: “Let's eat, children” is different from “Let's eat children.”</li>
+                </ul>
+                <h3>Apostrophes</h3>
+                <p>Singular possession: the student's book. Plural possession ending in -s: the students' books.
+                    Irregular plural possession: the children's room. Contractions: do not → don't; it is → it's. Do not
+                    confuse <i>its</i> (possessive) with <i>it's</i> (it is/it has), or <i>whose</i> with <i>who's</i>.
+                </p>
+                <h3>Capitalisation</h3>
+                <p>Capitalise the first word of a sentence, the pronoun “I”, proper names, countries, cities,
+                    nationalities, languages, days, months and official titles when used as names. School subjects are
+                    not normally capitalised unless they include a language or form part of a proper title: mathematics,
+                    English, history.</p>
+                <h3>British English spelling</h3>
+                <p>JAMB traditionally uses Standard British English conventions. Learn common forms: colour (not color),
+                    centre (not center), organise/organise (not organize in traditional British spelling; both -ise and
+                    -ize conventions exist in British publishing, so follow the form used consistently), travelling,
+                    cancelled, defence, licence (noun), license (verb), programme (general), practise (verb), practice
+                    (noun), cheque, grey, learnt (also learned). In examination answers, prefer familiar Standard
+                    British forms.</p>
+                <h3>Commonly confused spellings and words</h3>
+                <table>
+                    <tr>
+                        <th>Pair</th>
+                        <th>Difference</th>
+                    </tr>
+                    <tr>
+                        <td>their / there / they're</td>
+                        <td>belonging to them / place / they are</td>
+                    </tr>
+                    <tr>
+                        <td>your / you're</td>
+                        <td>belonging to you / you are</td>
+                    </tr>
+                    <tr>
+                        <td>its / it's</td>
+                        <td>possessive / it is or it has</td>
+                    </tr>
+                    <tr>
+                        <td>than / then</td>
+                        <td>comparison / time or consequence</td>
+                    </tr>
+                    <tr>
+                        <td>advice / advise</td>
+                        <td>noun / verb</td>
+                    </tr>
+                    <tr>
+                        <td>affect / effect</td>
+                        <td>usually verb “influence” / usually noun “result”</td>
+                    </tr>
+                    <tr>
+                        <td>principal / principle</td>
+                        <td>head or main / rule or belief</td>
+                    </tr>
+                    <tr>
+                        <td>stationary / stationery</td>
+                        <td>not moving / writing materials</td>
+                    </tr>
+                    <tr>
+                        <td>complement / compliment</td>
+                        <td>complete or go well with / praise</td>
+                    </tr>
+                    <tr>
+                        <td>lose / loose</td>
+                        <td>fail to keep / not tight</td>
+                    </tr>
+                    <tr>
+                        <td>quiet / quite</td>
+                        <td>silent / fairly or completely</td>
+                    </tr>
+                    <tr>
+                        <td>accept / except</td>
+                        <td>receive / excluding</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="usage">
+                <h2>16. Ordinary, figurative and idiomatic usage</h2>
+                <h3>Ordinary/literal usage</h3>
+                <p>A word is used in its ordinary or literal sense when it carries its direct, conventional meaning.
+                    “The child broke the glass” means the glass physically broke.</p>
+                <h3>Figurative usage</h3>
+                <p>A word is figurative when used imaginatively beyond its literal meaning. “The news broke his heart”
+                    means it caused great emotional pain, not physical damage to the heart. Use the surrounding context
+                    to interpret figurative expressions.</p>
+                <h3>Idioms</h3>
+                <p>An idiom is a fixed or relatively fixed expression whose overall meaning cannot always be understood
+                    by adding the literal meanings of its individual words. JAMB specifies formal idioms in Standard
+                    British English.</p>
+                <table>
+                    <tr>
+                        <th>Idiom</th>
+                        <th>Meaning</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>At the eleventh hour</td>
+                        <td>At the last possible moment</td>
+                        <td>He submitted the form at the eleventh hour.</td>
+                    </tr>
+                    <tr>
+                        <td>Once in a blue moon</td>
+                        <td>Very rarely</td>
+                        <td>She visits us once in a blue moon.</td>
+                    </tr>
+                    <tr>
+                        <td>To make ends meet</td>
+                        <td>To manage financially</td>
+                        <td>They work hard to make ends meet.</td>
+                    </tr>
+                    <tr>
+                        <td>To take something with a pinch of salt</td>
+                        <td>Not believe it completely</td>
+                        <td>Take that rumour with a pinch of salt.</td>
+                    </tr>
+                    <tr>
+                        <td>To hit the nail on the head</td>
+                        <td>To identify the exact point</td>
+                        <td>Your explanation hit the nail on the head.</td>
+                    </tr>
+                    <tr>
+                        <td>To be in hot water</td>
+                        <td>To be in trouble</td>
+                        <td>He was in hot water after the mistake.</td>
+                    </tr>
+                    <tr>
+                        <td>To keep an eye on</td>
+                        <td>To watch carefully</td>
+                        <td>Please keep an eye on the luggage.</td>
+                    </tr>
+                    <tr>
+                        <td>To turn a deaf ear</td>
+                        <td>To refuse to listen</td>
+                        <td>The manager turned a deaf ear to complaints.</td>
+                    </tr>
+                    <tr>
+                        <td>To beat about the bush</td>
+                        <td>To avoid saying something directly</td>
+                        <td>Stop beating about the bush.</td>
+                    </tr>
+                    <tr>
+                        <td>To call it a day</td>
+                        <td>To stop working for the day</td>
+                        <td>We have done enough; let us call it a day.</td>
+                    </tr>
+                    <tr>
+                        <td>To throw in the towel</td>
+                        <td>To give up</td>
+                        <td>Do not throw in the towel.</td>
+                    </tr>
+                    <tr>
+                        <td>To see eye to eye</td>
+                        <td>To agree</td>
+                        <td>The two leaders do not see eye to eye.</td>
+                    </tr>
+                    <tr>
+                        <td>To burn the midnight oil</td>
+                        <td>To work or study late at night</td>
+                        <td>She burnt the midnight oil before the test.</td>
+                    </tr>
+                    <tr>
+                        <td>To put one's foot down</td>
+                        <td>To insist firmly</td>
+                        <td>His parents put their foot down.</td>
+                    </tr>
+                    <tr>
+                        <td>To get cold feet</td>
+                        <td>To become nervous and hesitant</td>
+                        <td>He got cold feet before the speech.</td>
+                    </tr>
+                    <tr>
+                        <td>To be on cloud nine</td>
+                        <td>To be extremely happy</td>
+                        <td>She was on cloud nine after the result.</td>
+                    </tr>
+                    <tr>
+                        <td>To add fuel to the fire</td>
+                        <td>To make a bad situation worse</td>
+                        <td>His comment added fuel to the fire.</td>
+                    </tr>
+                    <tr>
+                        <td>To leave no stone unturned</td>
+                        <td>To make every possible effort</td>
+                        <td>They left no stone unturned in the search.</td>
+                    </tr>
+                    <tr>
+                        <td>To take the bull by the horns</td>
+                        <td>To face a difficulty boldly</td>
+                        <td>She took the bull by the horns and spoke.</td>
+                    </tr>
+                    <tr>
+                        <td>To be under the weather</td>
+                        <td>To feel unwell</td>
+                        <td>I am a little under the weather.</td>
+                    </tr>
+                </table>
+                <h3>Commonly tested usage distinctions</h3>
+                <ul>
+                    <li><b>Borrow / lend:</b> borrow = receive temporarily; lend = give temporarily. “May I borrow your
+                        pen?” “Please lend me your pen.”</li>
+                    <li><b>Bring / take:</b> bring moves towards the speaker or reference point; take moves away.</li>
+                    <li><b>Say / tell:</b> say something; tell someone something. “She said that she was tired”; “She
+                        told me that she was tired.”</li>
+                    <li><b>Among / between:</b> between commonly relates distinct individual items; among refers to a
+                        group or collective setting. “Between the two”; “among the crowd”.</li>
+                    <li><b>Fewer / less:</b> fewer with countable plural nouns; less with uncountable quantities. “Fewer
+                        books”; “less water”.</li>
+                    <li><b>Much / many:</b> much with uncountable nouns; many with countable plural nouns.</li>
+                    <li><b>Say / speak / talk:</b> say focuses on words; speak can mean use a language or address
+                        someone; talk often suggests conversation.</li>
+                    <li><b>Lie / lay:</b> lie (recline) is intransitive: lie/lay/lain; lay (put something down) is
+                        transitive: lay/laid/laid.</li>
+                </ul>
+                <h3>Phrasal verbs</h3>
+                <p>A phrasal verb combines a verb with an adverb or preposition, often creating a meaning different from
+                    the base verb. Examples: give up (stop trying); look after (care for); put off (postpone); find out
+                    (discover); carry on (continue); call off (cancel); bring up (raise a topic/child); run into (meet
+                    unexpectedly); look into (investigate); turn down (reject or reduce).</p>
+            </section>
+
+            <section id="oral">
+                <h2>SECTION C — ORAL FORMS</h2>
+                <p>Oral Forms tests knowledge of English speech sounds and how words are pronounced in connected speech.
+                    English spelling does not always show pronunciation clearly. Learn sounds, not just letters.</p>
+            </section>
+
+            <section id="phonetics">
+                <h2>17. Phonetics, phonology and vowel sounds</h2>
+                <p><b>Phonetics</b> studies the physical production, transmission and perception of speech sounds.
+                    <b>Phonology</b> studies how sounds function and pattern in a language. A phoneme is a sound unit
+                    that can distinguish meaning: /p/ and /b/ distinguish “pat” and “bat”.</p>
+                <p>Pronunciation is often represented using the International Phonetic Alphabet (IPA). Slashes / /
+                    represent phonemes. The examples below use broad British-English-style transcriptions; pronunciation
+                    varies by accent.</p>
+                <h3>Vowels</h3>
+                <p>A vowel is produced with a relatively open passage of air and without the kind of obstruction found
+                    in consonants. Vowels are described by tongue height, tongue position (front/central/back), lip
+                    shape and length.</p>
+                <h4>Monophthongs (pure vowels)</h4>
+                <p>A monophthong is a vowel sound whose quality remains relatively steady during its production. English
+                    is often taught with twelve traditional monophthongs in a standard British reference accent: seven
+                    short and five long.</p>
+                <table>
+                    <tr>
+                        <th>Sound</th>
+                        <th>Example</th>
+                        <th>Pronunciation note</th>
+                    </tr>
+                    <tr>
+                        <td>/ɪ/</td>
+                        <td>sit, fish</td>
+                        <td>Short near-close front vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/e/</td>
+                        <td>pen, bed</td>
+                        <td>Short front vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/æ/</td>
+                        <td>cat, bag</td>
+                        <td>Short open front vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ʌ/</td>
+                        <td>cup, bus</td>
+                        <td>Short central vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ɒ/</td>
+                        <td>hot, pot</td>
+                        <td>Short back rounded vowel in accents that use it.</td>
+                    </tr>
+                    <tr>
+                        <td>/ʊ/</td>
+                        <td>book, put</td>
+                        <td>Short near-close back rounded vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ə/</td>
+                        <td>about, teacher (final sound in many accents)</td>
+                        <td>Schwa; weak, unstressed central vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/iː/</td>
+                        <td>see, seat</td>
+                        <td>Long close front vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ɑː/</td>
+                        <td>father, car (in non-rhotic accents)</td>
+                        <td>Long open back vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ɔː/</td>
+                        <td>thought, law (accent-dependent)</td>
+                        <td>Long back rounded vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/uː/</td>
+                        <td>food, blue</td>
+                        <td>Long close back rounded vowel.</td>
+                    </tr>
+                    <tr>
+                        <td>/ɜː/</td>
+                        <td>bird, learn (in non-rhotic accents)</td>
+                        <td>Long central vowel.</td>
+                    </tr>
+                </table>
+                <p>Length marks /ː/ indicate a long vowel in IPA. Do not assume a vowel is long just because its
+                    spelling contains a double letter.</p>
+                <h4>Diphthongs</h4>
+                <p>A diphthong is a vowel sound that glides from one vowel quality towards another within one syllable.
+                    Traditional British-English teaching commonly lists eight:</p>
+                <table>
+                    <tr>
+                        <th>Sound</th>
+                        <th>Example words</th>
+                    </tr>
+                    <tr>
+                        <td>/eɪ/</td>
+                        <td>day, face, rain</td>
+                    </tr>
+                    <tr>
+                        <td>/aɪ/</td>
+                        <td>my, time, light</td>
+                    </tr>
+                    <tr>
+                        <td>/ɔɪ/</td>
+                        <td>boy, choice, noise</td>
+                    </tr>
+                    <tr>
+                        <td>/aʊ/</td>
+                        <td>now, house, loud</td>
+                    </tr>
+                    <tr>
+                        <td>/əʊ/</td>
+                        <td>go, home, boat (often /oʊ/ in American English)</td>
+                    </tr>
+                    <tr>
+                        <td>/ɪə/</td>
+                        <td>near, here (varies by accent)</td>
+                    </tr>
+                    <tr>
+                        <td>/eə/</td>
+                        <td>hair, care (varies by accent)</td>
+                    </tr>
+                    <tr>
+                        <td>/ʊə/</td>
+                        <td>pure, cure (often changed in modern accents)</td>
+                    </tr>
+                </table>
+                <h4>Triphthongs</h4>
+                <p>A triphthong is a glide involving three vowel qualities within one syllable. Traditional examples in
+                    some British-English descriptions include /aɪə/ in “fire”, /aʊə/ in “hour”, /eɪə/ in “player”, /ɔɪə/
+                    in “employer” and /əʊə/ in “lower”. In everyday speech these may be simplified or pronounced
+                    differently. Learn the convention used by your class or pronunciation dictionary.</p>
+                <h3>How to distinguish vowel sounds</h3>
+                <ul>
+                    <li>Listen for the sound, not the written vowel letter.</li>
+                    <li>Practise minimal pairs: ship/sheep; sit/seat; full/fool; bed/bad; pull/pool.</li>
+                    <li>Notice the weak schwa /ə/ in unstressed syllables: about, support, teacher.</li>
+                    <li>Use a reliable dictionary with audio and IPA; do not rely entirely on spelling.</li>
+                </ul>
+            </section>
+
+            <section id="consonants">
+                <h2>18. Consonants and consonant clusters</h2>
+                <p>A consonant is produced when airflow is partly or completely obstructed. Consonants are classified by
+                    <b>place of articulation</b> (where the obstruction occurs), <b>manner of articulation</b> (how
+                    airflow is obstructed) and <b>voicing</b> (whether the vocal folds vibrate).</p>
+                <h3>Voiced and voiceless consonants</h3>
+                <p>Voiced sounds involve vocal-fold vibration; voiceless sounds do not. Put a finger gently on your
+                    throat: you can feel vibration for /z/ but not /s/.</p>
+                <table>
+                    <tr>
+                        <th>Voiceless</th>
+                        <th>Voiced</th>
+                        <th>Example contrast</th>
+                    </tr>
+                    <tr>
+                        <td>/p/</td>
+                        <td>/b/</td>
+                        <td>pat / bat</td>
+                    </tr>
+                    <tr>
+                        <td>/t/</td>
+                        <td>/d/</td>
+                        <td>ten / den</td>
+                    </tr>
+                    <tr>
+                        <td>/k/</td>
+                        <td>/g/</td>
+                        <td>coat / goat</td>
+                    </tr>
+                    <tr>
+                        <td>/f/</td>
+                        <td>/v/</td>
+                        <td>fan / van</td>
+                    </tr>
+                    <tr>
+                        <td>/θ/</td>
+                        <td>/ð/</td>
+                        <td>thin / then</td>
+                    </tr>
+                    <tr>
+                        <td>/s/</td>
+                        <td>/z/</td>
+                        <td>sip / zip</td>
+                    </tr>
+                    <tr>
+                        <td>/ʃ/</td>
+                        <td>/ʒ/</td>
+                        <td>ship / measure (middle sound)</td>
+                    </tr>
+                    <tr>
+                        <td>/tʃ/</td>
+                        <td>/dʒ/</td>
+                        <td>cheap / jeep</td>
+                    </tr>
+                </table>
+                <h3>Place and manner of articulation</h3>
+                <table>
+                    <tr>
+                        <th>Type</th>
+                        <th>Description</th>
+                        <th>Examples</th>
+                    </tr>
+                    <tr>
+                        <td>Bilabial</td>
+                        <td>Both lips meet or approach.</td>
+                        <td>/p, b, m/</td>
+                    </tr>
+                    <tr>
+                        <td>Labiodental</td>
+                        <td>Lower lip approaches upper teeth.</td>
+                        <td>/f, v/</td>
+                    </tr>
+                    <tr>
+                        <td>Dental</td>
+                        <td>Tongue approaches or touches teeth.</td>
+                        <td>/θ, ð/</td>
+                    </tr>
+                    <tr>
+                        <td>Alveolar</td>
+                        <td>Tongue approaches ridge behind upper teeth.</td>
+                        <td>/t, d, s, z, n, l/</td>
+                    </tr>
+                    <tr>
+                        <td>Postalveolar/palato-alveolar</td>
+                        <td>Articulation just behind the alveolar ridge.</td>
+                        <td>/ʃ, ʒ, tʃ, dʒ/</td>
+                    </tr>
+                    <tr>
+                        <td>Palatal</td>
+                        <td>Tongue approaches hard palate.</td>
+                        <td>/j/</td>
+                    </tr>
+                    <tr>
+                        <td>Velar</td>
+                        <td>Back of tongue approaches soft palate.</td>
+                        <td>/k, g, ŋ/</td>
+                    </tr>
+                    <tr>
+                        <td>Glottal</td>
+                        <td>Produced at the vocal folds/glottis.</td>
+                        <td>/h/</td>
+                    </tr>
+                </table>
+                <p><b>Plosives/stops:</b> complete closure then release (/p, b, t, d, k, g/). <b>Fricatives:</b> narrow
+                    gap creates friction (/f, v, s, z, ʃ, ʒ, θ, ð, h/). <b>Affricates:</b> stop followed by fricative
+                    release (/tʃ, dʒ/). <b>Nasals:</b> air flows through the nose (/m, n, ŋ/). <b>Approximants:</b>
+                    articulators approach without strong friction (/w, r, j/). /l/ is a lateral approximant.</p>
+                <h3>Consonant clusters</h3>
+                <p>A consonant cluster is a sequence of two or more consonant sounds with no intervening vowel within a
+                    syllable or across a syllable boundary. Examples at the beginning: /pl/ in play, /str/ in street,
+                    /bl/ in black, /skr/ in scream. At the end: /mp/ in lamp, /nd/ in hand, /ŋk/ in bank, /sts/ in
+                    lists.</p>
+                <p>Do not insert an extra vowel into a cluster when pronouncing a word. Practise slowly, then increase
+                    speed: street, school, splash, asked, texts. Some letter groups represent one sound, not a cluster:
+                    <i>sh</i> in ship represents /ʃ/; <i>ch</i> in chair often represents /tʃ/.</p>
+                <h3>Common consonant spelling patterns</h3>
+                <ul>
+                    <li><i>th</i> can represent /θ/ as in thin or /ð/ as in this.</li>
+                    <li><i>c</i> may represent /k/ in cat or /s/ in city.</li>
+                    <li><i>g</i> may represent /g/ in go or /dʒ/ in giant.</li>
+                    <li><i>ng</i> often represents /ŋ/ as in sing; compare singer and finger, where pronunciation may
+                        differ.</li>
+                    <li>Silent letters occur in words such as know, write, honest, debt and island.</li>
+                </ul>
+            </section>
+
+            <section id="rhymes">
+                <h2>19. Rhymes, homophones and minimal pairs</h2>
+                <p>Words rhyme when their final stressed vowel sound and any sounds following it are the same, while the
+                    initial sound(s) differ. Rhyme is based on pronunciation, not spelling.</p>
+                <div class="example"><b>Rhyming pairs:</b> light/night; day/say; stone/phone; seat/beat; rough/tough (in
+                    accents where these rhyme).</div>
+                <p><b>Homophones</b> are pronounced alike but have different meanings and often different spellings:
+                    flour/flower; pair/pear; son/sun; right/write; peace/piece; allowed/aloud; waist/waste; one/won.</p>
+                <p><b>Minimal pairs</b> are two words differing in only one phoneme, showing that the sound difference
+                    can change meaning: pin/bin; fan/van; sip/ship; bet/bat; rice/rise. They are useful for practising
+                    vowel and consonant distinctions.</p>
+                <p>For a rhyme question, pronounce the words aloud or use dictionary audio. Ignore differences in
+                    spelling if the final sounds match; reject words that only look alike.</p>
+            </section>
+
+            <section id="stress">
+                <h2>20. Word stress</h2>
+                <p>Stress is the extra prominence given to a syllable or word. A stressed syllable is usually louder,
+                    longer, clearer or higher in pitch than surrounding syllables. In dictionaries, primary stress is
+                    often marked /ˈ/ before the stressed syllable; secondary stress is /ˌ/.</p>
+                <h3>Syllables</h3>
+                <p>A syllable is a beat or unit of pronunciation usually built around a vowel sound. “Teacher” has two
+                    syllables (teach-er); “education” has four in many pronunciations (ed-u-ca-tion). Count
+                    sounds/beats, not letters.</p>
+                <h3>Monosyllabic words</h3>
+                <p>A monosyllabic word has one syllable: book, school, strength, asked. It does not have a choice of
+                    syllable stress, although it can receive emphasis in a sentence.</p>
+                <h3>Polysyllabic words</h3>
+                <p>Words with two or more syllables have a stress pattern. Practise these common examples (stress shown
+                    in capital letters): TAble, DOCtor, beGIN, reLAX, imPORtant, eduCAtion, photoGRAPHic, ecoNOmic.
+                    Exact stress can vary in some words and varieties.</p>
+                <h3>Stress can change meaning or word class</h3>
+                <table>
+                    <tr>
+                        <th>Noun/adjective stress often first</th>
+                        <th>Verb stress often second</th>
+                    </tr>
+                    <tr>
+                        <td>REcord (a document)</td>
+                        <td>reCORD (to capture)</td>
+                    </tr>
+                    <tr>
+                        <td>PREsent (a gift)</td>
+                        <td>preSENT (to give formally)</td>
+                    </tr>
+                    <tr>
+                        <td>OBject (a thing)</td>
+                        <td>obJECT (to oppose)</td>
+                    </tr>
+                    <tr>
+                        <td>CONduct (behaviour)</td>
+                        <td>conDUCT (to lead)</td>
+                    </tr>
+                    <tr>
+                        <td>PERmit (official document)</td>
+                        <td>perMIT (to allow)</td>
+                    </tr>
+                    <tr>
+                        <td>INcrease (a rise)</td>
+                        <td>inCREASE (to become greater)</td>
+                    </tr>
+                </table>
+                <p>These patterns are common, not universal rules for every word. Use pronunciation audio when
+                    uncertain.</p>
+                <h3>Stress and suffixes</h3>
+                <p>Some suffixes influence stress. For example, words ending in -tion/-sion often have stress on the
+                    syllable before the suffix: eduCAtion, deCIsion. Words ending in -ic often stress the syllable
+                    before -ic: geoGRAPHic, ecoNOMic. Learn common patterns alongside individual words.</p>
+            </section>
+
+            <section id="intonation">
+                <h2>21. Emphatic stress and intonation</h2>
+                <h3>Emphatic stress</h3>
+                <p>Emphatic stress places extra prominence on a particular word to highlight a contrast, correction or
+                    important information. The meaning changes according to the stressed word.</p>
+                <div class="example">
+                    “I wanted the <b>BLUE</b> shirt.” — not the red one.<br>
+                    “I <b>WANTED</b> the blue shirt.” — I did want it (perhaps someone claims otherwise).<br>
+                    “I wanted the blue <b>SHIRT</b>.” — not the blue trousers.
+                </div>
+                <p>In connected speech, listen for the word receiving the strongest emphasis. Ask what contrast the
+                    speaker is making. Stress may correct a misunderstanding, distinguish people or objects, or
+                    emphasise time, quantity or action.</p>
+                <h3>Intonation</h3>
+                <p>Intonation is the rise and fall of pitch across an utterance. It can signal whether a speaker is
+                    asking, stating, listing, expressing uncertainty, showing surprise or inviting a response.</p>
+                <ul>
+                    <li><b>Falling intonation:</b> pitch falls, often at the end of statements, commands and many
+                        wh-questions: “Where are you going?”</li>
+                    <li><b>Rising intonation:</b> pitch rises, commonly in yes/no questions: “Are you ready?” It may
+                        also signal uncertainty or invite the other person to continue.</li>
+                    <li><b>Fall-rise intonation:</b> a fall followed by a rise; can suggest reservation, qualification,
+                        politeness or an implied “but”.</li>
+                </ul>
+                <p>These are common tendencies, not absolute rules. Intonation varies with context, emotion, dialect and
+                    conversational purpose. JAMB-style questions may focus on emphatic stress and the intended contrast
+                    rather than requiring detailed intonation notation.</p>
+            </section>
+
+            <section id="exam">
+                <h2>22. JAMB examination strategy</h2>
+                <h3>Before the examination</h3>
+                <ul>
+                    <li>Study every syllabus section; do not ignore Oral Forms because it seems small.</li>
+                    <li>Read the current prescribed text in full and make chapter notes.</li>
+                    <li>Build a vocabulary notebook: word, meaning, synonym, antonym and your own sentence.</li>
+                    <li>Revise grammar rules through examples, not memorisation alone.</li>
+                    <li>Practise with timed questions and review every wrong answer.</li>
+                </ul>
+                <h3>During the examination</h3>
+                <ol>
+                    <li>Read each question carefully and identify exactly what it asks: meaning, opposite, inference,
+                        grammar or sound.</li>
+                    <li>For comprehension, read the passage first and return to the relevant paragraph when needed.</li>
+                    <li>For vocabulary, use context rather than choosing the first familiar synonym.</li>
+                    <li>For grammar, identify the subject, main verb and clause structure before choosing.</li>
+                    <li>For Oral Forms, compare the actual sounds, not the spellings.</li>
+                    <li>Eliminate clearly wrong options, then compare the remaining choices against the sentence or
+                        passage.</li>
+                    <li>Watch words such as <i>not, except, least, most, mainly, implies</i> and <i>best</i>.</li>
+                    <li>Manage time and follow the current CBT instructions. Do not assume an old question count or
+                        timing applies to every year.</li>
+                </ol>
+                <div class="tip"><b>Best habit:</b> keep an error log. For every missed question, record the topic, the
+                    correct answer, the rule and why your chosen option was wrong. Revisit the log every few days.</div>
+            </section>
+
+            <section id="practice">
+                <h2>23. Practice questions</h2>
+                <p>Try these questions before opening the answer section. They are original revision questions, not
+                    actual JAMB past questions.</p>
+                <h3>Comprehension passage</h3>
+                <div class="example">
+                    <p>In many communities, public libraries are regarded as buildings that contain books and nothing
+                        more. This view overlooks their wider role. A well-managed library provides a quiet place for
+                        study, access to reliable information and opportunities for people to learn digital skills. It
+                        may also organise reading clubs, career talks and literacy programmes for children and adults.
+                    </p>
+                    <p>However, a library cannot serve its community effectively if its materials are outdated or its
+                        opening hours are inconvenient. Local authorities should therefore consult users, update
+                        collections and provide basic facilities such as electricity and internet access. Community
+                        members also have a responsibility to care for shared resources. When both the authorities and
+                        residents play their parts, the library becomes more than a storehouse of books: it becomes a
+                        centre for lifelong learning.</p>
+                </div>
+                <ol>
+                    <li>What is the main idea of the passage?</li>
+                    <li>Mention two services a modern library may provide apart from lending books.</li>
+                    <li>Why should local authorities consult library users?</li>
+                    <li>What does “storehouse of books” suggest in the final sentence?</li>
+                    <li>What is the writer's attitude towards public libraries?</li>
+                </ol>
+                <h3>Lexis and structure</h3>
+                <ol start="6">
+                    <li>Choose the closest meaning to <b>reluctant</b>: (A) eager (B) unwilling (C) careless (D) proud.
+                    </li>
+                    <li>Choose the opposite of <b>scarce</b>: (A) rare (B) limited (C) abundant (D) insufficient.</li>
+                    <li>Neither the principal nor the teachers _____ present. (A) was (B) were (C) is (D) has.</li>
+                    <li>She has lived in Ibadan _____ 2021. (A) for (B) since (C) from (D) during.</li>
+                    <li>One of the boys _____ absent. (A) are (B) were (C) is (D) have.</li>
+                    <li>If I _____ you, I would apologise. (A) am (B) was (C) were (D) be.</li>
+                    <li>He is good _____ mathematics. (A) in (B) on (C) at (D) with.</li>
+                    <li>“The news was a bitter pill to swallow” means the news was: (A) medicine (B) difficult to accept
+                        (C) sweet (D) unimportant.</li>
+                    <li>Choose the correctly punctuated sentence: (A) “Where are you going”, she asked. (B) “Where are
+                        you going?” she asked. (C) “Where are you going”? she asked. (D) “Where are you going.” she
+                        asked.</li>
+                    <li>The students, as well as their teacher, _____ ready. (A) is (B) are (C) was (D) has.</li>
+                </ol>
+                <h3>Oral Forms</h3>
+                <ol start="16">
+                    <li>Which word contains the same vowel sound as <b>seat</b>? (A) sit (B) set (C) beat (D) sat.</li>
+                    <li>Which pair are homophones? (A) though/through (B) flour/flower (C) cut/cat (D) ship/sheep.</li>
+                    <li>Which word begins with a consonant cluster? (A) ask (B) street (C) egg (D) eye.</li>
+                    <li>In the noun <b>REcord</b>, the stressed syllable is usually: (A) first (B) second (C) third (D)
+                        unstressed.</li>
+                    <li>In “I wanted the BLUE pen, not the black one”, which word receives emphatic stress? (A) I (B)
+                        wanted (C) blue (D) pen.</li>
+                </ol>
+            </section>
+
+            <section id="answers">
+                <h2>24. Answers and explanations</h2>
+                <ol>
+                    <li><b>Libraries are important community learning centres.</b> The passage explains services and
+                        responsibilities beyond storing books.</li>
+                    <li>Any two: quiet study space, reliable information, digital-skills learning, reading clubs, career
+                        talks or literacy programmes.</li>
+                    <li>To understand users' needs and make collections, opening hours and facilities more useful.</li>
+                    <li>It contrasts a library that merely stores books with one that actively supports learning. The
+                        phrase is used figuratively.</li>
+                    <li>Positive/supportive, while also recognising that libraries need investment and community care.
+                    </li>
+                    <li><b>B — unwilling.</b> Reluctant means hesitant or unwilling.</li>
+                    <li><b>C — abundant.</b> Abundant means plentiful, the opposite of scarce.</li>
+                    <li><b>B — were.</b> With neither…nor, the verb agrees with the nearer subject “teachers” (plural).
+                    </li>
+                    <li><b>B — since.</b> “Since” identifies the starting point; “for” would be used with a duration,
+                        e.g. for five years.</li>
+                    <li><b>C — is.</b> The subject is “one”, which is singular.</li>
+                    <li><b>C — were.</b> The subjunctive “were” is used in this unreal conditional expression.</li>
+                    <li><b>C — at.</b> The standard collocation is “good at mathematics”.</li>
+                    <li><b>B — difficult to accept.</b> “A bitter pill to swallow” is an idiom.</li>
+                    <li><b>B.</b> The question mark belongs inside the quotation marks because it is part of the direct
+                        question.</li>
+                    <li><b>B — are.</b> The subject is “students”; “as well as their teacher” does not change its
+                        number.</li>
+                    <li><b>C — beat.</b> Seat and beat contain /iː/ in the reference accent.</li>
+                    <li><b>B — flour/flower.</b> They sound alike but have different meanings and spellings.</li>
+                    <li><b>B — street.</b> It begins with the cluster /str/.</li>
+                    <li><b>A — first.</b> The noun REcord usually has first-syllable stress; the verb reCORD usually has
+                        second-syllable stress.</li>
+                    <li><b>C — blue.</b> The speaker contrasts the blue pen with the black one.</li>
+                </ol>
+            </section>
+
+            <section id="checklist">
+                <h2>25. Final revision checklist</h2>
+                <p>Tick each item only when you can explain it and answer questions on it without looking at the note.
+                </p>
+                <ul>
+                    <li>□ I can identify the topic, main idea, topic sentence and supporting details.</li>
+                    <li>□ I can distinguish descriptive, narrative, expository and argumentative passages.</li>
+                    <li>□ I can answer literal, inferential and deduction questions.</li>
+                    <li>□ I can identify tone, mood, attitude, purpose and writer's intention.</li>
+                    <li>□ I understand coherence, logical connectors and meaning in context.</li>
+                    <li>□ I can recognise figures of speech and interpret idioms.</li>
+                    <li>□ I can summarise and synthesise ideas without adding irrelevant details.</li>
+                    <li>□ I can answer cloze questions using grammar, context and collocation.</li>
+                    <li>□ I understand synonyms, antonyms, homonyms, homophones and homographs.</li>
+                    <li>□ I can identify word classes and their functions.</li>
+                    <li>□ I can distinguish phrases, clauses and sentence types/patterns.</li>
+                    <li>□ I understand active/passive voice and direct/reported speech.</li>
+                    <li>□ I can use tense, aspect, modals and verb forms correctly.</li>
+                    <li>□ I can apply subject–verb concord and number rules.</li>
+                    <li>□ I understand mood, degrees of comparison and question tags.</li>
+                    <li>□ I can use punctuation, capitalisation and standard spelling correctly.</li>
+                    <li>□ I can distinguish literal, figurative and idiomatic usage.</li>
+                    <li>□ I can recognise monophthongs, diphthongs and relevant triphthongs.</li>
+                    <li>□ I can classify consonants and identify consonant clusters.</li>
+                    <li>□ I can identify rhymes, homophones and minimal pairs by sound.</li>
+                    <li>□ I can identify syllables, word stress and emphatic stress.</li>
+                    <li>□ I have read the prescribed literary text for my own UTME year.</li>
+                    <li>□ I have practised timed CBT questions and reviewed my mistakes.</li>
+                </ul>
+                <div class="note"><b>Last reminder:</b> This is a comprehensive teaching note aligned to the JAMB Use of
+                    English topic framework, not a replacement for the current official syllabus, the prescribed reading
+                    text or timed practice. Check JAMB's IBASS portal for the current year's official updates.</div>
+            </section>
+
+            <section>
+                <h2>Reference and further study</h2>
+                <ul>
+                    <li><a href="https://ibass.jamb.gov.ng/" target="_blank" rel="noopener">JAMB Integrated Brochure and
+                            Syllabus System (IBASS)</a> — verify the current official syllabus and prescribed text.</li>
+                    <li><a href="https://www.cambridge.org/" target="_blank" rel="noopener">Cambridge University
+                            Press</a> — dictionaries and pronunciation references.</li>
+                    <li><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge
+                            Dictionary</a> — definitions, IPA and audio pronunciation.</li>
+                </ul>
+                <p class="small">Prepared as an educational revision resource. The syllabus is organised into three
+                    broad sections; individual lesson headings in this handbook expand those syllabus areas into
+                    teachable units.</p>
+            </section>
+        </main>
+    </div>
+    <footer>
+        <div class="wrap">SS3 English Language & JAMB Use of English • Complete study notes</div>
+    </footer>
+</body>
+
+</html>

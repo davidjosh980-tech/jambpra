@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Mathematics: Algebraic Equations and Fractions</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #596579;
+            --blue: #174ea6;
+            --pale: #eef4ff;
+            --line: #d8dfeb;
+            --gold: #fff5d9;
+            --green: #eaf8ef
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fa;
+            color: var(--ink);
+            font: 16px/1.68 Arial, Helvetica, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102b55, #1e5a9f);
+            color: white;
+            padding: 42px 22px
+        }
+
+        header .wrap,
+        main {
+            max-width: 1000px;
+            margin: auto
+        }
+
+        .kicker {
+            text-transform: uppercase;
+            letter-spacing: .13em;
+            font-size: .78rem;
+            font-weight: bold;
+            opacity: .85
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.12;
+            margin: .45rem 0
+        }
+
+        header p {
+            max-width: 760px;
+            color: #e5efff
+        }
+
+        main {
+            padding: 24px 18px 60px
+        }
+
+        nav,
+        .card,
+        .topic {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 16px 0;
+            box-shadow: 0 3px 14px #1720330a
+        }
+
+        nav ul {
+            columns: 2;
+            margin: 8px 0 0;
+            padding-left: 22px
+        }
+
+        a {
+            color: var(--blue)
+        }
+
+        h2 {
+            font-size: 1.55rem;
+            color: #153e78;
+            border-bottom: 2px solid var(--pale);
+            padding-bottom: 8px;
+            margin-top: 0
+        }
+
+        h3 {
+            font-size: 1.12rem;
+            color: #244d80;
+            margin-bottom: 5px
+        }
+
+        p {
+            margin: .55rem 0
+        }
+
+        .formula {
+            background: #f0f5ff;
+            border-left: 4px solid var(--blue);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 7px;
+            font-family: "Courier New", monospace;
+            overflow-wrap: anywhere
+        }
+
+        .note {
+            background: var(--gold);
+            border-left: 4px solid #d79b16;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        .tip {
+            background: var(--green);
+            border-left: 4px solid #27834a;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: .95rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3fc
+        }
+
+        ol,
+        ul {
+            padding-left: 25px
+        }
+
+        .solution {
+            background: #fafbfd;
+            border: 1px dashed #aebbd0;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 10px 0
+        }
+
+        .small {
+            font-size: .9rem;
+            color: var(--muted)
+        }
+
+        .pagebreak {
+            break-before: page
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px
+        }
+
+        @media(max-width:650px) {
+            nav ul {
+                columns: 1
+            }
+
+            table {
+                font-size: .85rem
+            }
+
+            th,
+            td {
+                padding: 6px
+            }
+
+            .topic,
+            .card,
+            nav {
+                padding: 15px
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                font-size: 11pt
+            }
+
+            header {
+                padding: 25px
+            }
+
+            main {
+                max-width: none;
+                padding: 10px
+            }
+
+            .topic,
+            .card,
+            nav {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none
+            }
+
+            .pagebreak {
+                break-before: page
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="kicker">Senior Secondary School 3 · Mathematics</div>
+            <h1>Algebraic Equations and Fractions</h1>
+            <p>A comprehensive classroom note with definitions, rules, methods, worked examples, common errors, revision
+                exercises and answers. It is designed for SS3 revision and WAEC/WASSCE preparation.</p>
+            <p><strong>How to study:</strong> Read each rule, follow the worked examples line by line, then attempt the
+                exercises without looking at the answers.</p>
+        </div>
+    </header>
+    <main>
+        <nav><strong>Contents</strong>
+            <ul>
+                <li><a href="#foundation">1. Algebra foundations</a></li>
+                <li><a href="#linear">2. Linear equations</a></li>
+                <li><a href="#simultaneous">3. Simultaneous equations</a></li>
+                <li><a href="#quadratic">4. Quadratic equations</a></li>
+                <li><a href="#other">5. Other algebraic equations</a></li>
+                <li><a href="#word">6. Equations in word problems</a></li>
+                <li><a href="#fractions">7. Algebraic fractions</a></li>
+                <li><a href="#operations">8. Operations on fractions</a></li>
+                <li><a href="#equationsfractions">9. Equations involving fractions</a></li>
+                <li><a href="#variation">10. Variation and proportion</a></li>
+                <li><a href="#errors">11. Common errors and exam tips</a>
+                <li><a href="#practice">12. Revision exercises</a></li>
+                <li><a href="#answers">13. Answers and selected solutions</a></li>
+            </ul>
+        </nav>
+
+        <section class="topic" id="foundation">
+            <h2>1. Algebra foundations</h2>
+            <p><strong>Algebra</strong> is the branch of mathematics that uses letters and symbols to represent numbers
+                and quantities. A letter whose value may change or is unknown is called a <em>variable</em>.</p>
+            <h3>Important terms</h3>
+            <table>
+                <tr>
+                    <th>Term</th>
+                    <th>Meaning</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Variable</td>
+                    <td>A symbol representing an unknown or changing number.</td>
+                    <td>x, y, a</td>
+                </tr>
+                <tr>
+                    <td>Constant</td>
+                    <td>A fixed number.</td>
+                    <td>7, −3, ½</td>
+                </tr>
+                <tr>
+                    <td>Coefficient</td>
+                    <td>The numerical factor multiplying a variable.</td>
+                    <td>In 5x, the coefficient is 5.</td>
+                </tr>
+                <tr>
+                    <td>Term</td>
+                    <td>A number, variable, or product of numbers and variables separated by + or −.</td>
+                    <td>3x, −2y, 8</td>
+                </tr>
+                <tr>
+                    <td>Expression</td>
+                    <td>A combination of terms without an equality sign.</td>
+                    <td>3x + 2</td>
+                </tr>
+                <tr>
+                    <td>Equation</td>
+                    <td>A statement that two expressions are equal.</td>
+                    <td>3x + 2 = 11</td>
+                </tr>
+                <tr>
+                    <td>Identity</td>
+                    <td>An equality true for every permitted value of the variable.</td>
+                    <td>(a+b)² = a²+2ab+b²</td>
+                </tr>
+            </table>
+            <h3>Like and unlike terms</h3>
+            <p>Like terms contain exactly the same variable part with the same powers. Only their coefficients differ.
+            </p>
+            <div class="formula">4x + 7x = 11x &nbsp;&nbsp; ; &nbsp;&nbsp; 3a² − a² = 2a²</div>
+            <p>But 2x + 3x² cannot be combined because the powers of x are different. Also, 4a and 4b are unlike terms.
+            </p>
+            <h3>Removing brackets</h3>
+            <ul>
+                <li>Multiply the term outside a bracket by every term inside it.</li>
+                <li>A minus sign before a bracket changes the sign of every term inside.</li>
+            </ul>
+            <div class="formula">3(x + 4) = 3x + 12<br>−2(3x − 5) = −6x + 10<br>5a − (2a − 7) = 5a − 2a + 7 = 3a + 7
+            </div>
+            <h3>Expansion and factorisation</h3>
+            <p>Expansion removes brackets; factorisation writes an expression as a product of factors.</p>
+            <div class="formula">Expansion: (x + 3)(x + 2) = x² + 5x + 6<br>Factorisation: x² + 5x + 6 = (x + 2)(x + 3)
+            </div>
+            <p>Useful identities:</p>
+            <div class="formula">(a+b)² = a² + 2ab + b²<br>(a−b)² = a² − 2ab + b²<br>(a+b)(a−b) = a² − b²<br>x² + (p+q)x
+                + pq = (x+p)(x+q)</div>
+        </section>
+
+        <section class="topic" id="linear">
+            <h2>2. Linear equations in one unknown</h2>
+            <p>A <strong>linear equation</strong> is an equation in which the highest power of the unknown is 1. Its
+                general form is ax + b = 0, where a ≠ 0.</p>
+            <h3>Principle of balance</h3>
+            <p>An equation behaves like a balanced scale. Whatever operation is performed on one side must also be
+                performed on the other side. The aim is to isolate the unknown.</p>
+            <div class="solution"><strong>Example 1: Solve 3x + 5 = 20.</strong><br>3x + 5 = 20<br>3x = 20 − 5 = 15<br>x
+                = 15/3<br><strong>x = 5</strong></div>
+            <div class="solution"><strong>Example 2: Solve 5(2x − 1) = 3x + 16.</strong><br>10x − 5 = 3x + 16<br>10x −
+                3x = 16 + 5<br>7x = 21<br><strong>x = 3</strong></div>
+            <div class="solution"><strong>Example 3: Solve ¾x − 2 = ⅓x + 3.</strong><br>¾x − ⅓x = 3 + 2<br>(9/12 −
+                4/12)x = 5<br>5x/12 = 5<br><strong>x = 12</strong></div>
+            <h3>Equations with brackets and negative numbers</h3>
+            <p>Expand brackets carefully, collect variable terms on one side and constants on the other, then divide by
+                the coefficient. Check the answer by substituting it into the original equation.</p>
+            <h3>Equations with no solution or infinitely many solutions</h3>
+            <ul>
+                <li><strong>No solution:</strong> simplifying gives a false statement, e.g. 2x + 3 = 2x + 8 gives 3 = 8.
+                </li>
+                <li><strong>Infinitely many solutions:</strong> simplifying gives a true statement, e.g. 3(x+2) = 3x+6
+                    gives 6 = 6.</li>
+            </ul>
+        </section>
+
+        <section class="topic" id="simultaneous">
+            <h2>3. Simultaneous linear equations</h2>
+            <p>Simultaneous equations are two or more equations involving the same unknowns. A solution must satisfy all
+                the equations at the same time.</p>
+            <h3>Method A: Elimination</h3>
+            <p>Add or subtract equations to eliminate one unknown. Multiply one or both equations first if necessary.
+            </p>
+            <div class="solution"><strong>Example: Solve 2x + y = 11 and x − y = 1.</strong><br>2x + y = 11 &nbsp;
+                ...(1)<br>x − y = 1 &nbsp; ...(2)<br>Add (1) and (2): 3x = 12, so x = 4.<br>Put x = 4 in (2): 4 − y = 1,
+                so y = 3.<br><strong>Answer: x = 4, y = 3.</strong></div>
+            <h3>Method B: Substitution</h3>
+            <p>Make one unknown the subject of one equation, then substitute that expression into the other equation.
+            </p>
+            <div class="solution"><strong>Example: Solve x + y = 9 and 2x + y = 13.</strong><br>From the first equation,
+                y = 9 − x.<br>Substitute: 2x + 9 − x = 13.<br>x = 4; therefore y = 9 − 4 = 5.</div>
+            <h3>Method C: Graphical method</h3>
+            <p>Draw both straight-line graphs on the same axes. The coordinates of their point of intersection give the
+                simultaneous solution. Use a suitable table of values and a clear scale.</p>
+            <h3>Word problems involving simultaneous equations</h3>
+            <p>Let the unknown quantities be x and y. Translate each independent statement into an equation, solve, and
+                state the answer with its units.</p>
+            <div class="solution"><strong>Example:</strong> Two exercise books and one pen cost ₦700. One exercise book
+                and one pen cost ₦400. Let a book cost b and a pen cost p.<br>2b + p = 700; b + p = 400.<br>Subtracting
+                gives b = 300. Then p = 100.<br><strong>Book = ₦300; pen = ₦100.</strong></div>
+        </section>
+
+        <section class="topic" id="quadratic">
+            <h2>4. Quadratic equations</h2>
+            <p>A quadratic equation has the form:</p>
+            <div class="formula">ax² + bx + c = 0, where a ≠ 0.</div>
+            <p>The highest power of the unknown is 2. The solutions are called roots.</p>
+            <h3>Method A: Factorisation</h3>
+            <p>Factorise the quadratic expression, then use the zero-product rule: if AB = 0, then A = 0 or B = 0.</p>
+            <div class="solution"><strong>Example 1: Solve x² + 5x + 6 = 0.</strong><br>(x + 2)(x + 3) = 0<br>x + 2 = 0
+                or x + 3 = 0<br><strong>x = −2 or x = −3.</strong></div>
+            <div class="solution"><strong>Example 2: Solve 2x² − 7x + 3 = 0.</strong><br>(2x − 1)(x − 3) =
+                0<br><strong>x = ½ or x = 3.</strong></div>
+            <h3>Method B: Completing the square</h3>
+            <p>Move the constant term to the other side. Divide by the coefficient of x² if necessary. Add the square of
+                half the coefficient of x to both sides, then take square roots.</p>
+            <div class="solution"><strong>Example: Solve x² + 6x + 5 = 0.</strong><br>x² + 6x = −5<br>Add (6/2)² = 9 to
+                both sides:<br>x² + 6x + 9 = 4<br>(x + 3)² = 4<br>x + 3 = ±2<br><strong>x = −1 or x = −5.</strong></div>
+            <h3>Method C: Quadratic formula</h3>
+            <div class="formula">x = [−b ± √(b² − 4ac)] / 2a</div>
+            <p>For ax² + bx + c = 0, identify a, b and c, substitute carefully, and simplify.</p>
+            <div class="solution"><strong>Example: Solve 2x² + 3x − 2 = 0.</strong><br>a=2, b=3, c=−2.<br>x = [−3 ± √(9
+                − 4×2×(−2))]/4<br>= [−3 ± √25]/4<br>= [−3 ± 5]/4<br><strong>x = ½ or x = −2.</strong></div>
+            <h3>Discriminant and nature of roots</h3>
+            <div class="formula">Discriminant, D = b² − 4ac</div>
+            <table>
+                <tr>
+                    <th>Value of D</th>
+                    <th>Nature of roots</th>
+                </tr>
+                <tr>
+                    <td>D &gt; 0</td>
+                    <td>Two distinct real roots.</td>
+                </tr>
+                <tr>
+                    <td>D = 0</td>
+                    <td>Two equal real roots.</td>
+                </tr>
+                <tr>
+                    <td>D &lt; 0</td>
+                    <td>No real roots (two complex roots).</td>
+                </tr>
+            </table>
+            <h3>Sum and product of roots</h3>
+            <p>If α and β are roots of ax² + bx + c = 0:</p>
+            <div class="formula">α + β = −b/a &nbsp;&nbsp;&nbsp; αβ = c/a</div>
+            <p>A quadratic equation whose roots are α and β is x² − (α+β)x + αβ = 0.</p>
+            <h3>Forming a quadratic equation from given roots</h3>
+            <div class="solution">If the roots are 2 and −5, then sum = −3 and product = −10.<br>Equation: x² − (−3)x −
+                10 = 0<br><strong>x² + 3x − 10 = 0.</strong></div>
+            <h3>Graphs of quadratic functions</h3>
+            <p>The graph y = ax² + bx + c is a parabola. If a is positive it opens upwards; if a is negative it opens
+                downwards. The points where it cuts the x-axis are its real roots. The y-intercept is c. The axis of
+                symmetry is x = −b/(2a).</p>
+        </section>
+
+        <section class="topic" id="other">
+            <h2>5. Other algebraic equations</h2>
+            <h3>Equations reducible to quadratic form</h3>
+            <p>Some equations contain powers such as x⁴ and x². Use a substitution such as u = x² to turn the equation
+                into a quadratic in u, solve for u, and then return to x. Check restrictions and reject impossible
+                values.</p>
+            <div class="solution"><strong>Example:</strong> Solve x⁴ − 5x² + 4 = 0.<br>Let u = x². Then u² − 5u + 4 =
+                0.<br>(u−1)(u−4)=0, so u=1 or 4.<br>x²=1 or x²=4; therefore <strong>x=±1 or x=±2.</strong></div>
+            <h3>Simultaneous linear and quadratic equations</h3>
+            <p>Use the linear equation to express one variable in terms of the other. Substitute into the quadratic
+                equation, solve the resulting quadratic, and use the roots to find the second variable.</p>
+            <h3>Equations involving surds</h3>
+            <p>A surd is an irrational root, such as √2 or √5. Isolate the surd before squaring both sides. Squaring may
+                introduce an extraneous solution, so always check answers in the original equation.</p>
+            <div class="solution"><strong>Example:</strong> Solve √(x+1) = 3.<br>Square both sides: x+1=9, so
+                <strong>x=8</strong>. Check: √9=3.</div>
+            <h3>Equations involving indices</h3>
+            <p>Use index laws to express both sides with the same base where possible: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ/aⁿ = aᵐ⁻ⁿ;
+                (aᵐ)ⁿ = aᵐⁿ, for valid bases and denominators.</p>
+            <div class="solution">Example: 2ˣ = 16 = 2⁴, hence <strong>x=4</strong>.</div>
+            <h3>Equations involving logarithms</h3>
+            <p>For a &gt; 0, a ≠ 1 and x &gt; 0, logₐx = y means aʸ = x. Remember that the argument of a real logarithm
+                must be positive.</p>
+        </section>
+
+        <section class="topic" id="word">
+            <h2>6. Forming equations from word problems</h2>
+            <p>Many examination questions describe a situation in words. The key is to define the unknown clearly and
+                translate the relationships into algebra.</p>
+            <ol>
+                <li>Read the question carefully and identify what is unknown.</li>
+                <li>Choose a letter to represent each unknown.</li>
+                <li>Translate phrases such as “more than”, “less than”, “twice”, “product” and “sum” into algebra.</li>
+                <li>Form the equation or equations.</li>
+                <li>Solve and check the answer against the original statement.</li>
+                <li>Give the answer in the required units.</li>
+            </ol>
+            <table>
+                <tr>
+                    <th>Words</th>
+                    <th>Algebraic meaning</th>
+                </tr>
+                <tr>
+                    <td>Five more than x</td>
+                    <td>x + 5</td>
+                </tr>
+                <tr>
+                    <td>Five less than x</td>
+                    <td>x − 5</td>
+                </tr>
+                <tr>
+                    <td>Twice x</td>
+                    <td>2x</td>
+                </tr>
+                <tr>
+                    <td>Product of x and y</td>
+                    <td>xy</td>
+                </tr>
+                <tr>
+                    <td> x is divided by 4</td>
+                    <td>x/4</td>
+                </tr>
+                <tr>
+                    <td>Three consecutive integers</td>
+                    <td>n, n+1, n+2</td>
+                </tr>
+                <tr>
+                    <td>Two consecutive even integers</td>
+                    <td>2n, 2n+2</td>
+                </tr>
+            </table>
+            <div class="solution"><strong>Example:</strong> The sum of three consecutive integers is 72. Find
+                them.<br>Let the integers be n, n+1 and n+2.<br>n+(n+1)+(n+2)=72<br>3n+3=72; 3n=69; n=23.<br><strong>The
+                    integers are 23, 24 and 25.</strong></div>
+        </section>
+
+        <section class="topic" id="fractions">
+            <h2>7. Fractions: meaning and types</h2>
+            <p>A fraction represents part of a whole or a quotient. It is written a/b, where a is the numerator and b is
+                the denominator, with b ≠ 0.</p>
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Meaning</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Proper fraction</td>
+                    <td>Numerator is smaller than denominator.</td>
+                    <td>3/5</td>
+                </tr>
+                <tr>
+                    <td>Improper fraction</td>
+                    <td>Numerator is equal to or greater than denominator.</td>
+                    <td>7/4</td>
+                </tr>
+                <tr>
+                    <td>Mixed number</td>
+                    <td>A whole number and a proper fraction.</td>
+                    <td>1¾</td>
+                </tr>
+                <tr>
+                    <td>Unit fraction</td>
+                    <td>Numerator is 1.</td>
+                    <td>1/8</td>
+                </tr>
+                <tr>
+                    <td>Equivalent fractions</td>
+                    <td>Fractions with the same value.</td>
+                    <td>1/2 = 2/4 = 4/8</td>
+                </tr>
+                <tr>
+                    <td>Complex fraction</td>
+                    <td>A fraction whose numerator or denominator contains a fraction.</td>
+                    <td>(1/2)/(3/4)</td>
+                </tr>
+            </table>
+            <h3>Equivalent fractions and simplification</h3>
+            <p>Multiply or divide the numerator and denominator by the same non-zero number. To simplify fully, divide
+                both by their highest common factor (HCF).</p>
+            <div class="formula">18/24 = (18÷6)/(24÷6) = 3/4</div>
+            <h3>Converting mixed numbers and improper fractions</h3>
+            <div class="formula">Mixed to improper: (whole number × denominator + numerator) / denominator<br>Improper
+                to mixed: divide numerator by denominator; remainder becomes the new numerator.</div>
+            <div class="solution">3¾ = (3×4+3)/4 = 15/4.<br>17/5 = 3 remainder 2 = 3⅖.</div>
+            <h3>Comparing fractions</h3>
+            <p>Use a common denominator or cross multiplication. For positive denominators, a/b is greater than c/d when
+                ad is greater than bc.</p>
+        </section>
+
+        <section class="topic" id="operations">
+            <h2>8. Operations on fractions</h2>
+            <h3>Addition and subtraction</h3>
+            <p>Fractions must have a common denominator before their numerators are added or subtracted. The least
+                common multiple (LCM) of the denominators is usually the most convenient common denominator.</p>
+            <div class="formula">a/b + c/d = (ad + bc)/bd<br>a/b − c/d = (ad − bc)/bd</div>
+            <div class="solution"><strong>Example:</strong> 2/3 + 3/4 = 8/12 + 9/12 = <strong>17/12 = 1
+                    5/12.</strong><br><strong>Example:</strong> 5/6 − 1/4 = 10/12 − 3/12 = <strong>7/12.</strong></div>
+            <h3>Multiplication</h3>
+            <p>Multiply the numerators together and the denominators together. Cancel common factors before multiplying
+                when possible.</p>
+            <div class="formula">a/b × c/d = ac/bd</div>
+            <div class="solution">3/5 × 10/9 = (3×10)/(5×9). Cancel 3 with 9 and 10 with 5: answer =
+                <strong>2/3.</strong></div>
+            <h3>Division</h3>
+            <p>Change division to multiplication by the reciprocal of the second fraction. The divisor must not be zero.
+            </p>
+            <div class="formula">a/b ÷ c/d = a/b × d/c = ad/bc, where c ≠ 0</div>
+            <div class="solution">4/7 ÷ 2/3 = 4/7 × 3/2 = 12/14 = <strong>6/7.</strong></div>
+            <h3>Fractions of quantities</h3>
+            <p>“Of” generally means multiply.</p>
+            <div class="solution">Find 3/8 of 640: (3/8)×640 = 3×80 = <strong>240.</strong></div>
+            <h3>Order of operations</h3>
+            <p>Use brackets first, then powers or roots, then multiplication and division from left to right, and
+                finally addition and subtraction from left to right. This is often remembered as BODMAS.</p>
+        </section>
+
+        <section class="topic" id="equationsfractions">
+            <h2>9. Algebraic fractions and equations involving fractions</h2>
+            <p>An algebraic fraction has an algebraic expression in its numerator, denominator, or both. Its denominator
+                must never equal zero.</p>
+            <h3>Simplifying algebraic fractions</h3>
+            <p>Factorise the numerator and denominator, then cancel common factors. Cancellation applies to factors, not
+                to individual terms joined by addition or subtraction.</p>
+            <div class="solution"><strong>Example:</strong> Simplify (x² − 9)/(x² + 5x +
+                6).<br>=(x−3)(x+3)/[(x+2)(x+3)]<br>= <strong>(x−3)/(x+2)</strong>, where x ≠ −3 and x ≠ −2.</div>
+            <h3>Multiplication and division of algebraic fractions</h3>
+            <div class="formula">(a/b) × (c/d) = ac/bd<br>(a/b) ÷ (c/d) = ad/bc</div>
+            <div class="solution">Simplify [x/(x+2)] × [(x+2)/(3x)] = <strong>1/3</strong>, subject to x ≠ 0 and x ≠ −2.
+            </div>
+            <h3>Addition and subtraction of algebraic fractions</h3>
+            <p>Find the lowest common denominator (LCD), rewrite each fraction over that denominator, combine the
+                numerators, and simplify.</p>
+            <div class="solution"><strong>Example:</strong> Simplify 2/x + 3/(x+1).<br>LCD = x(x+1).<br>=
+                [2(x+1)+3x]/[x(x+1)]<br>= <strong>(5x+2)/[x(x+1)]</strong>, where x ≠ 0, −1.</div>
+            <h3>Solving linear equations involving fractions</h3>
+            <p>Multiply every term on both sides by the LCM of all denominators. This clears the fractions. Solve the
+                resulting equation and check that no denominator becomes zero.</p>
+            <div class="solution"><strong>Example:</strong> Solve x/3 + (x−1)/2 = 4.<br>LCM of 3 and 2 is 6.<br>Multiply
+                every term by 6: 2x + 3(x−1) = 24.<br>2x + 3x − 3 = 24; 5x = 27.<br><strong>x = 27/5.</strong></div>
+            <h3>Equations with algebraic denominators</h3>
+            <div class="note"><strong>Important:</strong> State restrictions before clearing denominators. Any value
+                that makes an original denominator zero is excluded, even if algebra later appears to produce it.</div>
+            <div class="solution"><strong>Example:</strong> Solve 1/x + 1/2 = 1, x ≠ 0.<br>Multiply by 2x: 2 + x =
+                2x.<br><strong>x = 2</strong>, which is permitted.</div>
+            <h3>Equations that become quadratic after clearing fractions</h3>
+            <div class="solution"><strong>Example:</strong> Solve 1/x + 1/(x+1) = 1, with x ≠ 0, −1.<br>Multiply by
+                x(x+1): (x+1)+x = x(x+1).<br>2x+1 = x²+x; x²−x−1=0.<br>Using the quadratic formula: <strong>x =
+                    (1±√5)/2.</strong> Both values satisfy the restrictions.</div>
+            <h3>Complex fractions</h3>
+            <p>To simplify a fraction containing fractions, multiply its numerator and denominator by the LCM of all
+                small denominators, or simplify the numerator and denominator separately before dividing.</p>
+            <div class="solution">(1/2 + 1/3)/(1/2) = (5/6)/(1/2) = 5/6 × 2 = <strong>5/3.</strong></div>
+        </section>
+
+        <section class="topic" id="variation">
+            <h2>10. Variation and proportion</h2>
+            <p>Variation describes how one quantity changes in relation to another.</p>
+            <h3>Direct variation</h3>
+            <p>y varies directly as x means y is proportional to x.</p>
+            <div class="formula">y ∝ x &nbsp; ⇒ &nbsp; y = kx</div>
+            <p>k is the constant of proportionality.</p>
+            <div class="solution">If y=18 when x=6, then k=18/6=3. When x=10, y=3×10=<strong>30.</strong></div>
+            <h3>Inverse variation</h3>
+            <div class="formula">y ∝ 1/x &nbsp; ⇒ &nbsp; y = k/x, or xy = k</div>
+            <div class="solution">If y=4 when x=6, k=24. When x=8, y=24/8=<strong>3.</strong></div>
+            <h3>Joint variation</h3>
+            <p>y varies jointly as x and z means y = kxz.</p>
+            <h3>Partial variation</h3>
+            <p>y varies partly as x and partly as a constant means y = mx + c, where m and c are constants.</p>
+            <h3>Power variation</h3>
+            <p>If y varies directly as the square of x, y = kx². If y varies inversely as the square of x, y = k/x².</p>
+            <h3>Ratio and proportion</h3>
+            <p>A ratio compares quantities of the same kind. Simplify a ratio by dividing all terms by their common
+                factor. A proportion states that two ratios are equal.</p>
+            <div class="formula">a:b = c:d &nbsp; ⇒ &nbsp; ad = bc</div>
+            <div class="solution">If 3:5 = x:20, then 3/5 = x/20. Cross multiply: 5x=60, so <strong>x=12.</strong></div>
+        </section>
+
+        <section class="topic" id="errors">
+            <h2>11. Common errors and examination tips</h2>
+            <ul>
+                <li><strong>Changing signs incorrectly:</strong> When a term is moved across the equality sign, its sign
+                    changes because the same operation is applied to both sides.</li>
+                <li><strong>Combining unlike terms:</strong> 2x + 3x² cannot become 5x³ or 5x².</li>
+                <li><strong>Forgetting to multiply every term:</strong> When clearing fractions, multiply every term on
+                    both sides by the LCM.</li>
+                <li><strong>Adding denominators:</strong> 1/2 + 1/3 is 5/6, not 2/5.</li>
+                <li><strong>Incorrect division of fractions:</strong> Invert the divisor, not the first fraction.</li>
+                <li><strong>Canceling across addition:</strong> In (x+2)/x, x cannot simply be canceled from the
+                    numerator and denominator.</li>
+                <li><strong>Ignoring restrictions:</strong> A denominator cannot be zero.</li>
+                <li><strong>Forgetting ±:</strong> If x² = 25, then x = 5 or x = −5.</li>
+                <li><strong>Not checking quadratic roots:</strong> Substitute roots into the original equation,
+                    especially when squaring or clearing denominators.</li>
+                <li><strong>Rounding too early:</strong> Keep exact fractions or surds until the final answer unless a
+                    question specifies an accuracy.</li>
+            </ul>
+            <div class="tip"><strong>Exam technique:</strong> Show each algebraic step clearly. Write the formula before
+                substituting values in quadratic questions. Give both roots where appropriate, state excluded values for
+                algebraic fractions, and include units in word problems.</div>
+        </section>
+
+        <section class="topic" id="practice">
+            <h2>12. Revision exercises</h2>
+            <p>Attempt these questions before checking the answers. Show all working in your exercise book.</p>
+            <h3>A. Algebraic expressions and linear equations</h3>
+            <ol>
+                <li>Simplify 7x − 3 + 2x + 8.</li>
+                <li>Expand and simplify 4(2x − 3) − 2(x + 5).</li>
+                <li>Factorise x² + 7x + 12.</li>
+                <li>Solve 5x − 9 = 2x + 12.</li>
+                <li>Solve 3(2x + 1) = 5x + 11.</li>
+                <li>Solve (x−2)/3 + (x+1)/2 = 4.</li>
+            </ol>
+            <h3>B. Simultaneous and quadratic equations</h3>
+            <ol start="7">
+                <li>Solve x + y = 12 and x − y = 4.</li>
+                <li>Solve 3x + 2y = 16 and x + y = 6.</li>
+                <li>Solve x² − 9x + 20 = 0 by factorisation.</li>
+                <li>Solve 2x² + x − 6 = 0.</li>
+                <li>Find the nature of the roots of 3x² − 2x + 5 = 0.</li>
+                <li>Form a quadratic equation whose roots are 4 and −3.</li>
+                <li>Solve x⁴ − 10x² + 9 = 0.</li>
+            </ol>
+            <h3>C. Fractions and algebraic fractions</h3>
+            <ol start="14">
+                <li>Simplify 24/36.</li>
+                <li>Express 3⅖ as an improper fraction.</li>
+                <li>Calculate 5/8 + 1/6.</li>
+                <li>Calculate 7/9 ÷ 14/15.</li>
+                <li>Find 3/7 of 1,260.</li>
+                <li>Simplify (x² − 16)/(x² + 6x + 8), stating restrictions.</li>
+                <li>Simplify 3/x + 2/(x+1).</li>
+                <li>Solve x/4 + x/3 = 7.</li>
+                <li>Solve 1/x + 1/3 = 1, stating any restriction.</li>
+            </ol>
+            <h3>D. Variation and applications</h3>
+            <ol start="23">
+                <li>y varies directly as x. If y=21 when x=7, find y when x=12.</li>
+                <li>y varies inversely as x. If y=10 when x=3, find y when x=6.</li>
+                <li>The sum of two numbers is 35 and their difference is 9. Find the numbers.</li>
+                <li>The product of two consecutive positive integers is 72. Find the integers.</li>
+            </ol>
+        </section>
+
+        <section class="topic" id="answers">
+            <h2>13. Answers and selected solutions</h2>
+            <h3>Answer key</h3>
+            <table>
+                <tr>
+                    <th>No.</th>
+                    <th>Answer</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>9x + 5</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>6x − 22</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>(x + 3)(x + 4)</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>x = 7</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>x = 8</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>x = 5</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>x = 8, y = 4</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>x = 4, y = 2</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>x = 4 or x = 5</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>x = 3/2 or x = −2</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>No real roots; discriminant = −56</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>x² − x − 12 = 0</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>x = ±1, ±3</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>2/3</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>17/5</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>19/24</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>5/6</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>540</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>(x−4)/(x+2), x ≠ −4, −2</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>(5x+3)/[x(x+1)], x ≠ 0, −1</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>x = 12</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>x = 3/2</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>y = 36</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>y = 5</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>22 and 13</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>8 and 9</td>
+                </tr>
+            </table>
+            <h3>Selected workings</h3>
+            <div class="solution"><strong>Question 6:</strong><br>(x−2)/3 + (x+1)/2 = 4<br>Multiply by 6:
+                2(x−2)+3(x+1)=24<br>2x−4+3x+3=24<br>5x−1=24; 5x=25; <strong>x=5.</strong></div>
+            <div class="solution"><strong>Question 8:</strong><br>3x+2y=16 ...(1); x+y=6 ...(2).<br>Multiply (2) by 2:
+                2x+2y=12.<br>Subtract from (1): x=4. Then y=2.</div>
+            <div class="solution"><strong>Question 11:</strong><br>D=b²−4ac=(−2)²−4(3)(5)=4−60=−56. Since D is negative,
+                there are no real roots.</div>
+            <div class="solution"><strong>Question 19:</strong><br>(x²−16)/(x²+6x+8) = [(x−4)(x+4)]/[(x+2)(x+4)] =
+                (x−4)/(x+2). The original denominator is zero at x=−2 and x=−4, so both are excluded.</div>
+            <div class="solution"><strong>Question 20:</strong><br>3/x + 2/(x+1) = [3(x+1)+2x]/[x(x+1)] =
+                (5x+3)/[x(x+1)].</div>
+            <div class="solution"><strong>Question 22:</strong><br>1/x + 1/3 = 1, x ≠ 0.<br>Multiply by 3x: 3+x=3x;
+                3=2x; <strong>x=3/2.</strong></div>
+            <div class="solution"><strong>Question 26:</strong><br>Let the smaller integer be n. Then n(n+1)=72, so
+                n²+n−72=0. Factorise: (n+9)(n−8)=0. Since the integers are positive, n=8. The integers are <strong>8 and
+                    9.</strong></div>
+        </section>
+
+        <section class="card">
+            <h2>Final revision checklist</h2>
+            <p>Before your examination, make sure you can:</p>
+            <ul>
+                <li>Collect like terms, expand brackets and factorise expressions.</li>
+                <li>Solve linear equations, including equations with fractions and brackets.</li>
+                <li>Solve simultaneous equations by elimination, substitution and graphs.</li>
+                <li>Solve quadratic equations by factorisation, completing the square and formula.</li>
+                <li>Use the discriminant, sum and product of roots.</li>
+                <li>Form equations from word problems.</li>
+                <li>Convert, compare, simplify and perform all four operations on fractions.</li>
+                <li>Simplify algebraic fractions and solve equations containing fractions.</li>
+                <li>State restrictions that prevent denominators from becoming zero.</li>
+                <li>Solve direct, inverse and joint variation problems.</li>
+            </ul>
+            <div class="tip"><strong>Study advice:</strong> Practise a few questions from each section every day.
+                Mathematics improves through working, checking mistakes and trying again—not by memorising answers
+                alone.</div>
+        </section>
+        <footer>SS3 Mathematics · Algebraic Equations and Fractions · End of notes</footer>
+    </main>
+</body>
+
+</html>

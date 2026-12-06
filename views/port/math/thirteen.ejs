@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Mathematics: Indices and Logarithms</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #596579;
+            --blue: #174ea6;
+            --pale: #eef4ff;
+            --line: #d8dfeb;
+            --gold: #fff5d9;
+            --green: #eaf8ef
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fa;
+            color: var(--ink);
+            font: 16px/1.68 Arial, Helvetica, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102b55, #1e5a9f);
+            color: white;
+            padding: 42px 22px
+        }
+
+        header .wrap,
+        main {
+            max-width: 1000px;
+            margin: auto
+        }
+
+        .kicker {
+            text-transform: uppercase;
+            letter-spacing: .13em;
+            font-size: .78rem;
+            font-weight: bold;
+            opacity: .85
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.12;
+            margin: .45rem 0
+        }
+
+        header p {
+            max-width: 780px;
+            color: #e5efff
+        }
+
+        main {
+            padding: 24px 18px 60px
+        }
+
+        nav,
+        .topic,
+        .card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 16px 0;
+            box-shadow: 0 3px 14px #1720330a
+        }
+
+        nav ul {
+            columns: 2;
+            margin: 8px 0 0;
+            padding-left: 22px
+        }
+
+        a {
+            color: var(--blue)
+        }
+
+        h2 {
+            font-size: 1.55rem;
+            color: #153e78;
+            border-bottom: 2px solid var(--pale);
+            padding-bottom: 8px;
+            margin-top: 0
+        }
+
+        h3 {
+            font-size: 1.12rem;
+            color: #244d80;
+            margin-bottom: 5px
+        }
+
+        p {
+            margin: .55rem 0
+        }
+
+        .formula {
+            background: #f0f5ff;
+            border-left: 4px solid var(--blue);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 7px;
+            font-family: "Courier New", monospace;
+            overflow-wrap: anywhere
+        }
+
+        .note {
+            background: var(--gold);
+            border-left: 4px solid #d79b16;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        .tip {
+            background: var(--green);
+            border-left: 4px solid #27834a;
+            padding: 12px 15px;
+            border-radius: 7px;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            font-size: .95rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3fc
+        }
+
+        ol,
+        ul {
+            padding-left: 25px
+        }
+
+        .solution {
+            background: #fafbfd;
+            border: 1px dashed #aebbd0;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 10px 0
+        }
+
+        .small {
+            font-size: .9rem;
+            color: var(--muted)
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px
+        }
+
+        @media(max-width:650px) {
+            nav ul {
+                columns: 1
+            }
+
+            table {
+                font-size: .85rem
+            }
+
+            th,
+            td {
+                padding: 6px
+            }
+
+            .topic,
+            .card,
+            nav {
+                padding: 15px
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                font-size: 11pt
+            }
+
+            header {
+                padding: 25px
+            }
+
+            main {
+                max-width: none;
+                padding: 10px
+            }
+
+            .topic,
+            .card,
+            nav {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="kicker">Senior Secondary School 3 · Mathematics</div>
+            <h1>SS3 Mathematics: Indices and Logarithms</h1>
+            <p>A detailed note covering laws of indices, fractional and negative powers, standard form, exponential
+                equations, logarithms, log laws, equations and applications.</p>
+            <p><strong>How to study:</strong> Learn the definitions and rules, follow the worked examples, then attempt
+                the exercises without looking at the answers.</p>
+        </div>
+    </header>
+    <main>
+        <nav><strong>Contents</strong>
+            <ul>
+                <li><a href="#indices">1. Meaning and laws of indices</a></li>
+                <li><a href="#fractional">2. Fractional indices and surds</a></li>
+                <li><a href="#simplify">3. Simplification and standard form</a></li>
+                <li><a href="#equations">4. Exponential equations</a></li>
+                <li><a href="#logs">5. Meaning of logarithms</a></li>
+                <li><a href="#laws">6. Laws of logarithms</a></li>
+                <li><a href="#antilog">7. Evaluation and antilogarithms</a></li>
+                <li><a href="#equationslogs">8. Logarithmic equations</a></li>
+                <li><a href="#applications">9. Applications</a></li>
+                <li><a href="#practice">10. Revision exercises</a></li>
+                <li><a href="#answers">11. Answers</a></li>
+            </ul>
+        </nav>
+        <section class="topic" id="indices">
+            <h2>1. Indices: meaning and notation</h2>
+            <p>An <strong>index</strong> (plural: indices) tells how many times a number, called the base, is used as a
+                factor. In aⁿ, a is the base and n is the index or exponent.</p>
+            <div class="formula">2⁴ = 2×2×2×2 = 16</div>
+            <p>For a non-zero base, the main laws are:</p>
+            <table>
+                <tr>
+                    <th>Law</th>
+                    <th>Rule</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Multiplication, same base</td>
+                    <td>aᵐ×aⁿ=aᵐ⁺ⁿ</td>
+                    <td>2³×2²=2⁵=32</td>
+                </tr>
+                <tr>
+                    <td>Division, same base</td>
+                    <td>aᵐ/aⁿ=aᵐ⁻ⁿ</td>
+                    <td>5⁴/5²=5²=25</td>
+                </tr>
+                <tr>
+                    <td>Power of a power</td>
+                    <td>(aᵐ)ⁿ=aᵐⁿ</td>
+                    <td>(3²)³=3⁶</td>
+                </tr>
+                <tr>
+                    <td>Power of a product</td>
+                    <td>(ab)ⁿ=aⁿbⁿ</td>
+                    <td>(2×3)²=2²×3²</td>
+                </tr>
+                <tr>
+                    <td>Power of a quotient</td>
+                    <td>(a/b)ⁿ=aⁿ/bⁿ</td>
+                    <td>(2/3)²=4/9</td>
+                </tr>
+                <tr>
+                    <td>Zero index</td>
+                    <td>a⁰=1</td>
+                    <td>7⁰=1</td>
+                </tr>
+                <tr>
+                    <td>Negative index</td>
+                    <td>a⁻ⁿ=1/aⁿ</td>
+                    <td>2⁻³=1/8</td>
+                </tr>
+                <tr>
+                    <td>Fractional index</td>
+                    <td>a¹/ⁿ=ⁿ√a</td>
+                    <td>16¹/²=4</td>
+                </tr>
+            </table>
+            <div class="note">For the usual real-number rules, denominators cannot be zero. A⁰=1 and negative powers
+                require a≠0.
+        </section>
+        <section class="topic" id="fractional">
+            <h2>2. Fractional indices and surds</h2>
+            <div class="formula">aᵐ/ⁿ = ⁿ√(aᵐ) = (ⁿ√a)ᵐ</div>
+            <p>The denominator of a fractional index gives the root; the numerator gives the power.</p>
+            <div class="solution"><strong>Example 1:</strong> 27²/³ = (∛27)² = 3² =
+                <strong>9</strong>.<br><strong>Example 2:</strong> 16³/⁴ = (⁴√16)³ = 2³ =
+                <strong>8</strong>.<br><strong>Example 3:</strong> 81⁻¹/² = 1/√81 = <strong>1/9</strong>.</div>
+            <p>For positive real bases, fractional indices are interpreted using positive roots. With negative bases,
+                even roots may not be real; follow the stated number system.
+        </section>
+        <section class="topic" id="simplify">
+            <h2>3. Simplifying expressions using indices</h2>
+            <p>Express numbers as powers of a common base where possible, then apply the laws. Do not add or subtract
+                indices unless multiplying or dividing powers with the same base.</p>
+            <div class="solution"><strong>Example:</strong> Simplify 3⁴×3²/3³.<br>=3⁴⁺²⁻³=3³=<strong>27</strong>.</div>
+            <div class="solution"><strong>Example:</strong> Simplify (2a³b⁻²)².<br>=2²a⁶b⁻⁴=4a⁶/b⁴, where b≠0.</div>
+            <div class="solution"><strong>Example:</strong> Evaluate 8¹/³+25¹/².<br>=2+5=<strong>7</strong>.</div>
+            <h3>Scientific notation / standard form</h3>
+            <p>A number in standard form is written A×10ⁿ, where 1≤A&lt;10 and n is an integer.</p>
+            <div class="formula">450000 = 4.5×10⁵<br>0.00072 = 7.2×10⁻⁴</div>
+            <p>To multiply numbers in standard form, multiply their decimal parts and add powers. To divide, divide
+                decimal parts and subtract powers.
+        </section>
+        <section class="topic" id="equations">
+            <h2>4. Exponential equations</h2>
+            <p>An exponential equation has the unknown in an exponent. When both sides can be expressed with the same
+                base, equate the indices (provided the common base is positive and not 1).</p>
+            <div class="solution"><strong>Example 1:</strong> Solve 2ˣ=32.<br>32=2⁵, so 2ˣ=2⁵ and <strong>x=5</strong>.
+            </div>
+            <div class="solution"><strong>Example 2:</strong> Solve 3²ˣ⁻¹=81.<br>81=3⁴, so 2x−1=4;
+                <strong>x=5/2</strong>.</div>
+            <p>If bases cannot easily be made equal, logarithms can be used: for a&gt;0, a≠1, aˣ=N&gt;0 implies x=logₐN.
+        </section>
+        <section class="topic" id="logs">
+            <h2>5. Logarithms: definition and basic facts</h2>
+            <p>A logarithm is the power to which a base must be raised to obtain a given positive number.</p>
+            <div class="formula">logₐ N = x ⇔ aˣ=N</div>
+            <p>Conditions: a&gt;0, a≠1 and N&gt;0. The base and argument of a real logarithm must meet these conditions.
+            </p>
+            <table>
+                <tr>
+                    <th>Exponential form</th>
+                    <th>Logarithmic form</th>
+                </tr>
+                <tr>
+                    <td>2³=8</td>
+                    <td>log₂8=3</td>
+                </tr>
+                <tr>
+                    <td>10²=100</td>
+                    <td>log₁₀100=2</td>
+                </tr>
+                <tr>
+                    <td>5⁰=1</td>
+                    <td>log₅1=0</td>
+                </tr>
+                <tr>
+                    <td>3⁻²=1/9</td>
+                    <td>log₃(1/9)=−2</td>
+                </tr>
+            </table>
+            <p>Common logarithms have base 10 and are often written log x. Natural logarithms have base e≈2.71828 and
+                are written ln x.
+        </section>
+        <section class="topic" id="laws">
+            <h2>6. Laws of logarithms</h2>
+            <div class="formula">Product: logₐ(MN)=logₐM+logₐN<br>Quotient: logₐ(M/N)=logₐM−logₐN<br>Power: logₐ(Mᵏ)=k
+                logₐM<br>Change of base: logₐM=logᵦM/logᵦa<br>logₐ1=0; logₐa=1</div>
+            <p>These laws apply when the logarithms are defined: M and N must be positive and the bases valid.</p>
+            <div class="solution"><strong>Example 1:</strong> log₂8 + log₂4 = 3+2=<strong>5</strong>.</div>
+            <div class="solution"><strong>Example 2:</strong> Simplify
+                log₁₀(1000/10)=log₁₀1000−log₁₀10=3−1=<strong>2</strong>.</div>
+            <div class="solution"><strong>Example 3:</strong> Expand log₃(9x²/y), for
+                x,y&gt;0.<br>=log₃9+log₃x²−log₃y<br>=<strong>2+2log₃x−log₃y</strong>.</div>
+            <div class="note">A frequent error is log(M+N)=log M+log N. This is false. The product law applies to
+                multiplication, not addition.
+        </section>
+        <section class="topic" id="antilog">
+            <h2>7. Evaluating logarithms and antilogarithms</h2>
+            <p>Use known powers for exact values. For example, log₂32=5 because 2⁵=32. For non-exact values, use a
+                scientific calculator or logarithm tables if supplied.</p>
+            <p>The antilogarithm reverses a logarithm: if log₁₀x=y, then x=10ʸ.</p>
+            <div class="solution"><strong>Example:</strong> If log₁₀x=2.3010, then x=10²·³⁰¹⁰, approximately 200. (The
+                exact result depends on the rounded logarithm.)</div>
+            <h3>Using a calculator</h3>
+            <ol>
+                <li>Check whether the question requires log (base 10) or ln (base e).</li>
+                <li>Enter the positive argument in brackets where needed.</li>
+                <li>Keep sufficient decimal places during working.</li>
+                <li>Round only at the final stage to the accuracy requested.</li>
+            </ol>
+        </section>
+        <section class="topic" id="equationslogs">
+            <h2>8. Solving logarithmic equations</h2>
+            <p>Use the laws to combine or simplify logarithms, then convert to exponential form. Always check that every
+                logarithm's argument is positive.</p>
+            <div class="solution"><strong>Example 1:</strong> Solve log₂x=4.<br>x=2⁴, so <strong>x=16</strong>.</div>
+            <div class="solution"><strong>Example 2:</strong> Solve log₃(x−1)=2.<br>x−1=3²=9; <strong>x=10</strong>.
+                Check x−1&gt;0.</div>
+            <div class="solution"><strong>Example 3:</strong> Solve log₁₀x+log₁₀(x−9)=1.<br>Domain: x&gt;9. Combine:
+                log₁₀[x(x−9)]=1.<br>x²−9x=10; x²−9x−10=0.<br>(x−10)(x+1)=0, so x=10 or −1. The domain rejects −1.
+                <strong>x=10.</strong></div>
+        </section>
+        <section class="topic" id="applications">
+            <h2>9. Applications of indices and logarithms</h2>
+            <h3>Compound growth and decay</h3>
+            <div class="formula">A=P(1+r)ⁿ for growth<br>A=P(1−r)ⁿ for decay</div>
+            <p>P is the initial amount, r is the rate per period as a decimal, n is the number of periods, and A is the
+                final amount. Logarithms can help find n when the other values are known.</p>
+            <div class="solution">₦10,000 grows by 5% per year for 2 years: A=10,000(1.05)²=<strong>₦11,025</strong>.
+            </div>
+            <h3>Repeated doubling and halving</h3>
+            <p>If a quantity doubles each period, multiply by 2ⁿ after n periods. If it halves each period, multiply by
+                (1/2)ⁿ.</p>
+            <h3>Order of magnitude</h3>
+            <p>Standard form and powers of 10 are useful for comparing very large and very small quantities in science
+                and measurement.
+        </section>
+        <section class="topic" id="practice">
+            <h2>10. Revision exercises</h2>
+            <ol>
+                <li>Evaluate 2⁵×2³.</li>
+                <li>Simplify 7⁶/7².</li>
+                <li>Evaluate (3²)³.</li>
+                <li>Express 4⁻² as a fraction.</li>
+                <li>Evaluate 64²/³.</li>
+                <li>Evaluate 125¹/³+16¹/².</li>
+                <li>Write 0.000056 in standard form.</li>
+                <li>Solve 5ˣ=125.</li>
+                <li>Solve 2³ˣ=64.</li>
+                <li>Evaluate log₂64.</li>
+                <li>Evaluate log₁₀0.01.</li>
+                <li>Expand log₅(25x³/y), for x,y&gt;0.</li>
+                <li>Write log₃81=4 in exponential form.</li>
+                <li>Solve log₂(x+2)=3.</li>
+                <li>Solve log₁₀x+log₁₀(x−3)=1, stating the domain.</li>
+                <li>A population of 2,000 grows by 10% each year. Find it after 2 years.</li>
+            </ol>
+        </section>
+        <section class="topic" id="answers">
+            <h2>11. Answers and selected workings</h2>
+            <ol>
+                <li>2⁸=256.</li>
+                <li>7⁴=2,401.</li>
+                <li>3⁶=729.</li>
+                <li>1/16.</li>
+                <li>(∛64)²=4²=16.</li>
+                <li>5+4=9.</li>
+                <li>5.6×10⁻⁵.</li>
+                <li>x=3.</li>
+                <li>3x=6, so x=2.</li>
+                <li>6.</li>
+                <li>−2.</li>
+                <li>2+3log₅x−log₅y.</li>
+                <li>3⁴=81.</li>
+                <li>x+2=8, so x=6.</li>
+                <li>Domain x&gt;3. Combine to log[x(x−3)]=1; x²−3x−10=0; roots 5 and −2; reject −2. Answer x=5.</li>
+                <li>2,000(1.10)²=2,420.</li>
+            </ol>
+            <div class="tip"><strong>Exam checklist:</strong> Identify the base; apply only the correct index law;
+                convert fractional powers to roots; remember negative powers mean reciprocals; state logarithm domain
+                restrictions; do not split logarithms across addition; check answers in the original equation.</div>
+        </section>
+        <footer>SS3 Mathematics · SS3 Mathematics: Indices and Logarithms · End of notes</footer>
+    </main>
+</body>
+
+</html>

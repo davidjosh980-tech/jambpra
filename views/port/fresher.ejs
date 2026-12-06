@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b16">
+  <title>JAMB First-Timer Guide | Your journey, step by step</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] },
+          colors: { forest: '#0B3B2E', mint: '#DDF7E9', ink: '#10231D' },
+          boxShadow: { soft: '0 18px 60px rgba(12,45,34,.10)' }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    .display {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .hero-grid {
+      background-image: radial-gradient(rgba(255, 255, 255, .13) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    .step-line:before {
+      content: "";
+      position: absolute;
+      left: 19px;
+      top: 48px;
+      bottom: -28px;
+      width: 1px;
+      background: #d9e8e0;
+    }
+
+    .step:last-child .step-line:before {
+      display: none
+    }
+
+    .photo {
+      transition: transform .5s ease
+    }
+
+    .photo-wrap:hover .photo {
+      transform: scale(1.035)
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, .09);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, .16)
+    }
+
+    .check:checked+span {
+      text-decoration: line-through;
+      color: #81918a
+    }
+
+    .nav-link.active {
+      color: #0B6B4B;
+      background: #EAF8F0
+    }
+  </style>
+</head>
+
+<body class="bg-[#F7FAF8] text-[#10231D]">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#071B16]/95 text-white backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="#" class="flex items-center gap-3">
+        <span
+          class="grid h-10 w-10 place-items-center rounded-2xl bg-emerald-400 text-lg font-extrabold text-[#06271D]">J</span>
+        <span><span class="block font-extrabold tracking-tight">JAMB<span
+              class="text-emerald-300">READY</span></span><span
+            class="block text-[10px] uppercase tracking-[.22em] text-white/55">First-timer guide</span></span>
+      </a>
+      <nav class="hidden items-center gap-1 md:flex">
+        <a class="rounded-full px-4 py-2 text-sm text-white/75 hover:bg-white/10 hover:text-white" href="#journey">The
+          journey</a>
+        <a class="rounded-full px-4 py-2 text-sm text-white/75 hover:bg-white/10 hover:text-white"
+          href="#checklist">Checklist</a>
+        <a class="rounded-full px-4 py-2 text-sm text-white/75 hover:bg-white/10 hover:text-white" href="#faq">FAQs</a>
+      </nav>
+      <a href="https://www.jamb.gov.ng/" target="_blank" rel="noopener"
+        class="rounded-full bg-emerald-300 px-4 py-2.5 text-xs font-bold text-[#08291F] transition hover:bg-white sm:text-sm">Official
+        JAMB website ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-[#08271E] text-white">
+      <div class="hero-grid absolute inset-0 opacity-50"></div>
+      <div class="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-emerald-400/20 blur-3xl"></div>
+      <div class="absolute -bottom-40 left-1/3 h-96 w-96 rounded-full bg-teal-500/15 blur-3xl"></div>
+      <div
+        class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.05fr_.95fr] lg:px-8 lg:py-24">
+        <div>
+          <div
+            class="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-200/20 bg-white/5 px-3 py-1.5 text-xs font-semibold text-emerald-200">
+            <span class="h-2 w-2 rounded-full bg-emerald-300"></span> YOUR FIRST UTME? START HERE</div>
+          <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Your JAMB
+            journey,<br><span class="text-emerald-300">made simple.</span></h1>
+          <p class="mt-6 max-w-xl text-base leading-8 text-white/70 sm:text-lg">From your first Profile Code to checking
+            your result and following your admission on CAPS — understand every stage before you take the next step.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#journey"
+              class="rounded-full bg-emerald-300 px-6 py-3.5 text-center text-sm font-extrabold text-[#08271E] shadow-lg shadow-emerald-950/30 transition hover:-translate-y-0.5 hover:bg-white">Explore
+              the 8 steps <span class="ml-2">↓</span></a>
+            <a href="#checklist"
+              class="rounded-full border border-white/20 px-6 py-3.5 text-center text-sm font-bold text-white transition hover:bg-white/10">View
+              my checklist</a>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-xs text-white/55">
+            <span class="flex items-center gap-2"><span class="text-emerald-300">✓</span> Beginner-friendly</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-300">✓</span> Official links included</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-300">✓</span> No guesswork</span>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-[2rem] bg-emerald-300/10 blur-2xl"></div>
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-3 shadow-2xl">
+            <img class="h-[290px] w-full rounded-[1.4rem] object-cover sm:h-[360px]"
+              src="https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2023/04/Candidates-taking-CBT-tests-at-Danata-Universal-Services-CBT-GSS-Zone-3-Abuja-scaled.jpeg?fit=2560%2C1920&ssl=1"
+              alt="Candidates sitting at computers during a UTME computer-based test"
+              onerror="this.src='https://cdn.businessday.ng/2019/01/JAMBUTME-students.jpeg'">
+            <div class="glass absolute bottom-6 left-6 right-6 rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-[.18em] text-emerald-200">The finish line</p>
+                  <p class="mt-1 text-lg font-extrabold">Walk in prepared.</p>
+                </div>
+                <span
+                  class="grid h-12 w-12 place-items-center rounded-2xl bg-emerald-300 text-xl text-[#08271E]">✦</span>
+              </div>
+              <p class="mt-2 text-xs leading-5 text-white/70">Know what to do, what to bring, and what to check at every
+                stage.</p>
+            </div>
+          </div>
+          <p class="mt-3 text-right text-[10px] text-white/40">Photo: candidates at a Nigerian UTME CBT centre · Premium
+            Times</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="grid gap-3 sm:grid-cols-3">
+        <div class="rounded-2xl border border-[#E5EEE8] bg-white p-5 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#7B8B83]">01 / Prepare</p>
+          <p class="mt-2 font-bold">Get your details ready</p>
+          <p class="mt-1 text-sm leading-6 text-[#718078]">NIN, personal phone number, email and O’Level information.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-[#E5EEE8] bg-white p-5 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#7B8B83]">02 / Register</p>
+          <p class="mt-2 font-bold">Complete official registration</p>
+          <p class="mt-1 text-sm leading-6 text-[#718078]">Profile Code, ePIN, accredited CBT centre and biometric
+            capture.</p>
+        </div>
+        <div class="rounded-2xl border border-[#E5EEE8] bg-white p-5 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#7B8B83]">03 / Progress</p>
+          <p class="mt-2 font-bold">Write, check and follow up</p>
+          <p class="mt-1 text-sm leading-6 text-[#718078]">Exam slip, UTME day, result and admission on CAPS.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="mx-auto max-w-7xl scroll-mt-24 px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-extrabold uppercase tracking-[.22em] text-emerald-700">THE COMPLETE ROADMAP</p>
+        <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Eight steps from zero to result</h2>
+        <p class="mt-4 text-sm leading-7 text-[#718078] sm:text-base">Follow the steps in order. Some details, fees,
+          dates and SMS instructions can change by examination year, so always confirm the current session's official
+          JAMB bulletin before paying.</p>
+      </div>
+
+      <div class="mx-auto mt-14 max-w-5xl space-y-8">
+        <!-- STEP 1 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">01</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">Before
+                    registration</span><span class="text-xs text-[#829088]">Preparation</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Get your essentials ready</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Before generating your code or visiting a CBT centre,
+                  prepare the information you will need. Make sure your NIN details are correct because JAMB uses your
+                  identity information for your profile.</p>
+                <ul class="mt-5 space-y-3 text-sm text-[#40534A]">
+                  <li class="flex gap-3"><b class="text-emerald-700">✓</b><span><b>NIN:</b> your valid 11-digit National
+                      Identification Number.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">✓</b><span><b>Personal SIM:</b> a unique number you
+                      control and can keep active.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">✓</b><span><b>Email address:</b> one you can access
+                      and remember.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">✓</b><span><b>O’Level details:</b> WAEC, NECO or
+                      NABTEB grades, or awaiting-result status.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">✓</b><span><b>Course research:</b> institution,
+                      course and correct UTME subject combination.</span></li>
+                </ul>
+                <div class="mt-6 rounded-2xl bg-amber-50 p-4 text-xs leading-6 text-amber-900"><b>Important:</b> If your
+                  name or date of birth is wrong on your NIN, resolve the discrepancy with NIMC before proceeding. Do
+                  not guess or submit incorrect biodata.</div>
+              </div>
+              <div class="photo-wrap relative min-h-[260px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=1000&q=85"
+                  alt="Student preparing documents and studying at a desk" loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Prepare before you pay</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 2 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">02</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">On
+                    your phone</span><span class="text-xs text-[#829088]">Profile creation</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Generate your JAMB Profile Code</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Use the personal mobile number associated with your
+                  NIN. JAMB's current FAQ describes sending your NIN by SMS to either short code.</p>
+                <div class="mt-5 rounded-2xl bg-[#0B2D23] p-5 text-white">
+                  <p class="text-[10px] font-bold uppercase tracking-[.2em] text-emerald-300">Example SMS format</p>
+                  <div class="mt-3 flex items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-4">
+                    <code class="text-lg font-bold tracking-wide">NIN 12345678901</code>
+                    <button onclick="copyText('NIN 12345678901',this)"
+                      class="rounded-lg bg-emerald-300 px-3 py-2 text-xs font-extrabold text-[#08271E]">Copy</button>
+                  </div>
+                  <p class="mt-3 text-xs text-white/60">Send to <b class="text-white">55019</b> or <b
+                      class="text-white">66019</b> from your registered personal line. The digits above are only an
+                    example — use your own NIN.</p>
+                </div>
+                <ol class="mt-5 list-inside list-decimal space-y-2 text-sm leading-6 text-[#40534A]">
+                  <li>Open your phone's SMS app.</li>
+                  <li>Type NIN, one space, then your 11-digit NIN.</li>
+                  <li>Send to 55019 or 66019.</li>
+                  <li>Wait for the Profile Code reply and save it safely.</li>
+                </ol>
+                <div
+                  class="mt-5 rounded-2xl border border-emerald-100 bg-emerald-50 p-4 text-xs leading-6 text-emerald-950">
+                  <b>Keep it safe:</b> One candidate must use one unique phone number. Do not use a number already used
+                  for another candidate's JAMB profile.</div>
+              </div>
+              <div class="flex flex-col justify-center gap-4 bg-[#F1F7F3] p-5 sm:p-7">
+                <div
+                  class="mx-auto w-full max-w-sm rounded-[1.8rem] border-[7px] border-[#18372C] bg-white p-4 shadow-xl">
+                  <div class="mx-auto mb-4 h-1 w-14 rounded-full bg-[#D8E3DC]"></div>
+                  <div class="text-center text-[10px] font-bold uppercase tracking-widest text-[#819087]">Messages ·
+                    Example</div>
+                  <div class="mt-5 rounded-2xl rounded-tl-sm bg-[#EAF2EC] p-4 text-sm text-[#28483A]">
+                    <p class="text-[10px] font-bold text-emerald-800">You · SMS</p>
+                    <p class="mt-2 font-mono font-bold">NIN 12345678901</p>
+                  </div>
+                  <div class="ml-7 mt-3 rounded-2xl rounded-tr-sm bg-[#DDF7E9] p-4 text-sm text-[#28483A]">
+                    <p class="text-[10px] font-bold text-emerald-800">JAMB · Illustrative reply</p>
+                    <p class="mt-2">Your Profile Code is <b>XXXXXXXXXX</b>.</p>
+                  </div>
+                  <p class="mt-4 text-center text-[10px] text-[#8A9890]">Illustration only — not a live JAMB SMS
+                    screenshot.</p>
+                </div>
+                <p class="text-center text-xs leading-5 text-[#718078]">If the code does not arrive, check your airtime,
+                  SIM and NIN details. Use JAMB's official recovery instructions; do not pay an agent to obtain a code.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 3 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">03</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">Payment</span><span
+                    class="text-xs text-[#829088]">Application ePIN</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Purchase your JAMB ePIN</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Your Profile Code is used when purchasing the
+                  application ePIN through JAMB-approved payment channels. Follow the payment instructions published for
+                  your examination year.</p>
+                <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-2xl border border-[#E5EEE8] p-4"><span class="text-xl">🏦</span>
+                    <p class="mt-2 text-sm font-bold">Approved banks / agents</p>
+                    <p class="mt-1 text-xs leading-5 text-[#718078]">Use only channels listed by JAMB for that session.
+                    </p>
+                  </div>
+                  <div class="rounded-2xl border border-[#E5EEE8] p-4"><span class="text-xl">📱</span>
+                    <p class="mt-2 text-sm font-bold">Approved digital channels</p>
+                    <p class="mt-1 text-xs leading-5 text-[#718078]">Where offered, use JAMB-authorised online, USSD or
+                      mobile payment options.</p>
+                  </div>
+                </div>
+                <ol class="mt-5 list-inside list-decimal space-y-2 text-sm leading-6 text-[#40534A]">
+                  <li>Provide your Profile Code at the approved point of sale.</li>
+                  <li>Confirm the application type and current session fee.</li>
+                  <li>Pay using the approved process and keep your receipt.</li>
+                  <li>Receive the ePIN by SMS and keep it private.</li>
+                </ol>
+                <div class="mt-5 rounded-2xl bg-rose-50 p-4 text-xs leading-6 text-rose-900"><b>Scam alert:</b> Do not
+                  transfer money to random social-media accounts. Never publish your ePIN, password or full personal
+                  details. Fees can change, so this guide intentionally does not display an old price.</div>
+              </div>
+              <div class="photo-wrap relative min-h-[260px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85"
+                  alt="Person making a payment at a counter" loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Pay through approved channels</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 4 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">04</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">At
+                    the CBT centre</span><span class="text-xs text-[#829088]">Official registration</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Complete registration at an accredited centre</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Take your Profile Code and ePIN to a JAMB-accredited
+                  CBT registration centre. Registration requires your personal attendance for your photograph and
+                  biometric capture.</p>
+                <ul class="mt-5 space-y-3 text-sm leading-6 text-[#40534A]">
+                  <li class="flex gap-3"><b class="text-emerald-700">01</b><span>Present your Profile Code and ePIN
+                      yourself.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">02</b><span>Confirm the biodata pulled from your
+                      NIN.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">03</b><span>Choose institution(s), course, UTME
+                      subjects and examination town.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">04</b><span>Provide O’Level information or
+                      awaiting-result status as applicable.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">05</b><span>Complete photograph and all-ten-finger
+                      biometric capture.</span></li>
+                  <li class="flex gap-3"><b class="text-emerald-700">06</b><span>Review every detail before biometric
+                      confirmation and printing.</span></li>
+                </ul>
+                <div class="mt-5 rounded-2xl bg-amber-50 p-4 text-xs leading-6 text-amber-950"><b>Do not rush the
+                    review.</b> Check spelling, date of birth, institution, course, subject combination and exam town
+                  before confirming. Ask for corrections before final biometric authentication.</div>
+              </div>
+              <div class="photo-wrap relative min-h-[280px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://pbs.twimg.com/media/HGBIe8HWwAAVBYu.jpg"
+                  alt="JAMB registration official capturing a candidate's fingerprint at a registration centre"
+                  loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Real registration / fingerprint capture photo</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 5 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">05</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">After
+                    registration</span><span class="text-xs text-[#829088]">Check your documents</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Collect and verify your registration slip</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">After successful registration and biometric
+                  authentication, the centre should print your registration slip. This is an important record of your
+                  application.</p>
+                <p class="mt-4 text-sm font-bold text-[#30483D]">Check these details carefully:</p>
+                <div class="mt-3 grid gap-2 sm:grid-cols-2">
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">Full name and date of birth</div>
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">JAMB registration number</div>
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">Institution and course choices</div>
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">UTME subject combination</div>
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">Exam town / centre details when issued</div>
+                  <div class="rounded-xl bg-[#F3F7F4] p-3 text-xs">Passport photograph and other biodata</div>
+                </div>
+                <p class="mt-4 text-sm leading-7 text-[#718078]">Keep a clear digital copy and printed copy. JAMB may
+                  release a separate examination notification slip later with your specific date, venue and time. Do not
+                  assume the registration slip is your final exam schedule.</p>
+              </div>
+              <div class="photo-wrap relative min-h-[260px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=1000&q=85"
+                  alt="Printed paperwork and documents arranged on a desk" loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Keep your registration records</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 6 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">06</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">Before
+                    exam day</span><span class="text-xs text-[#829088]">Get exam-ready</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Prepare for the UTME and check your exam slip</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Use the official JAMB portal to check for your
+                  examination notification slip when JAMB makes it available. It contains the details you need to report
+                  to the correct centre.</p>
+                <ul class="mt-5 space-y-2 text-sm leading-6 text-[#40534A]">
+                  <li>• Confirm exam date, arrival time and CBT centre address.</li>
+                  <li>• Visit or locate the centre ahead of exam day if possible.</li>
+                  <li>• Practise computer-based questions and learn how to navigate the CBT interface.</li>
+                  <li>• Revise the official syllabus for your four subjects.</li>
+                  <li>• Sleep well and plan your transport so you arrive early.</li>
+                </ul>
+                <div class="mt-5 rounded-2xl bg-[#EFF7F2] p-4 text-xs leading-6 text-[#345447]"><b>Mock UTME:</b> JAMB
+                  mock is optional, not the actual UTME. It helps candidates become familiar with the computer-based
+                  examination environment. Check the current year's notice for eligibility and arrangements.</div>
+                <a class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-emerald-800 hover:text-emerald-600"
+                  href="https://www.jamb.gov.ng/" target="_blank" rel="noopener">Check JAMB announcements
+                  <span>↗</span></a>
+              </div>
+              <div class="photo-wrap relative min-h-[280px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://cdn.businessday.ng/2019/01/JAMBUTME-students.jpeg"
+                  alt="Candidates practising or sitting a computer-based examination in a hall" loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Know your centre before exam day</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 7 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">07</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="grid md:grid-cols-[1fr_.85fr]">
+              <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2"><span
+                    class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">Exam
+                    day</span><span class="text-xs text-[#829088]">Take the UTME</span></div>
+                <h3 class="mt-4 text-2xl font-extrabold">Write your examination</h3>
+                <p class="mt-3 text-sm leading-7 text-[#718078]">Arrive at the centre stated on your examination slip at
+                  the required time. Follow instructions from authorised examination officials.</p>
+                <div class="mt-5 space-y-3">
+                  <div class="flex gap-3 rounded-xl bg-[#F3F7F4] p-3"><span class="text-lg">🪪</span>
+                    <div><b class="text-sm">Identity and verification</b>
+                      <p class="mt-1 text-xs leading-5 text-[#718078]">Bring the documents and identification stated in
+                        the official exam instructions. Complete any required biometric verification.</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-3 rounded-xl bg-[#F3F7F4] p-3"><span class="text-lg">💻</span>
+                    <div><b class="text-sm">Computer-based test</b>
+                      <p class="mt-1 text-xs leading-5 text-[#718078]">Read the on-screen instructions. Answer carefully
+                        and keep track of the time remaining.</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-3 rounded-xl bg-[#F3F7F4] p-3"><span class="text-lg">🙋</span>
+                    <div><b class="text-sm">If a computer develops a fault</b>
+                      <p class="mt-1 text-xs leading-5 text-[#718078]">Do not panic or leave your seat without
+                        permission. Immediately alert the invigilator or technical officer.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5 rounded-2xl bg-rose-50 p-4 text-xs leading-6 text-rose-900"><b>Exam integrity:</b> Do
+                  not bring prohibited materials, impersonate another candidate or use unauthorised assistance. Follow
+                  the current JAMB examination rules.</div>
+              </div>
+              <div class="photo-wrap relative min-h-[280px] overflow-hidden bg-[#EAF3EE]">
+                <img class="photo absolute inset-0 h-full w-full object-cover"
+                  src="https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2023/04/Candidates-taking-CBT-tests-at-Danata-Universal-Services-CBT-GSS-Zone-3-Abuja-scaled.jpeg?fit=2560%2C1920&ssl=1"
+                  alt="Candidates writing a computer-based examination in a Nigerian CBT centre" loading="lazy">
+                <div class="absolute bottom-4 left-4 rounded-xl bg-white/95 px-3 py-2 text-xs font-bold text-[#234438]">
+                  Stay calm and follow instructions</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STEP 8 -->
+        <article class="step relative grid gap-5 md:grid-cols-[76px_1fr]">
+          <div class="step-line relative flex md:justify-center"><span
+              class="z-10 grid h-10 w-10 place-items-center rounded-2xl bg-[#DDF7E9] font-extrabold text-[#08704C] ring-8 ring-[#F7FAF8]">08</span>
+          </div>
+          <div class="overflow-hidden rounded-[1.7rem] border border-[#E5EEE8] bg-white shadow-soft">
+            <div class="p-6 sm:p-8">
+              <div class="flex flex-wrap items-center gap-2"><span
+                  class="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-emerald-800">After
+                  the examination</span><span class="text-xs text-[#829088]">Results and admission</span></div>
+              <h3 class="mt-4 text-2xl font-extrabold">Check your result and follow your admission</h3>
+              <p class="mt-3 max-w-3xl text-sm leading-7 text-[#718078]">When JAMB announces that results are available,
+                use the official result-checking method. Avoid unofficial websites and edited screenshots.</p>
+              <div class="mt-6 grid gap-5 lg:grid-cols-2">
+                <div class="rounded-2xl border border-[#E5EEE8] p-5">
+                  <div class="flex items-center gap-3"><span
+                      class="grid h-10 w-10 place-items-center rounded-xl bg-emerald-50 text-xl">📩</span>
+                    <div>
+                      <p class="font-extrabold">Option A · SMS result check</p>
+                      <p class="text-xs text-[#829088]">Use the registered phone number</p>
+                    </div>
+                  </div>
+                  <div class="mt-4 rounded-xl bg-[#0B2D23] p-4 text-white">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-emerald-300">SMS keyword</p>
+                    <p class="mt-2 font-mono text-xl font-extrabold">UTMERESULT</p>
+                    <p class="mt-2 text-xs text-white/65">Send to 55019 or 66019, following JAMB's current instructions.
+                      Standard SMS charges may apply.</p>
+                  </div>
+                  <p class="mt-3 text-xs leading-6 text-[#718078]">Use only the phone number linked to your
+                    registration. Confirm the current SMS process and charges through JAMB's official support page.</p>
+                </div>
+                <div class="rounded-2xl border border-[#E5EEE8] p-5">
+                  <div class="flex items-center gap-3"><span
+                      class="grid h-10 w-10 place-items-center rounded-xl bg-emerald-50 text-xl">🖥️</span>
+                    <div>
+                      <p class="font-extrabold">Option B · e-Facility portal</p>
+                      <p class="text-xs text-[#829088]">Online candidate account</p>
+                    </div>
+                  </div>
+                  <img class="mt-4 h-40 w-full rounded-xl object-cover object-top"
+                    src="https://blog.ultimateedge.info/images/jamb-caps-login-dashboard.jpg.png"
+                    alt="Illustrative screenshot of the JAMB e-Facility login page" loading="lazy">
+                  <p class="mt-2 text-[10px] text-[#8A9890]">Portal screenshot example from a third-party guide; the
+                    live interface may change.</p>
+                  <p class="mt-3 text-xs leading-6 text-[#718078]">Open the official e-Facility portal, sign in with
+                    your registered details and select the result service available to your account.</p>
+                  <a href="https://efacility.jamb.gov.ng/" target="_blank" rel="noopener"
+                    class="mt-3 inline-flex text-xs font-extrabold text-emerald-800">Open JAMB e-Facility ↗</a>
+                </div>
+              </div>
+              <div class="mt-6 rounded-2xl bg-[#F1F7F3] p-5">
+                <p class="font-extrabold">After your result: monitor admission on CAPS</p>
+                <p class="mt-2 text-sm leading-7 text-[#718078]">Your UTME score is not an admission offer. Check your
+                  institution's requirements and screening announcements, ensure your O’Level result is uploaded on
+                  JAMB's portal, and monitor your admission status through CAPS. If an admission offer appears, read the
+                  details carefully before accepting or rejecting it.</p>
+                <a href="https://efacility.jamb.gov.ng/" target="_blank" rel="noopener"
+                  class="mt-3 inline-flex text-sm font-extrabold text-emerald-800">Go to JAMB e-Facility / CAPS ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="checklist" class="scroll-mt-24 bg-[#EAF3EE] py-16">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[.22em] text-emerald-800">SAVE YOUR PROGRESS</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight">Your first-timer checklist</h2>
+          <p class="mt-4 text-sm leading-7 text-[#718078]">Tick each item as you complete it. Your progress is saved in
+            this page while it remains open. Use the checklist to keep track — it does not submit anything to JAMB.</p>
+          <div class="mt-7 rounded-2xl bg-[#0B2D23] p-5 text-white">
+            <div class="flex items-center justify-between"><span class="text-sm font-bold">Your progress</span><span
+                id="progressText" class="text-sm font-extrabold text-emerald-300">0 / 10</span></div>
+            <div class="mt-3 h-2 overflow-hidden rounded-full bg-white/15">
+              <div id="progressBar" class="h-full w-0 rounded-full bg-emerald-300 transition-all duration-300"></div>
+            </div>
+            <p id="progressMessage" class="mt-3 text-xs text-white/60">Every journey starts with one step.</p>
+          </div>
+        </div>
+        <div class="rounded-[1.7rem] border border-white bg-white p-5 shadow-soft sm:p-7">
+          <div class="space-y-4" id="checkItems">
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I have checked that my NIN details are
+                correct.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I have a personal, active phone number for
+                JAMB.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I can access my email address.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I have generated and safely saved my Profile
+                Code.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I have purchased my ePIN through an approved
+                channel.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I completed registration at an accredited CBT
+                centre.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I checked and collected my registration
+                slip.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I checked my examination notification slip and centre
+                details.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I wrote the UTME and checked my result through an
+                official channel.</span></label>
+            <label class="flex cursor-pointer items-start gap-3"><input class="check mt-1 h-4 w-4 accent-emerald-700"
+                type="checkbox"><span class="text-sm leading-6">I am monitoring my admission status and
+                CAPS.</span></label>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAF0EC] pt-5">
+            <button id="resetChecklist" class="text-xs font-bold text-[#7A8981] hover:text-rose-700">Reset
+              checklist</button>
+            <span class="text-[10px] text-[#9AA69F]">Progress is temporary and stored in this page only.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="overflow-hidden rounded-[2rem] bg-[#0B2D23] p-7 text-white sm:p-10 lg:p-12">
+        <div class="grid items-center gap-8 lg:grid-cols-[1fr_auto]">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-[.2em] text-emerald-300">USE TRUSTED SOURCES</p>
+            <h2 class="mt-3 max-w-2xl text-3xl font-extrabold">Your JAMB information should come from JAMB.</h2>
+            <p class="mt-4 max-w-2xl text-sm leading-7 text-white/65">Registration windows, fees, age rules, payment
+              channels, exam dates and result procedures can change each session. Confirm them from official
+              announcements before acting.</p>
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
+            <a href="https://www.jamb.gov.ng/" target="_blank" rel="noopener"
+              class="rounded-full bg-emerald-300 px-5 py-3 text-center text-sm font-extrabold text-[#08271E]">JAMB
+              official website ↗</a>
+            <a href="https://support.jamb.gov.ng/faqs" target="_blank" rel="noopener"
+              class="rounded-full border border-white/20 px-5 py-3 text-center text-sm font-bold text-white hover:bg-white/10">JAMB
+              support / FAQs ↗</a>
+            <a href="https://efacility.jamb.gov.ng/" target="_blank" rel="noopener"
+              class="rounded-full border border-white/20 px-5 py-3 text-center text-sm font-bold text-white hover:bg-white/10">JAMB
+              e-Facility ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="mx-auto max-w-4xl scroll-mt-24 px-4 pb-20 sm:px-6">
+      <div class="text-center">
+        <p class="text-xs font-extrabold uppercase tracking-[.22em] text-emerald-700">QUICK ANSWERS</p>
+        <h2 class="mt-3 text-3xl font-extrabold">First-timer FAQs</h2>
+      </div>
+      <div class="mt-8 space-y-3">
+        <details class="group rounded-2xl border border-[#E5EEE8] bg-white p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">Can a cybercafé
+            register me for JAMB?<span class="text-xl text-emerald-700 transition group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-7 text-[#718078]">JAMB registration must be completed at an accredited CBT
+            registration centre or another centre specifically authorised by JAMB. Do not use an ordinary cybercafé for
+            biometric registration.</p>
+        </details>
+        <details class="group rounded-2xl border border-[#E5EEE8] bg-white p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">Can I use my
+            parent's phone number?<span class="text-xl text-emerald-700 transition group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-7 text-[#718078]">JAMB requires a unique number for each candidate. Use a
+            number you control and can retain, and follow the current JAMB rules about SIM ownership and profile
+            recovery.</p>
+        </details>
+        <details class="group rounded-2xl border border-[#E5EEE8] bg-white p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">What if I am
+            awaiting WAEC or NECO results?<span
+              class="text-xl text-emerald-700 transition group-open:rotate-45">+</span></summary>
+          <p class="mt-3 text-sm leading-7 text-[#718078]">JAMB has allowed candidates to register with awaiting-result
+            status in applicable sessions. Once your result is released, follow JAMB's instructions to upload it to your
+            profile. Confirm the current session's rules.</p>
+        </details>
+        <details class="group rounded-2xl border border-[#E5EEE8] bg-white p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">Does a good JAMB
+            score guarantee admission?<span class="text-xl text-emerald-700 transition group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-7 text-[#718078]">No. Admission also depends on the institution's requirements,
+            course requirements, O'Level subjects and grades, screening process, available spaces and the admission
+            process on CAPS.</p>
+        </details>
+        <details class="group rounded-2xl border border-[#E5EEE8] bg-white p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold">Are the pictures
+            on this guide official JAMB screenshots?<span
+              class="text-xl text-emerald-700 transition group-open:rotate-45">+</span></summary>
+          <p class="mt-3 text-sm leading-7 text-[#718078]">The CBT and registration-centre pictures are real photographs
+            from published reports. The e-Facility image is a third-party screenshot example, and the SMS screen is an
+            original illustration, not a live JAMB screenshot. Always use the live official portal for current screens.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#E5EEE8] bg-white">
+    <div
+      class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-8 text-xs text-[#829088] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <p><b class="text-[#234438]">JAMBREADY</b> · An independent beginner's guide. Not affiliated with JAMB.</p>
+      <p>Always verify session-specific instructions on official JAMB channels.</p>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(text, button) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          const old = button.textContent; button.textContent = 'Copied!';
+          setTimeout(() => button.textContent = old, 1400);
+        }).catch(() => fallbackCopy(text, button));
+      } else fallbackCopy(text, button);
+    }
+    function fallbackCopy(text, button) {
+      const area = document.createElement('textarea'); area.value = text;
+      document.body.appendChild(area); area.select();
+      try { document.execCommand('copy'); button.textContent = 'Copied!'; setTimeout(() => button.textContent = 'Copy', 1400); }
+      catch (e) { button.textContent = 'Select text'; }
+      area.remove();
+    }
+    const checks = [...document.querySelectorAll('#checkItems input[type="checkbox"]')];
+    const progressText = document.getElementById('progressText');
+    const progressBar = document.getElementById('progressBar');
+    const progressMessage = document.getElementById('progressMessage');
+    function updateProgress() {
+      const done = checks.filter(c => c.checked).length;
+      progressText.textContent = `${done} / ${checks.length}`;
+      progressBar.style.width = `${done / checks.length * 100}%`;
+      progressMessage.textContent = done === checks.length ? 'Excellent — you have completed every item!' : done >= 5 ? 'Good progress. Keep moving forward.' : 'Every journey starts with one step.';
+    }
+    checks.forEach(c => c.addEventListener('change', updateProgress));
+    document.getElementById('resetChecklist').addEventListener('click', () => {
+      checks.forEach(c => c.checked = false); updateProgress();
+    });
+    updateProgress();
+  </script>
+</body>
+
+</html>

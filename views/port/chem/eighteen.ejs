@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Organic Chemistry Notes — JAMB & SS3</title>
+    <style>
+        :root {
+            --ink: #172033;
+            --muted: #5b6475;
+            --line: #e2e8f0;
+            --brand: #155eef;
+            --soft: #f3f7ff
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f5f7fb;
+            color: var(--ink);
+            font: 16px/1.72 Inter, Segoe UI, Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(135deg, #102a56, #155eef);
+            color: white;
+            padding: 54px max(22px, calc((100% - 1000px)/2))
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.3rem);
+            line-height: 1.1;
+            margin: 0 0 16px
+        }
+
+        header p {
+            max-width: 760px;
+            color: #e3ebff
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 28px auto;
+            padding: 0 18px 60px
+        }
+
+        .intro,
+        .chapter {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 26px;
+            margin: 18px 0;
+            box-shadow: 0 5px 20px #17203308
+        }
+
+        h2 {
+            font-size: 1.55rem;
+            line-height: 1.25;
+            margin: 0 0 16px;
+            color: #123c7a
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 20px 0 8px;
+            color: #1c3154
+        }
+
+        p {
+            margin: 10px 0
+        }
+
+        li {
+            margin: 5px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+            font-size: .94rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: var(--soft)
+        }
+
+        .callout {
+            background: var(--soft);
+            border-left: 4px solid var(--brand);
+            padding: 14px 16px;
+            border-radius: 8px;
+            margin: 16px 0
+        }
+
+        .toc {
+            columns: 2;
+            gap: 32px
+        }
+
+        .toc a {
+            color: #155eef;
+            text-decoration: none
+        }
+
+        .toc li {
+            break-inside: avoid
+        }
+
+        footer {
+            color: var(--muted);
+            text-align: center;
+            padding: 30px
+        }
+
+        @media(max-width:650px) {
+            .toc {
+                columns: 1
+            }
+
+            .chapter,
+            .intro {
+                padding: 18px
+            }
+
+            table {
+                display: block;
+                overflow-x: auto
+            }
+        }
+
+        @media print {
+            body {
+                background: white
+            }
+
+            .chapter,
+            .intro {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            header {
+                background: #102a56 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Organic Chemistry</h1>
+        <p><b>Complete, extensive study notes for SS3 and JAMB UTME Chemistry</b></p>
+        <p>From the foundations of carbon chemistry through hydrocarbons, functional groups, natural organic compounds,
+            polymers, petroleum, laboratory identification, reaction pathways and exam practice.</p>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>How to use these notes</h2>
+            <p>Study the chapters in order. For each homologous series, learn its functional group, general formula,
+                naming, preparation, physical properties, chemical reactions and characteristic tests. Practise writing
+                balanced equations and predicting products.</p>
+            <div class="callout"><b>Exam focus:</b> Organic chemistry is best understood as a connected reaction map.
+                Learn what each functional group does and how one class can be converted into another.</div>
+            <h2>Contents</h2>
+            <ol class="toc">
+                <li><a href="#c1">1. Introduction to Organic Chemistry</a></li>
+                <li><a href="#c2">2. Sources and Occurrence of Organic Compounds</a></li>
+                <li><a href="#c3">3. Classification of Organic Compounds</a></li>
+                <li><a href="#c4">4. Representation of Organic Molecules</a></li>
+                <li><a href="#c5">5. IUPAC Naming and Basic Nomenclature</a></li>
+                <li><a href="#c6">6. Isomerism</a></li>
+                <li><a href="#c7">7. Purification and Identification of Organic Compounds</a></li>
+                <li><a href="#c8">8. Alkanes</a></li>
+                <li><a href="#c9">9. Alkenes</a></li>
+                <li><a href="#c10">10. Alkynes</a></li>
+                <li><a href="#c11">11. Aromatic Hydrocarbons and Benzene</a></li>
+                <li><a href="#c12">12. Haloalkanes (Halogenoalkanes)</a></li>
+                <li><a href="#c13">13. Alcohols</a></li>
+                <li><a href="#c14">14. Phenols</a></li>
+                <li><a href="#c15">15. Ethers</a></li>
+                <li><a href="#c16">16. Aldehydes and Ketones</a></li>
+                <li><a href="#c17">17. Carboxylic Acids</a></li>
+                <li><a href="#c18">18. Esters and Esterification</a></li>
+                <li><a href="#c19">19. Amines and Amides</a></li>
+                <li><a href="#c20">20. Polymers and Polymerisation</a></li>
+                <li><a href="#c21">21. Natural Organic Compounds: Carbohydrates</a></li>
+                <li><a href="#c22">22. Natural Organic Compounds: Fats and Oils</a></li>
+                <li><a href="#c23">23. Proteins and Amino Acids</a></li>
+                <li><a href="#c24">24. Organic Compounds in Daily Life and Industry</a></li>
+                <li><a href="#c25">25. Petroleum Refining and Petrochemistry</a></li>
+                <li><a href="#c26">26. Qualitative Tests: Functional Groups and Elements</a></li>
+                <li><a href="#c27">27. Important Reaction Pathways and Conversions</a></li>
+                <li><a href="#c28">28. Essential Formulae and Calculations</a></li>
+                <li><a href="#c29">29. Common JAMB Traps and Exam Technique</a></li>
+                <li><a href="#c30">30. Practice Questions with Answers</a></li>
+                <li><a href="#c31">31. Glossary</a></li>
+            </ol>
+        </section>
+        <section class="chapter" id="c1">
+            <h2>1. Introduction to Organic Chemistry</h2>
+            <p><b>Organic chemistry</b> is the branch of chemistry that studies carbon compounds, especially
+                hydrocarbons and their derivatives. Carbon forms an exceptionally large number of compounds because it
+                is tetravalent, forms strong covalent bonds with itself (catenation), and can form single, double and
+                triple bonds.</p>
+            <h3>Why carbon forms so many compounds</h3>
+            <ul>
+                <li><b>Tetravalency:</b> each carbon atom forms four covalent bonds.</li>
+                <li><b>Catenation:</b> carbon atoms join to form long chains, branched chains and rings.</li>
+                <li><b>Multiple bonding:</b> carbon forms C–C, C=C and C≡C bonds.</li>
+                <li><b>Stable covalent bonds:</b> C–C and C–H bonds are sufficiently strong.</li>
+            </ul>
+            <p>Most organic compounds contain carbon and hydrogen; many also contain oxygen, nitrogen, sulphur,
+                phosphorus or halogens. Important exceptions containing carbon but commonly treated as inorganic include
+                carbon monoxide, carbon dioxide, carbonates, hydrogencarbonates and carbides.</p>
+            <h3>Historical note</h3>
+            <p>The old idea that organic compounds could only be made by living organisms was called <i>vitalism</i>. It
+                was challenged when urea was prepared from inorganic ammonium cyanate by Friedrich Wöhler in 1828.</p>
+        </section>
+        <section class="chapter" id="c2">
+            <h2>2. Sources and Occurrence of Organic Compounds</h2>
+            <p>Major natural sources include crude petroleum, natural gas, coal, plants and animals. Petroleum and
+                natural gas formed from ancient organic matter over geological time.</p>
+            <ul>
+                <li><b>Crude oil:</b> a complex mixture of hydrocarbons, separated by fractional distillation.</li>
+                <li><b>Natural gas:</b> mainly methane, with smaller amounts of ethane, propane and other gases.</li>
+                <li><b>Coal:</b> a carbon-rich fossil fuel; destructive distillation produces coke, coal gas and coal
+                    tar.</li>
+                <li><b>Plants:</b> sources of carbohydrates, oils, proteins, cellulose, alkaloids and terpenes.</li>
+                <li><b>Animals:</b> sources of fats, proteins, hormones and other biomolecules.</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c3">
+            <h2>3. Classification of Organic Compounds</h2>
+            <h3>By carbon skeleton</h3>
+            <ul>
+                <li><b>Acyclic/aliphatic:</b> open-chain compounds, straight or branched.</li>
+                <li><b>Alicyclic:</b> cyclic but non-aromatic compounds, e.g. cyclohexane.</li>
+                <li><b>Aromatic:</b> compounds containing an aromatic ring system, e.g. benzene.</li>
+                <li><b>Heterocyclic:</b> rings containing carbon and another element such as N, O or S.</li>
+            </ul>
+            <h3>By saturation</h3>
+            <ul>
+                <li><b>Saturated:</b> carbon atoms are joined by single bonds only, e.g. alkanes.</li>
+                <li><b>Unsaturated:</b> contain at least one C=C or C≡C bond, e.g. alkenes and alkynes.</li>
+            </ul>
+            <h3>Homologous series</h3>
+            <p>A family of organic compounds with the same functional group and general formula, similar chemical
+                properties, and successive members differing by –CH<sub>2</sub>– (relative molecular mass increases by
+                14). Physical properties such as boiling point generally change gradually along the series.</p>
+            <table>
+                <tr>
+                    <th>Series</th>
+                    <th>Functional group / feature</th>
+                    <th>General formula (open-chain)</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Alkanes</td>
+                    <td>C–C single bonds</td>
+                    <td>C<sub>n</sub>H<sub>2n+2</sub></td>
+                    <td>Ethane</td>
+                </tr>
+                <tr>
+                    <td>Alkenes</td>
+                    <td>C=C</td>
+                    <td>C<sub>n</sub>H<sub>2n</sub></td>
+                    <td>Ethene</td>
+                </tr>
+                <tr>
+                    <td>Alkynes</td>
+                    <td>C≡C</td>
+                    <td>C<sub>n</sub>H<sub>2n−2</sub></td>
+                    <td>Ethyne</td>
+                </tr>
+                <tr>
+                    <td>Alcohols</td>
+                    <td>–OH</td>
+                    <td>C<sub>n</sub>H<sub>2n+1</sub>OH</td>
+                    <td>Ethanol</td>
+                </tr>
+                <tr>
+                    <td>Aldehydes</td>
+                    <td>–CHO</td>
+                    <td>C<sub>n</sub>H<sub>2n</sub>O</td>
+                    <td>Ethanal</td>
+                </tr>
+                <tr>
+                    <td>Ketones</td>
+                    <td>&gt;C=O</td>
+                    <td>C<sub>n</sub>H<sub>2n</sub>O</td>
+                    <td>Propanone</td>
+                </tr>
+                <tr>
+                    <td>Carboxylic acids</td>
+                    <td>–COOH</td>
+                    <td>C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td>
+                    <td>Ethanoic acid</td>
+                </tr>
+                <tr>
+                    <td>Esters</td>
+                    <td>–COO–</td>
+                    <td>Often C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td>
+                    <td>Ethyl ethanoate</td>
+                </tr>
+            </table>
+        </section>
+        <section class="chapter" id="c4">
+            <h2>4. Representation of Organic Molecules</h2>
+            <p><b>Molecular formula</b> gives the actual number of each atom, e.g. C<sub>2</sub>H<sub>6</sub>O.
+                <b>Structural/displayed formula</b> shows how atoms are connected. <b>Condensed formula</b> writes
+                groups compactly, e.g. CH<sub>3</sub>CH<sub>2</sub>OH. <b>Skeletal formula</b> uses line ends and
+                corners for carbon atoms; hydrogens attached to carbon are usually omitted.</p>
+            <p>Remember: a carbon atom normally has four bonds; oxygen two; nitrogen three; hydrogen and halogens one.
+            </p>
+        </section>
+        <section class="chapter" id="c5">
+            <h2>5. IUPAC Naming and Basic Nomenclature</h2>
+            <p>IUPAC names identify the longest suitable parent chain, the principal functional group, unsaturation and
+                substituents.</p>
+            <h3>Carbon-chain roots</h3>
+            <p>1 meth-, 2 eth-, 3 prop-, 4 but-, 5 pent-, 6 hex-, 7 hept-, 8 oct-, 9 non-, 10 dec-.</p>
+            <h3>General method</h3>
+            <ol>
+                <li>Choose the longest chain containing the principal functional group and maximum relevant multiple
+                    bonds.</li>
+                <li>Number from the end giving the principal functional group the lowest number; then give multiple
+                    bonds and substituents the lowest possible locants according to priority rules.</li>
+                <li>Name and number substituents (methyl, ethyl, bromo, chloro, etc.). Use di-, tri- or tetra- for
+                    repeated identical substituents.</li>
+                <li>Arrange different prefixes alphabetically (ignore di-, tri- when alphabetising).</li>
+                <li>Use the appropriate suffix: -ane, -ene, -yne, -ol, -al, -one, -oic acid, etc.</li>
+            </ol>
+            <p>Examples: CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub> = propane; CH<sub>2</sub>=CHCH<sub>3</sub> =
+                prop-1-ene (often propene); CH<sub>3</sub>CH(OH)CH<sub>3</sub> = propan-2-ol;
+                CH<sub>3</sub>COCH<sub>3</sub> = propanone; CH<sub>3</sub>CH<sub>2</sub>COOH = propanoic acid.</p>
+        </section>
+        <section class="chapter" id="c6">
+            <h2>6. Isomerism</h2>
+            <p><b>Isomers</b> have the same molecular formula but different arrangements of atoms or different spatial
+                arrangements.</p>
+            <ul>
+                <li><b>Chain isomerism:</b> different carbon skeletons, e.g. butane and 2-methylpropane
+                    (C<sub>4</sub>H<sub>10</sub>).</li>
+                <li><b>Position isomerism:</b> same skeleton and functional group, different position, e.g. but-1-ene
+                    and but-2-ene.</li>
+                <li><b>Functional-group isomerism:</b> same formula, different functional groups, e.g. ethanol and
+                    methoxymethane (C<sub>2</sub>H<sub>6</sub>O).</li>
+                <li><b>Geometrical isomerism:</b> restricted rotation around C=C gives cis/trans or E/Z forms when each
+                    carbon of the double bond has two different groups.</li>
+                <li><b>Optical isomerism:</b> non-superimposable mirror-image molecules, often due to a carbon attached
+                    to four different groups (a chiral centre).</li>
+            </ul>
+            <p>Structural isomers differ in connectivity; stereoisomers have the same connectivity but differ in spatial
+                arrangement.</p>
+        </section>
+        <section class="chapter" id="c7">
+            <h2>7. Purification and Identification of Organic Compounds</h2>
+            <ul>
+                <li><b>Filtration:</b> separates an insoluble solid from a liquid.</li>
+                <li><b>Crystallisation:</b> purifies a soluble solid by dissolving it in minimum hot solvent, filtering
+                    if necessary, cooling to form crystals, then filtering and drying.</li>
+                <li><b>Simple distillation:</b> separates a solvent from dissolved non-volatile substances or liquids
+                    with widely different boiling points.</li>
+                <li><b>Fractional distillation:</b> separates miscible liquids with closer boiling points using a
+                    fractionating column.</li>
+                <li><b>Separating funnel:</b> separates immiscible liquids such as oil and water.</li>
+                <li><b>Steam distillation:</b> isolates volatile, heat-sensitive substances immiscible or sparingly
+                    soluble in water.</li>
+                <li><b>Chromatography:</b> separates components by different affinities for a stationary phase and a
+                    mobile phase.</li>
+            </ul>
+            <p>In paper chromatography, R<sub>f</sub> = distance travelled by solute ÷ distance travelled by solvent
+                front. R<sub>f</sub> is dimensionless and must be measured under the same conditions for comparison.</p>
+            <p>Melting point and boiling point can help assess purity: a pure solid generally has a sharp melting range;
+                impurities often lower and broaden it.</p>
+        </section>
+        <section class="chapter" id="c8">
+            <h2>8. Alkanes</h2>
+            <p>Alkanes are saturated open-chain hydrocarbons with general formula C<sub>n</sub>H<sub>2n+2</sub>.
+                Examples: methane CH<sub>4</sub>, ethane C<sub>2</sub>H<sub>6</sub>, propane C<sub>3</sub>H<sub>8</sub>,
+                butane C<sub>4</sub>H<sub>10</sub>.</p>
+            <h3>Properties</h3>
+            <ul>
+                <li>Non-polar; insoluble in water but soluble in many non-polar organic solvents.</li>
+                <li>Generally less dense than water.</li>
+                <li>Boiling point rises with chain length because intermolecular London forces become stronger.</li>
+                <li>Branching generally lowers boiling point compared with the straight-chain isomer.</li>
+                <li>Relatively unreactive at room temperature; they do not normally decolourise bromine water in the
+                    dark.</li>
+            </ul>
+            <h3>Preparation</h3>
+            <ul>
+                <li>From petroleum/natural gas by separation.</li>
+                <li>Hydrogenation of alkenes: CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub> →
+                    CH<sub>3</sub>CH<sub>3</sub> (Ni catalyst, heat).</li>
+                <li>Decarboxylation of sodium carboxylates with soda lime gives an alkane with one fewer carbon: RCOONa
+                    + NaOH → RH + Na<sub>2</sub>CO<sub>3</sub>.</li>
+            </ul>
+            <h3>Reactions</h3>
+            <p><b>Combustion:</b> complete combustion in excess oxygen gives CO<sub>2</sub> and H<sub>2</sub>O;
+                incomplete combustion gives CO and/or carbon (soot), plus water.</p>
+            <p>CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O.</p>
+            <p><b>Free-radical substitution:</b> methane reacts with chlorine under UV light: CH<sub>4</sub> +
+                Cl<sub>2</sub> → CH<sub>3</sub>Cl + HCl. Further substitution can produce CH<sub>2</sub>Cl<sub>2</sub>,
+                CHCl<sub>3</sub> and CCl<sub>4</sub>. The reaction proceeds by initiation, propagation and termination
+                steps.</p>
+        </section>
+        <section class="chapter" id="c9">
+            <h2>9. Alkenes</h2>
+            <p>Alkenes are unsaturated hydrocarbons containing at least one C=C double bond. Open-chain monoalkenes have
+                formula C<sub>n</sub>H<sub>2n</sub>. The double bond consists of one sigma and one pi bond and prevents
+                free rotation.</p>
+            <h3>Preparation</h3>
+            <ul>
+                <li>Dehydration of alcohols using concentrated H<sub>2</sub>SO<sub>4</sub> or heated aluminium oxide:
+                    ethanol → ethene + water.</li>
+                <li>Cracking of larger hydrocarbons.</li>
+                <li>Dehydrohalogenation of haloalkanes using alcoholic KOH and heat.</li>
+            </ul>
+            <h3>Characteristic reactions: electrophilic addition</h3>
+            <ul>
+                <li><b>Hydrogenation:</b> alkene + H<sub>2</sub> → alkane (Ni/Pt catalyst).</li>
+                <li><b>Halogenation:</b> ethene + Br<sub>2</sub> → 1,2-dibromoethane. Bromine water changes from
+                    orange/brown to colourless; this is a common test for unsaturation.</li>
+                <li><b>Hydrohalogenation:</b> ethene + HCl → chloroethane. For an unsymmetrical alkene, addition often
+                    follows Markovnikov's rule: H attaches to the carbon already bearing more hydrogen atoms, in the
+                    usual ionic addition context.</li>
+                <li><b>Hydration:</b> ethene + steam ⇌ ethanol (acid catalyst, elevated temperature and pressure).</li>
+                <li><b>Oxidation:</b> cold, dilute alkaline/neutral KMnO<sub>4</sub> can form a diol; purple
+                    permanganate is decolourised/brown MnO<sub>2</sub> may form depending on conditions.</li>
+                <li><b>Polymerisation:</b> many alkene molecules join to form an addition polymer, e.g.
+                    nCH<sub>2</sub>=CH<sub>2</sub> → [–CH<sub>2</sub>–CH<sub>2</sub>–]<sub>n</sub> (poly(ethene)).</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c10">
+            <h2>10. Alkynes</h2>
+            <p>Alkynes contain a carbon–carbon triple bond. Open-chain monoalkynes have general formula
+                C<sub>n</sub>H<sub>2n−2</sub>. Ethyne (acetylene), HC≡CH, is the simplest member.</p>
+            <p>Ethyne can be prepared by reacting calcium carbide with water: CaC<sub>2</sub> + 2H<sub>2</sub>O →
+                C<sub>2</sub>H<sub>2</sub> + Ca(OH)<sub>2</sub>. It burns in oxygen; an oxy-acetylene flame is used for
+                metal welding/cutting. Alkynes undergo addition reactions with hydrogen, halogens and hydrogen halides;
+                complete hydrogenation gives alkanes.</p>
+        </section>
+        <section class="chapter" id="c11">
+            <h2>11. Aromatic Hydrocarbons and Benzene</h2>
+            <p>Benzene, C<sub>6</sub>H<sub>6</sub>, is a planar six-carbon ring with delocalised pi electrons. Its equal
+                C–C bond lengths and unusual stability are explained by delocalisation (resonance). It is not accurately
+                described as alternating ordinary single and double bonds.</p>
+            <p>Benzene typically undergoes <b>electrophilic substitution</b> rather than addition because substitution
+                preserves aromatic stability.</p>
+            <ul>
+                <li><b>Nitration:</b> benzene + concentrated HNO<sub>3</sub> → nitrobenzene + water, using concentrated
+                    H<sub>2</sub>SO<sub>4</sub> as catalyst, with warming under controlled conditions.</li>
+                <li><b>Halogenation:</b> benzene + Br<sub>2</sub> → bromobenzene + HBr, using FeBr<sub>3</sub> or iron
+                    catalyst.</li>
+                <li><b>Alkylation:</b> Friedel–Crafts alkylation introduces an alkyl group using a haloalkane and
+                    AlCl<sub>3</sub> catalyst.</li>
+                <li><b>Combustion:</b> burns with a smoky flame due to its high carbon content.</li>
+            </ul>
+            <p>Benzene is toxic and carcinogenic; avoid inhalation and skin contact. It is not a safe household solvent.
+            </p>
+        </section>
+        <section class="chapter" id="c12">
+            <h2>12. Haloalkanes (Halogenoalkanes)</h2>
+            <p>Haloalkanes are formed when one or more hydrogen atoms in an alkane are replaced by F, Cl, Br or I. They
+                are named fluoro-, chloro-, bromo- or iodo- derivatives.</p>
+            <p><b>Nucleophilic substitution:</b> aqueous hydroxide can replace halogen with –OH to form an alcohol, e.g.
+                CH<sub>3</sub>CH<sub>2</sub>Br + OH<sup>−</sup> → CH<sub>3</sub>CH<sub>2</sub>OH + Br<sup>−</sup>.
+                Ethanolic hydroxide under heat tends to favour elimination, producing an alkene.</p>
+            <p>Reactivity generally depends on the carbon–halogen bond strength and structure; for the same alkyl group,
+                iodoalkanes are generally more reactive than bromoalkanes, which are more reactive than chloroalkanes in
+                nucleophilic substitution.</p>
+        </section>
+        <section class="chapter" id="c13">
+            <h2>13. Alcohols</h2>
+            <p>Alcohols contain the hydroxyl group –OH attached to a saturated carbon. Monohydric alkanols have formula
+                C<sub>n</sub>H<sub>2n+1</sub>OH. They are classified as primary, secondary or tertiary according to how
+                many carbon groups are attached to the carbon bearing –OH.</p>
+            <h3>Preparation</h3>
+            <ul>
+                <li>Hydration of alkenes.</li>
+                <li>Fermentation of glucose by yeast: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> →
+                    2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub>, under warm anaerobic conditions.</li>
+                <li>Hydrolysis of haloalkanes with aqueous alkali.</li>
+            </ul>
+            <h3>Properties and reactions</h3>
+            <ul>
+                <li>Lower alcohols are miscible with water because of hydrogen bonding; solubility generally decreases
+                    as the hydrocarbon chain grows.</li>
+                <li>Combustion produces CO<sub>2</sub> and water if complete.</li>
+                <li>Reaction with sodium produces hydrogen: 2C<sub>2</sub>H<sub>5</sub>OH + 2Na →
+                    2C<sub>2</sub>H<sub>5</sub>ONa + H<sub>2</sub>.</li>
+                <li>Oxidation: primary alcohol → aldehyde → carboxylic acid; secondary alcohol → ketone; tertiary
+                    alcohols resist oxidation under mild conditions.</li>
+                <li>Dehydration gives an alkene.</li>
+                <li>Esterification: alcohol + carboxylic acid ⇌ ester + water (concentrated H<sub>2</sub>SO<sub>4</sub>,
+                    heat).</li>
+            </ul>
+            <p><b>Ethanol:</b> used as a solvent, fuel, antiseptic ingredient and chemical feedstock. Fermentation is
+                suitable for dilute ethanol; fractional distillation concentrates it but cannot by itself produce
+                completely water-free ethanol because ethanol and water form an azeotrope.</p>
+        </section>
+        <section class="chapter" id="c14">
+            <h2>14. Phenols</h2>
+            <p>Phenols have an –OH group attached directly to an aromatic ring. They are more acidic than ordinary
+                alcohols because the phenoxide ion is resonance-stabilised. Phenol reacts with sodium and with sodium
+                hydroxide to form salts; ordinary alcohols do not react with aqueous NaOH in the same way.</p>
+            <p>Phenol gives a coloured complex with neutral iron(III) chloride (often violet/purple) and can decolourise
+                bromine water, producing a white precipitate of 2,4,6-tribromophenol. Phenol is corrosive/toxic and must
+                be handled carefully.</p>
+        </section>
+        <section class="chapter" id="c15">
+            <h2>15. Ethers</h2>
+            <p>Ethers have the general structure R–O–R′. They are named as alkoxyalkanes in systematic nomenclature; for
+                example CH<sub>3</sub>OCH<sub>2</sub>CH<sub>3</sub> is methoxyethane. Ethers are relatively unreactive,
+                volatile and useful as solvents. They cannot hydrogen-bond to one another as alcohols do, so their
+                boiling points are generally lower than those of isomeric alcohols.</p>
+        </section>
+        <section class="chapter" id="c16">
+            <h2>16. Aldehydes and Ketones</h2>
+            <p>Both contain the carbonyl group C=O. Aldehydes have –CHO at the end of a chain; ketones have a carbonyl
+                carbon bonded to two carbon groups.</p>
+            <h3>Preparation</h3>
+            <p>Controlled oxidation of a primary alcohol gives an aldehyde; oxidation of a secondary alcohol gives a
+                ketone.</p>
+            <h3>Tests and reactions</h3>
+            <ul>
+                <li><b>2,4-DNPH (Brady's reagent):</b> aldehydes and ketones give a yellow/orange precipitate,
+                    indicating a carbonyl group.</li>
+                <li><b>Tollens' reagent:</b> aldehydes give a silver mirror (or grey silver deposit); most ketones do
+                    not.</li>
+                <li><b>Fehling's/Benedict's solution:</b> many aliphatic aldehydes reduce blue Cu<sup>2+</sup> to
+                    brick-red Cu<sub>2</sub>O on warming; ordinary ketones do not.</li>
+                <li><b>Oxidation:</b> aldehydes oxidise readily to carboxylic acids; ketones resist mild oxidation.</li>
+                <li><b>Reduction:</b> aldehydes form primary alcohols; ketones form secondary alcohols.</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c17">
+            <h2>17. Carboxylic Acids</h2>
+            <p>Carboxylic acids contain –COOH. Lower members are weak acids, partially ionising in water. Their acidity
+                is due to stabilisation of the carboxylate ion by resonance.</p>
+            <h3>Properties and reactions</h3>
+            <ul>
+                <li>Turn blue litmus red; react with reactive metals to release hydrogen.</li>
+                <li>React with bases/alkalis to form salts and water.</li>
+                <li>React with carbonates/hydrogencarbonates to release CO<sub>2</sub> (effervescence).</li>
+                <li>React with alcohols to form esters and water (reversible esterification).</li>
+                <li>Can be prepared by oxidation of primary alcohols or aldehydes.</li>
+            </ul>
+            <p>Example: 2CH<sub>3</sub>COOH + Na<sub>2</sub>CO<sub>3</sub> → 2CH<sub>3</sub>COONa + H<sub>2</sub>O +
+                CO<sub>2</sub>.</p>
+        </section>
+        <section class="chapter" id="c18">
+            <h2>18. Esters and Esterification</h2>
+            <p>Esters contain the –COO– linkage, with structure RCOOR′. They are commonly formed by heating a carboxylic
+                acid with an alcohol in the presence of concentrated sulphuric acid. The reaction is reversible.</p>
+            <p>Example: CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>
+                + H<sub>2</sub>O. Ethanoic acid + ethanol gives ethyl ethanoate.</p>
+            <p>Many esters have pleasant fruity odours and are used in flavourings, fragrances and solvents. Esters can
+                be hydrolysed by acids or alkalis; alkaline hydrolysis of fats/oils is called saponification.</p>
+        </section>
+        <section class="chapter" id="c19">
+            <h2>19. Amines and Amides</h2>
+            <p><b>Amines</b> are derivatives of ammonia in which one or more hydrogen atoms are replaced by carbon
+                groups: primary RNH<sub>2</sub>, secondary R<sub>2</sub>NH, tertiary R<sub>3</sub>N. The nitrogen lone
+                pair makes many amines weak bases; they react with acids to form ammonium salts.</p>
+            <p><b>Amides</b> contain the –CONH<sub>2</sub> group (or substituted forms). They can be formed from
+                carboxylic acid derivatives and ammonia/amines. The peptide link in proteins is an amide linkage.</p>
+        </section>
+        <section class="chapter" id="c20">
+            <h2>20. Polymers and Polymerisation</h2>
+            <p>A polymer is a very large molecule made from repeating smaller units called monomers.</p>
+            <h3>Addition polymerisation</h3>
+            <p>Unsaturated monomers (often alkenes) join without eliminating a small molecule. Examples: ethene →
+                poly(ethene); propene → poly(propene); chloroethene → PVC; tetrafluoroethene → PTFE.</p>
+            <h3>Condensation polymerisation</h3>
+            <p>Monomers with two functional groups join with elimination of a small molecule, commonly water or HCl.
+                Examples include polyesters and polyamides (nylon).</p>
+            <table>
+                <tr>
+                    <th>Polymer</th>
+                    <th>Monomer(s)</th>
+                    <th>Uses</th>
+                </tr>
+                <tr>
+                    <td>Poly(ethene)</td>
+                    <td>Ethene</td>
+                    <td>Bags, bottles, insulation</td>
+                </tr>
+                <tr>
+                    <td>Poly(propene)</td>
+                    <td>Propene</td>
+                    <td>Ropes, containers, fibres</td>
+                </tr>
+                <tr>
+                    <td>PVC</td>
+                    <td>Chloroethene</td>
+                    <td>Pipes, cable insulation</td>
+                </tr>
+                <tr>
+                    <td>PTFE</td>
+                    <td>Tetrafluoroethene</td>
+                    <td>Non-stick and chemical-resistant coatings</td>
+                </tr>
+                <tr>
+                    <td>Nylon</td>
+                    <td>Diamine + dicarboxylic acid (or suitable derivatives)</td>
+                    <td>Textiles, ropes, engineering parts</td>
+                </tr>
+                <tr>
+                    <td>Polyester</td>
+                    <td>Diol + dicarboxylic acid (or derivatives)</td>
+                    <td>Clothing, bottles</td>
+                </tr>
+            </table>
+            <p>Environmental concerns include persistence, litter, microplastics and fossil-resource use. Solutions
+                include reduction, reuse, recycling, suitable biodegradable materials and improved waste management.</p>
+        </section>
+        <section class="chapter" id="c21">
+            <h2>21. Natural Organic Compounds: Carbohydrates</h2>
+            <p>Carbohydrates are polyhydroxy aldehydes or ketones, or substances that yield them on hydrolysis. They
+                contain carbon, hydrogen and oxygen; the approximate hydrogen:oxygen ratio is often 2:1 but not
+                universal.</p>
+            <ul>
+                <li><b>Monosaccharides:</b> cannot be hydrolysed into simpler carbohydrates; examples glucose and
+                    fructose.</li>
+                <li><b>Disaccharides:</b> two monosaccharides joined by a glycosidic bond; examples sucrose, maltose and
+                    lactose.</li>
+                <li><b>Polysaccharides:</b> long chains; examples starch, glycogen and cellulose.</li>
+            </ul>
+            <p><b>Glucose</b> is a major respiratory fuel. <b>Starch</b> stores energy in plants; iodine gives a
+                blue-black colour. <b>Glycogen</b> stores glucose in animals. <b>Cellulose</b> forms plant cell walls
+                and is not digested by human enzymes.</p>
+            <p>Reducing sugars such as glucose and maltose can reduce Benedict's/Fehling's reagent on heating, giving a
+                green/yellow/orange to brick-red precipitate depending on concentration. Sucrose is non-reducing unless
+                hydrolysed.</p>
+        </section>
+        <section class="chapter" id="c22">
+            <h2>22. Natural Organic Compounds: Fats and Oils</h2>
+            <p>Fats and oils are mainly triglycerides: esters formed from glycerol and three fatty acids. Fats are
+                usually more solid at room temperature and oils more liquid; the degree of unsaturation strongly affects
+                melting point.</p>
+            <ul>
+                <li><b>Hydrolysis:</b> triglycerides split into glycerol and fatty acids.</li>
+                <li><b>Saponification:</b> alkaline hydrolysis with NaOH/KOH produces glycerol and soap (salts of fatty
+                    acids).</li>
+                <li><b>Hydrogenation:</b> adds hydrogen to C=C bonds in unsaturated oils, increasing saturation and
+                    often making them more solid.</li>
+                <li><b>Rancidity:</b> spoilage by oxidation or hydrolysis, causing unpleasant smell/taste.</li>
+            </ul>
+            <p>Soap molecules have a hydrophilic ionic head and a hydrophobic hydrocarbon tail; they form micelles that
+                help disperse grease in water. Soap forms scum with Ca<sup>2+</sup>/Mg<sup>2+</sup> in hard water;
+                synthetic detergents generally work better in hard water.</p>
+        </section>
+        <section class="chapter" id="c23">
+            <h2>23. Proteins and Amino Acids</h2>
+            <p>Proteins are polymers of amino acids linked by peptide (amide) bonds. An amino acid generally contains
+                –NH<sub>2</sub> and –COOH groups. Protein structure is described at primary, secondary, tertiary and
+                quaternary levels.</p>
+            <p>Proteins are needed for growth, tissue repair, enzymes, transport and immune functions. Heat, extreme pH
+                and some chemicals can denature proteins, disrupting their three-dimensional structure.</p>
+            <p><b>Biuret test:</b> in alkaline solution, copper(II) ions give a violet/purple colour with peptide bonds.
+                <b>Xanthoproteic test:</b> concentrated nitric acid gives yellow/orange colour with proteins containing
+                aromatic amino acids (handle acid with care).</p>
+        </section>
+        <section class="chapter" id="c24">
+            <h2>24. Organic Compounds in Daily Life and Industry</h2>
+            <ul>
+                <li><b>Fuels:</b> methane, LPG, petrol, kerosene, diesel, ethanol and biodiesel.</li>
+                <li><b>Solvents:</b> ethanol, propanone and ethyl ethanoate.</li>
+                <li><b>Medicines:</b> many pharmaceuticals are organic molecules; never infer safe use from a chemical
+                    class.</li>
+                <li><b>Soaps and detergents:</b> cleaning agents based on fatty-acid salts or synthetic surfactants.
+                </li>
+                <li><b>Dyes and pigments:</b> colourants used in textiles, inks and paints.</li>
+                <li><b>Agrochemicals:</b> pesticides and herbicides; correct handling and environmental controls are
+                    essential.</li>
+                <li><b>Food materials:</b> carbohydrates, proteins, fats, vitamins, flavours and preservatives.</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c25">
+            <h2>25. Petroleum Refining and Petrochemistry</h2>
+            <p>Crude petroleum is separated in a fractionating column. Heated crude enters the column; vapours rise and
+                condense at different levels according to boiling ranges. Fractions are mixtures, not pure compounds.
+            </p>
+            <table>
+                <tr>
+                    <th>Fraction (approximate order)</th>
+                    <th>Typical use</th>
+                </tr>
+                <tr>
+                    <td>Refinery gases</td>
+                    <td>Cooking/heating fuel, petrochemical feedstock</td>
+                </tr>
+                <tr>
+                    <td>Petrol/gasoline</td>
+                    <td>Motor fuel</td>
+                </tr>
+                <tr>
+                    <td>Naphtha</td>
+                    <td>Petrochemical feedstock</td>
+                </tr>
+                <tr>
+                    <td>Kerosene</td>
+                    <td>Jet fuel and heating</td>
+                </tr>
+                <tr>
+                    <td>Diesel/gas oil</td>
+                    <td>Diesel engines</td>
+                </tr>
+                <tr>
+                    <td>Lubricating fractions</td>
+                    <td>Lubricants and waxes</td>
+                </tr>
+                <tr>
+                    <td>Residue/bitumen</td>
+                    <td>Road surfacing and roofing</td>
+                </tr>
+            </table>
+            <p><b>Cracking</b> breaks long-chain hydrocarbons into shorter alkanes and alkenes using heat, sometimes a
+                catalyst. It increases the supply of useful lighter fuels and alkenes for polymer manufacture.
+                <b>Reforming</b> rearranges hydrocarbons to improve petrol quality and produce aromatic
+                compounds/hydrogen.</p>
+            <p>Combustion of fossil fuels releases CO<sub>2</sub>; incomplete combustion can release CO and soot;
+                sulphur compounds can form SO<sub>2</sub>. Emissions contribute to climate change, air pollution and
+                acid deposition.</p>
+        </section>
+        <section class="chapter" id="c26">
+            <h2>26. Qualitative Tests: Functional Groups and Elements</h2>
+            <table>
+                <tr>
+                    <th>Test/reagent</th>
+                    <th>Positive observation</th>
+                    <th>What it suggests</th>
+                </tr>
+                <tr>
+                    <td>Bromine water, room temperature, away from UV</td>
+                    <td>Orange/brown to colourless</td>
+                    <td>C=C/C≡C unsaturation (not fully specific)</td>
+                </tr>
+                <tr>
+                    <td>Acidified dichromate, warm</td>
+                    <td>Orange to green</td>
+                    <td>Oxidisable alcohol/aldehyde; distinguish with further tests</td>
+                </tr>
+                <tr>
+                    <td>2,4-DNPH</td>
+                    <td>Yellow/orange precipitate</td>
+                    <td>Aldehyde or ketone carbonyl</td>
+                </tr>
+                <tr>
+                    <td>Tollens' reagent, warm gently</td>
+                    <td>Silver mirror/grey silver</td>
+                    <td>Aldehyde (also some other reducing compounds)</td>
+                </tr>
+                <tr>
+                    <td>Fehling's solution, warm</td>
+                    <td>Brick-red precipitate</td>
+                    <td>Many aliphatic aldehydes/reducing sugars</td>
+                </tr>
+                <tr>
+                    <td>NaHCO<sub>3</sub></td>
+                    <td>Effervescence; CO<sub>2</sub> turns limewater milky</td>
+                    <td>Carboxylic acid</td>
+                </tr>
+                <tr>
+                    <td>Neutral FeCl<sub>3</sub></td>
+                    <td>Violet/blue/green colour in many cases</td>
+                    <td>Phenol (not universal for every phenol)</td>
+                </tr>
+                <tr>
+                    <td>Iodine solution</td>
+                    <td>Blue-black</td>
+                    <td>Starch</td>
+                </tr>
+                <tr>
+                    <td>Benedict's solution, heat</td>
+                    <td>Green to brick-red precipitate</td>
+                    <td>Reducing sugar</td>
+                </tr>
+                <tr>
+                    <td>Biuret reagents</td>
+                    <td>Violet</td>
+                    <td>Protein/peptide bonds</td>
+                </tr>
+            </table>
+            <p>Elemental tests may involve specialised procedures for nitrogen, sulphur and halogens. In school-level
+                organic analysis, sodium fusion (Lassaigne's test) can convert covalently bound elements into ionic
+                salts for subsequent tests. It involves reactive molten sodium and must only be performed by trained
+                personnel in a properly equipped laboratory; do not attempt it at home.</p>
+        </section>
+        <section class="chapter" id="c27">
+            <h2>27. Important Reaction Pathways and Conversions</h2>
+            <p>Learn to connect functional groups rather than memorising isolated equations.</p>
+            <ul>
+                <li>Alkane → haloalkane: substitution with halogen under UV.</li>
+                <li>Haloalkane → alcohol: aqueous hydroxide, heat.</li>
+                <li>Haloalkane → alkene: alcoholic hydroxide, heat.</li>
+                <li>Alcohol → alkene: dehydration.</li>
+                <li>Alkene → alkane: hydrogenation.</li>
+                <li>Alkene → alcohol: hydration.</li>
+                <li>Primary alcohol → aldehyde → carboxylic acid: controlled then further oxidation.</li>
+                <li>Secondary alcohol → ketone: oxidation.</li>
+                <li>Carboxylic acid + alcohol ⇌ ester + water: acid-catalysed esterification.</li>
+                <li>Ester → carboxylate salt + alcohol: alkaline hydrolysis.</li>
+                <li>Alkene → addition polymer: polymerisation.</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c28">
+            <h2>28. Essential Formulae and Calculations</h2>
+            <ul>
+                <li>Alkane: C<sub>n</sub>H<sub>2n+2</sub>; alkene: C<sub>n</sub>H<sub>2n</sub>; alkyne:
+                    C<sub>n</sub>H<sub>2n−2</sub>.</li>
+                <li>Degree of unsaturation (DBE) for formula C<sub>c</sub>H<sub>h</sub>N<sub>n</sub>X<sub>x</sub>: DBE =
+                    (2c + 2 + n − h − x)/2. Oxygen and sulphur are ignored. One ring or one double bond contributes 1;
+                    one triple bond contributes 2.</li>
+                <li>Percentage composition = (mass of element in one mole of compound ÷ molar mass) × 100%.</li>
+                <li>Empirical formula: convert element masses/percentages to moles, divide by the smallest, then obtain
+                    the simplest whole-number ratio.</li>
+                <li>For gas combustion analysis, use balanced equations and mole ratios; remember CO<sub>2</sub>
+                    identifies carbon and H<sub>2</sub>O identifies hydrogen in the sample.</li>
+            </ul>
+            <h3>Worked example: empirical formula</h3>
+            <p>A compound contains 40.0% C, 6.7% H and 53.3% O. Assume 100 g: C = 40/12 = 3.33 mol; H = 6.7/1 = 6.7 mol;
+                O = 53.3/16 = 3.33 mol. Divide by 3.33: C:H:O ≈ 1:2:1. Empirical formula = CH<sub>2</sub>O.</p>
+            <h3>Worked example: DBE</h3>
+            <p>For C<sub>4</sub>H<sub>6</sub>, DBE = (2×4 + 2 − 6)/2 = 2. It could contain two double bonds, one triple
+                bond, or a ring plus a double bond (among other possibilities).</p>
+        </section>
+        <section class="chapter" id="c29">
+            <h2>29. Common JAMB Traps and Exam Technique</h2>
+            <ul>
+                <li>Do not confuse a homologous series with an isomer series: homologues differ by CH<sub>2</sub>;
+                    isomers share a molecular formula.</li>
+                <li>Do not say all carbon compounds are organic: CO, CO<sub>2</sub>, carbonates and carbides are
+                    standard exceptions.</li>
+                <li>Alkanes do not normally decolourise bromine water without UV; alkenes do by addition.</li>
+                <li>Both aldehydes and ketones react with 2,4-DNPH; Tollens' reagent distinguishes most aldehydes from
+                    ordinary ketones.</li>
+                <li>Primary alcohol oxidation can continue from aldehyde to acid; distil the aldehyde as it forms to
+                    limit further oxidation.</li>
+                <li>Carboxylic acids react with hydrogencarbonates to release CO<sub>2</sub>; alcohols do not.</li>
+                <li>Polymerisation: addition polymerisation does not eliminate a small molecule; condensation
+                    polymerisation does.</li>
+                <li>In ester naming, name the alkyl group from the alcohol first, then the carboxylate part: ethanol +
+                    ethanoic acid gives ethyl ethanoate.</li>
+                <li>Fractional distillation separates crude-oil fractions by boiling range; cracking chemically breaks
+                    molecules.</li>
+            </ul>
+        </section>
+        <section class="chapter" id="c30">
+            <h2>30. Practice Questions with Answers</h2>
+            <ol>
+                <li>What property allows carbon atoms to form long chains? <b>Answer:</b> Catenation.</li>
+                <li>Give the general formula of an open-chain alkane. <b>Answer:</b> C<sub>n</sub>H<sub>2n+2</sub>.</li>
+                <li>Which reagent is commonly used to test for unsaturation? <b>Answer:</b> Bromine water; it is
+                    decolourised by an alkene under suitable conditions.</li>
+                <li>What is the product of complete hydrogenation of ethene? <b>Answer:</b> Ethane.</li>
+                <li>What is the functional group of an alcohol? <b>Answer:</b> –OH.</li>
+                <li>Which test gives a silver mirror with an aldehyde? <b>Answer:</b> Tollens' test.</li>
+                <li>What is formed when ethanol is oxidised completely under suitable conditions? <b>Answer:</b>
+                    Ethanoic acid.</li>
+                <li>What are the products of esterification? <b>Answer:</b> An ester and water.</li>
+                <li>What is the monomer of poly(ethene)? <b>Answer:</b> Ethene.</li>
+                <li>Which carbohydrate gives a blue-black colour with iodine? <b>Answer:</b> Starch.</li>
+                <li>What is the main component of natural gas? <b>Answer:</b> Methane.</li>
+                <li>What is the purpose of cracking? <b>Answer:</b> To break large hydrocarbons into smaller, more
+                    useful molecules, including alkenes.</li>
+                <li>Give the molecular formula of benzene. <b>Answer:</b> C<sub>6</sub>H<sub>6</sub>.</li>
+                <li>Why are lower alcohols soluble in water? <b>Answer:</b> Their –OH groups form hydrogen bonds with
+                    water.</li>
+                <li>What is saponification? <b>Answer:</b> Alkaline hydrolysis of fats/oils to produce glycerol and
+                    soap.</li>
+                <li>What is the empirical formula of a compound with 24 g C and 4 g H only? <b>Answer:</b> C:H moles =
+                    24/12 : 4/1 = 2:4 = 1:2, so CH<sub>2</sub>.</li>
+                <li>Classify butan-2-ol. <b>Answer:</b> Secondary alcohol.</li>
+                <li>What is the difference between addition and condensation polymerisation? <b>Answer:</b> Addition
+                    joins unsaturated monomers without loss of a small molecule; condensation eliminates one.</li>
+                <li>Which functional group is present in ethanoic acid? <b>Answer:</b> Carboxyl, –COOH.</li>
+                <li>Why does benzene prefer substitution to addition? <b>Answer:</b> Substitution preserves the
+                    stabilised aromatic pi-electron system.</li>
+            </ol>
+        </section>
+        <section class="chapter" id="c31">
+            <h2>31. Glossary</h2>
+            <p><b>Aliphatic:</b> open-chain or non-aromatic carbon framework. <b>Aromatic:</b> conjugated cyclic system
+                with aromatic stabilisation. <b>Functional group:</b> atom or group responsible for characteristic
+                reactions. <b>Homologue:</b> member of a homologous series. <b>Isomer:</b> same molecular formula,
+                different arrangement. <b>Monomer:</b> small molecule capable of joining into a polymer. <b>Polymer:</b>
+                macromolecule made of repeating units. <b>Hydrolysis:</b> bond breaking by reaction with water.
+                <b>Oxidation:</b> in organic chemistry often gain of oxygen, loss of hydrogen, or increase in oxidation
+                state. <b>Reduction:</b> often gain of hydrogen, loss of oxygen, or decrease in oxidation state.
+                <b>Electrophile:</b> electron-pair acceptor. <b>Nucleophile:</b> electron-pair donor. <b>Cracking:</b>
+                decomposition of large hydrocarbons into smaller molecules.</p>
+        </section>
+    </main>
+    <footer>Prepared as a self-contained offline HTML study resource. Always follow your teacher's syllabus and
+        laboratory safety instructions.</footer>
+</body>
+
+</html>

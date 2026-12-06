@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sequences and Series | SS3 Mathematics</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f3f6fb;
+            color: #172033;
+            font: 16px/1.72 Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(120deg, #102b57, #1d5db4);
+            color: #fff;
+            padding: 38px 20px
+        }
+
+        header div,
+        main {
+            max-width: 950px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.15
+        }
+
+        header p {
+            color: #e6efff
+        }
+
+        .wrap {
+            max-width: 950px;
+            margin: auto;
+            padding: 22px 14px 60px
+        }
+
+        .panel,
+        .topic {
+            background: #fff;
+            border: 1px solid #dce3ee;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+            box-shadow: 0 4px 14px #14294b0a
+        }
+
+        h2 {
+            color: #153e79;
+            border-bottom: 2px solid #eef4ff;
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: #1d4f91;
+            margin: 22px 0 7px
+        }
+
+        .formula {
+            background: #eef4ff;
+            border-left: 4px solid #174ea6;
+            padding: 12px 15px;
+            margin: 12px 0;
+            font-weight: bold
+        }
+
+        .example {
+            background: #f8fafc;
+            border: 1px solid #dce3ee;
+            border-radius: 8px;
+            padding: 13px 15px;
+            margin: 12px 0
+        }
+
+        .answer {
+            background: #eaf7ef;
+            padding: 9px 12px;
+            border-radius: 6px;
+            margin-top: 7px
+        }
+
+        .warning {
+            background: #fff5e6;
+            border-left: 4px solid #d98b20;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0
+        }
+
+        td,
+        th {
+            border: 1px solid #dce3ee;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eef4ff
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px
+        }
+
+        nav a {
+            color: #174ea6;
+            background: #f5f8ff;
+            border: 1px solid #dce3ee;
+            border-radius: 20px;
+            padding: 6px 10px;
+            text-decoration: none;
+            font-size: .9rem
+        }
+
+        footer {
+            color: #647084;
+            text-align: center;
+            padding: 25px
+        }
+
+        @media(max-width:600px) {
+
+            .panel,
+            .topic {
+                padding: 15px
+            }
+
+            table {
+                font-size: .84rem
+            }
+        }
+
+        @media print {
+            body {
+                background: white
+            }
+
+            .panel,
+            .topic {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            nav {
+                display: none
+            }
+
+            header {
+                background: white;
+                color: black;
+                padding: 10px
+            }
+
+            header p {
+                color: #333
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div><small>SS3 MATHEMATICS • COMPLETE STUDY NOTE</small>
+            <h1>Sequences and Series</h1>
+            <p>Patterns, arithmetic and geometric progressions, nth terms, sums, means, quadratic sequences, sigma
+                notation and applications.</p>
+        </div>
+    </header>
+    <main class="wrap">
+        <div class="panel">
+            <h2>How to study</h2>
+            <p>Read the definitions, understand each rule, follow the worked examples step by step, then attempt the
+                revision questions. This standalone HTML file includes its own CSS and requires no external framework or
+                internet connection.</p>
+        </div>
+        <div class="panel">
+            <h2>Contents</h2>
+            <nav><a href="#s1">Meaning of a sequence and a series</a><a href="#s2">Recognising patterns and finding
+                    missing terms</a><a href="#s3">Arithmetic progression (AP) and common difference</a><a
+                    href="#s4">Nth term of an AP</a><a href="#s5">Sum of a finite AP</a><a href="#s6">Arithmetic
+                    means</a><a href="#s7">Geometric progression (GP) and common ratio</a><a href="#s8">Nth term of a
+                    GP</a><a href="#s9">Sum of a finite GP</a><a href="#s10">Sum to infinity of a GP</a><a
+                    href="#s11">Geometric means</a><a href="#s12">Quadratic and other special sequences</a><a
+                    href="#s13">Sigma notation and sums</a><a href="#s14">Applications of sequences and series</a><a
+                    href="#s15">Choosing a formula and common errors</a><a href="#s16">Formula summary</a><a
+                    href="#s17">Revision questions with answers</a></nav>
+        </div>
+        <section class="topic" id="s1">
+            <h2>1. Meaning of a sequence and a series</h2>
+            <p>A <b>sequence</b> is an ordered list of numbers arranged according to a rule. Each number is a
+                <b>term</b>. The first term is often a; the nth term is Tₙ or uₙ. A <b>series</b> is the sum of the
+                terms of a sequence.</p>
+            <p>Example: 2, 5, 8, 11 is a sequence; 2+5+8+11 is its series. A finite sequence has a last term; an
+                infinite sequence continues indefinitely.</p>
+            <div class="example"><b>Example:</b> In 4, 7, 10, 13, ... the terms increase by 3. The fourth term is 13.
+            </div>
+        </section>
+        <section class="topic" id="s2">
+            <h2>2. Recognising patterns and finding missing terms</h2>
+            <p>Compare consecutive terms. A constant difference suggests an arithmetic progression (AP); a constant
+                ratio suggests a geometric progression (GP). Constant second differences often indicate a quadratic
+                sequence. Other patterns include squares, cubes, alternating signs and Fibonacci-type rules.</p>
+            <div class="example"><b>Example 1:</b> 5, 9, __, 17, 21. Difference is +4.<div class="answer">Missing term =
+                    <b>13</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> 2, 6, 18, 54, ... Multiply by 3 each time.<div class="answer">Next
+                    terms = <b>162, 486</b>.</div>
+            </div>
+            <div class="example"><b>Example 3:</b> 1, 4, 9, 16, 25 are square numbers; next is <b>36</b>.</div>
+        </section>
+        <section class="topic" id="s3">
+            <h2>3. Arithmetic progression (AP) and common difference</h2>
+            <p>An <b>arithmetic progression</b> is a sequence in which the difference between consecutive terms is
+                constant. This is the common difference d.</p>
+            <div class="formula">d = second term − first term</div>
+            <p>General pattern: a, a+d, a+2d, a+3d, ...</p>
+            <div class="example"><b>Example:</b> For 7, 11, 15, 19, ... the first term a=7 and d=4. A decreasing AP has
+                a negative common difference, e.g. 20, 17, 14, ... has d=−3.</div>
+        </section>
+        <section class="topic" id="s4">
+            <h2>4. Nth term of an AP</h2>
+            <div class="formula">Tₙ = a + (n − 1)d</div>
+            <p>a is the first term, d the common difference and n the position.</p>
+            <div class="example"><b>Example 1:</b> Find the 20th term of 7, 11, 15, 19, ...<br>a=7,d=4,n=20.<div
+                    class="answer">T₂₀=7+19(4)=<b>83</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Which term of 3, 8, 13, 18, ... is 78?<br>78=3+(n−1)5; 75=5(n−1);
+                n=16.<div class="answer"><b>16th term</b>.</div>
+            </div>
+            <div class="example"><b>Example 3:</b> 5th term is 18 and 12th term is 46. a+4d=18; a+11d=46. Subtract:
+                7d=28, d=4; a=2.<div class="answer"><b>a=2, d=4</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s5">
+            <h2>5. Sum of a finite AP</h2>
+            <p>The sum of the first n terms is Sₙ. If l is the last term:</p>
+            <div class="formula">Sₙ = n/2(a + l)</div>
+            <p>Since l=a+(n−1)d, the other form is:</p>
+            <div class="formula">Sₙ = n/2[2a + (n−1)d]</div>
+            <div class="example"><b>Example 1:</b> Find the sum of the first 20 terms of 3, 7, 11, 15,
+                ...<br>a=3,d=4,n=20.<div class="answer">S₂₀=10[6+76]=<b>820</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Sum all multiples of 5 from 5 to 100. There are 20 terms.<div
+                    class="answer">S=20/2(5+100)=<b>1,050</b>.</div>
+            </div>
+            <div class="example"><b>Example 3:</b> a=4,d=3 and Sₙ=175. 175=n/2[8+3(n−1)]; 3n²+5n−350=0=(3n+35)(n−10).
+                <div class="answer">Positive solution: <b>n=10</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s6">
+            <h2>6. Arithmetic means</h2>
+            <p>An <b>arithmetic mean</b> inserted between two values makes the terms an AP. For one mean between p and
+                q:</p>
+            <div class="formula">A.M. = (p + q)/2</div>
+            <div class="example"><b>Example 1:</b> Insert one mean between 8 and 20.<div class="answer">
+                    (8+20)/2=<b>14</b>; sequence 8,14,20.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Insert three means between 4 and 20. There are four equal gaps,
+                d=(20−4)/4=4.<div class="answer">Means: <b>8, 12, 16</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s7">
+            <h2>7. Geometric progression (GP) and common ratio</h2>
+            <p>A <b>geometric progression</b> is a sequence in which each term after the first is obtained by
+                multiplying the previous term by a fixed number r, the common ratio.</p>
+            <div class="formula">r = second term ÷ first term</div>
+            <p>Pattern: a, ar, ar², ar³, ...</p>
+            <div class="example"><b>Example:</b> 2, 6, 18, 54, ... has r=3. A GP may decrease or alternate in sign, e.g.
+                8, −4, 2, −1, ... has r=−1/2.</div>
+        </section>
+        <section class="topic" id="s8">
+            <h2>8. Nth term of a GP</h2>
+            <div class="formula">Tₙ = arⁿ⁻¹</div>
+            <p>a is the first term, r is the common ratio and n is the position.</p>
+            <div class="example"><b>Example 1:</b> Find the 7th term of 2, 6, 18, 54, ...<div class="answer">
+                    T₇=2×3⁶=<b>1,458</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Which term of 5,10,20,40,... is 640? 640=5×2ⁿ⁻¹; 128=2⁷, so n−1=7.
+                <div class="answer"><b>8th term</b>.</div>
+            </div>
+            <div class="example"><b>Example 3:</b> Second term=12, fifth term=324, positive r. ar=12 and ar⁴=324; divide
+                to get r³=27, r=3; a=4.<div class="answer"><b>a=4, r=3</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s9">
+            <h2>9. Sum of a finite GP</h2>
+            <div class="formula">Sₙ = a(rⁿ − 1)/(r − 1), r ≠ 1</div>
+            <p>Equivalently Sₙ=a(1−rⁿ)/(1−r). If r=1, Sₙ=na.</p>
+            <div class="example"><b>Example 1:</b> Sum first 6 terms of 3,6,12,24,...<div class="answer">
+                    S₆=3(2⁶−1)/(2−1)=<b>189</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Find 81+27+9+3+1. a=81,r=1/3,n=5.<div class="answer">
+                    S₅=81[1−(1/3)⁵]/[1−1/3]=<b>121</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s10">
+            <h2>10. Sum to infinity of a GP</h2>
+            <p>An infinite GP has a finite sum only when −1&lt;r&lt;1, or |r|&lt;1. Then its terms approach zero.</p>
+            <div class="formula">S∞ = a/(1 − r), provided |r| &lt; 1</div>
+            <div class="example"><b>Example 1:</b> 12+6+3+1.5+... has a=12,r=1/2.<div class="answer">
+                    S∞=12/(1−1/2)=<b>24</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> 8−2+0.5−0.125+... has a=8,r=−1/4.<div class="answer">
+                    S∞=8/(1+1/4)=<b>6.4</b>.</div>
+            </div>
+            <div class="warning">Do not use the infinite-sum formula when |r|≥1; the series has no finite sum.</div>
+        </section>
+        <section class="topic" id="s11">
+            <h2>11. Geometric means</h2>
+            <p>A geometric mean between two positive numbers p and q makes them part of a GP.</p>
+            <div class="formula">G.M. = √(pq)</div>
+            <div class="example"><b>Example 1:</b> Insert one geometric mean between 4 and 36.<div class="answer">
+                    √(4×36)=<b>12</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> Insert two positive geometric means between 2 and 54. Let terms be
+                2,2r,2r²,2r³=54. r³=27, r=3.<div class="answer">Means are <b>6 and 18</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s12">
+            <h2>12. Quadratic and other special sequences</h2>
+            <p>Some sequences are neither AP nor GP. If the <b>second differences</b> are constant, the nth term is
+                often quadratic:</p>
+            <div class="formula">Tₙ = An² + Bn + C; constant second difference = 2A</div>
+            <div class="example"><b>Example:</b> Find nth term of 2,6,12,20,30,... First differences 4,6,8,10; second
+                differences 2,2,2. Hence A=1. Let Tₙ=n²+Bn+C. Using n=1 and n=2 gives B=1,C=0.<div class="answer">
+                    Tₙ=<b>n²+n</b>.</div>
+            </div>
+            <table>
+                <tr>
+                    <th>Pattern</th>
+                    <th>Terms</th>
+                    <th>Next term</th>
+                </tr>
+                <tr>
+                    <td>Cubes</td>
+                    <td>1,8,27,64</td>
+                    <td>125</td>
+                </tr>
+                <tr>
+                    <td>Fibonacci-type</td>
+                    <td>1,1,2,3,5,8</td>
+                    <td>13</td>
+                </tr>
+                <tr>
+                    <td>Alternating</td>
+                    <td>1,−1,1,−1</td>
+                    <td>1</td>
+                </tr>
+            </table>
+        </section>
+        <section class="topic" id="s13">
+            <h2>13. Sigma notation and sums</h2>
+            <p>Sigma notation uses Σ to represent addition. Σ from k=1 to n of Tₖ means T₁+T₂+...+Tₙ.</p>
+            <div class="formula">Σₖ₌₁ⁿ k = n(n+1)/2</div>
+            <div class="formula">Σₖ₌₁ⁿ k² = n(n+1)(2n+1)/6</div>
+            <div class="formula">Σₖ₌₁ⁿ k³ = [n(n+1)/2]²</div>
+            <div class="example"><b>Example 1:</b> Σ k, k=1 to 10 = 10×11/2 = <b>55</b>.</div>
+            <div class="example"><b>Example 2:</b> Σ 2k, k=1 to 5 =2(1+2+3+4+5)=<b>30</b>.</div>
+            <div class="example"><b>Example 3:</b> Σ(k²+1), k=1 to 4 =(1+4+9+16)+4=<b>34</b>.</div>
+        </section>
+        <section class="topic" id="s14">
+            <h2>14. Applications of sequences and series</h2>
+            <ul>
+                <li><b>Savings:</b> fixed amount added each period forms an AP; fixed percentage increase forms a GP.
+                </li>
+                <li><b>Depreciation:</b> losing the same percentage each year forms a GP.</li>
+                <li><b>Population:</b> growth by a constant percentage can be modelled by a GP.</li>
+                <li><b>Seating:</b> rows increasing by a fixed number of seats form an AP.</li>
+                <li><b>Repeated rebound:</b> a bouncing ball's rebound heights can be modelled approximately by a GP.
+                </li>
+            </ul>
+            <div class="example"><b>Example 1:</b> Save ₦500 in week 1 and ₦100 more each week. Total in 10 weeks?<div
+                    class="answer">S₁₀=5[1,000+900]=<b>₦9,500</b>.</div>
+            </div>
+            <div class="example"><b>Example 2:</b> A ₦200,000 machine loses 10% yearly. After 2 years:
+                200,000×0.9²=<b>₦162,000</b>.</div>
+            <div class="example"><b>Example 3:</b> Ball dropped from 10 m rebounds to 60% each time. Total upward
+                rebound heights: a=6,r=.6; S∞=6/.4=<b>15 m</b>.</div>
+        </section>
+        <section class="topic" id="s15">
+            <h2>15. Choosing a formula and common errors</h2>
+            <table>
+                <tr>
+                    <th>Question clue</th>
+                    <th>Method</th>
+                </tr>
+                <tr>
+                    <td>Same amount added/subtracted</td>
+                    <td>AP; use d</td>
+                </tr>
+                <tr>
+                    <td>Same multiplier/percentage change</td>
+                    <td>GP; use r</td>
+                </tr>
+                <tr>
+                    <td>Find a particular term</td>
+                    <td>Use Tₙ</td>
+                </tr>
+                <tr>
+                    <td>Add a fixed number of terms</td>
+                    <td>Use Sₙ</td>
+                </tr>
+                <tr>
+                    <td>Infinite GP sum</td>
+                    <td>Use S∞ only if |r|&lt;1</td>
+                </tr>
+                <tr>
+                    <td>Constant second differences</td>
+                    <td>Try a quadratic nth term</td>
+                </tr>
+            </table>
+            <ul>
+                <li>In AP, find d by subtraction; in GP, find r by division.</li>
+                <li>Use n−1 in both nth-term formulas.</li>
+                <li>Do not confuse the nth term with the sum of n terms.</li>
+                <li>Check whether the question asks for a term, term position or sum.</li>
+                <li>For S∞, verify |r|&lt;1.</li>
+            </ul>
+        </section>
+        <section class="topic" id="s16">
+            <h2>16. Formula summary</h2>
+            <table>
+                <tr>
+                    <th>Topic</th>
+                    <th>Formula</th>
+                </tr>
+                <tr>
+                    <td>AP common difference</td>
+                    <td>d=T₂−T₁</td>
+                </tr>
+                <tr>
+                    <td>AP nth term</td>
+                    <td>Tₙ=a+(n−1)d</td>
+                </tr>
+                <tr>
+                    <td>AP finite sum</td>
+                    <td>Sₙ=n/2[2a+(n−1)d]=n/2(a+l)</td>
+                </tr>
+                <tr>
+                    <td>Arithmetic mean</td>
+                    <td>(p+q)/2</td>
+                </tr>
+                <tr>
+                    <td>GP common ratio</td>
+                    <td>r=T₂/T₁</td>
+                </tr>
+                <tr>
+                    <td>GP nth term</td>
+                    <td>Tₙ=arⁿ⁻¹</td>
+                </tr>
+                <tr>
+                    <td>GP finite sum</td>
+                    <td>Sₙ=a(rⁿ−1)/(r−1), r≠1</td>
+                </tr>
+                <tr>
+                    <td>GP sum to infinity</td>
+                    <td>S∞=a/(1−r), |r|&lt;1</td>
+                </tr>
+                <tr>
+                    <td>Geometric mean</td>
+                    <td>√(pq)</td>
+                </tr>
+                <tr>
+                    <td>Quadratic sequence</td>
+                    <td>Tₙ=An²+Bn+C; second difference=2A</td>
+                </tr>
+                <tr>
+                    <td>Sum of first n integers</td>
+                    <td>n(n+1)/2</td>
+                </tr>
+                <tr>
+                    <td>Sum of squares</td>
+                    <td>n(n+1)(2n+1)/6</td>
+                </tr>
+                <tr>
+                    <td>Sum of cubes</td>
+                    <td>[n(n+1)/2]²</td>
+                </tr>
+            </table>
+        </section>
+        <section class="topic" id="s17">
+            <h2>17. Revision questions with answers</h2>
+            <ol>
+                <li>Find 15th term of 4,7,10,... <b>46</b>.</li>
+                <li>Which term of 6,10,14,... is 82? <b>20th</b>.</li>
+                <li>Sum first 25 terms of 2,5,8,... <b>950</b>.</li>
+                <li>Insert four arithmetic means between 3 and 18. <b>6,9,12,15</b>.</li>
+                <li>Find 8th term of 3,6,12,... <b>384</b>.</li>
+                <li>Sum first 5 terms of 2,6,18,... <b>242</b>.</li>
+                <li>Sum to infinity of 9+3+1+... <b>13.5</b>.</li>
+                <li>Insert one positive geometric mean between 5 and 45. <b>15</b>.</li>
+                <li>Find nth term of 3,8,15,24,35,... <b>n²+2n</b>.</li>
+                <li>Evaluate Σk from 1 to 8. <b>36</b>.</li>
+                <li>Save ₦1,000 first month and ₦200 more monthly. Total in 12 months? <b>₦25,200</b>.</li>
+                <li>500 decreases by 20% each period. Value after 3 periods? <b>256</b>.</li>
+            </ol>
+        </section>
+        <footer>END OF NOTE • Sequences and Series</footer>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<%- include('../partials/nav') %>
+    <style>
+        .it {
+            opacity: 0;
+            animation: appear 5s ease forwards;
+            animation-delay: 2s;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+    <main class="flex-1 lg:mr-48 pt-20">
+        <div class="p-6 lg:p-10 space-y-8">
+            <section
+                class="relative overflow-hidden bg-linear-to-r from-blue-700 to-indigo-600 rounded-3xl p-8 lg:p-10 text-white">
+                <div class="relative z-10 max-w-xl">
+                    <span class="bg-white/20 px-4 py-2 rounded-full text-xs font-semibold">
+                        YOUR JAMB JOURNEY STARTS HERE
+                    </span>
+                    <h1 class="text-3xl lg:text-4xl font-extrabold mt-7">
+                        Hello, Joshua!
+                    </h1>
+                    <p class="text-blue-100 mt-4 leading-7">
+                        You're making great progress. Keep studying and stay focused on your dream university.
+                    </p>
+                    <a href="/study"
+                        class="inline-flex items-center gap-2 mt-7 bg-white text-blue-700 px-6 py-3 rounded-xl font-bold hover:bg-blue-50 transition">
+                        <i data-lucide="play" class="w-4 fa-solid fa-play"></i>
+                        Continue Learning
+                    </a>
+                </div>
+                <div class="absolute -right-20 -top-20 w-80 h-80 border-[40px] border-white/10 rounded-full"></div>
+            </section>
+
+            <section class="grid lg:grid-cols-7 gap-5">
+                <div class="relative col-span-5">
+                    <video src="media/page.mp4" class="" autoplay></video>
+                    <div class="absolute it top-0 left-0 w-full flex items-start justify-between px-12">
+                        <div class="w-[40%] pt-6 pl-4">
+                            <h2 class="font-bold text-lg">Student Information</h2>
+                            <div>
+                                <p class="text-xs text-slate-400">Full Name</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.name %>
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Email Address</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.email %>
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">State</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.state %>
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Level</p>
+                                <p class="font-semibold mt-2">100Lvl</p>
+                            </div>
+                        </div>
+                        <div class="w-[40%] pt-12">
+                            <div>
+                                <p class="text-xs text-slate-400">Reg. Number</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.reg %>
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Course</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.course %>
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">School</p>
+                                <p class="font-semibold mt-2">
+                                    <%= user.school %>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="col-span-2">
+                    <div class="grid sm:grid-rows-4 xl:grid-rows-4 gap-4">
+                        <div class="bg-white border rounded-2xl py-2 px-5">
+                            <div class="bg-blue-50 text-blue-600 p-3 rounded-xl inline-flex">
+                                <i data-lucide="book-open" class="fa-solid fa-book-open"></i>
+                            </div>
+                            <p class="text-sm text-slate-400 mt-2">Past Questions</p>
+                            <h3 class="text-2xl font-extrabold mt-1">Maths</h3>
+                        </div>
+                        <div class="bg-white border rounded-2xl py-2 px-5">
+                            <div class="bg-green-50 text-green-600 p-3 rounded-xl inline-flex">
+                                <i data-lucide="book-open" class="fa-solid fa-book-open"></i>
+                            </div>
+                            <p class="text-sm text-slate-400 mt-2">Past Questions</p>
+                            <h3 class="text-2xl font-extrabold mt-1">English</h3>
+                        </div>
+    
+                        <div class="bg-white border rounded-2xl py-2 px-5">
+                            <div class="bg-purple-50 text-purple-600 p-3 rounded-xl inline-flex">
+                                <i data-lucide="book-open" class="fa-solid fa-book-open"></i>
+                            </div>
+                            <p class="text-sm text-slate-400 mt-2">Past Questions</p>
+                            <h3 class="text-2xl font-extrabold mt-1">Chemistry</h3>
+                        </div>
+    
+                        <div class="bg-white border rounded-2xl py-1 px-5">
+                            <div class="bg-orange-50 text-orange-600 p-3 rounded-xl inline-flex">
+                                <i data-lucide="book-open" class="fa-solid fa-book-open"></i>
+                            </div>
+                            <p class="text-sm text-slate-400 mt-2">Past Questions</p>
+                            <h3 class="text-2xl font-extrabold mt-1">Physics</h3>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </div>
+    </main>

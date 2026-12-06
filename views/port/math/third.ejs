@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Mathematics: Simple, Simultaneous and Quadratic Equations</title>
+    <style>
+        :root {
+            --navy: #10264a;
+            --blue: #2457a7;
+            --pale: #edf4ff;
+            --ink: #202938;
+            --muted: #5b6678;
+            --line: #d9e2ef;
+            --green: #eaf7ef;
+            --orange: #fff5e8
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f4f7fb;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        header {
+            background: linear-gradient(135deg, #10264a, #2457a7);
+            color: #fff;
+            padding: 34px 20px
+        }
+
+        header .wrap,
+        main {
+            max-width: 980px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.6rem);
+            line-height: 1.2;
+            margin: 0 0 10px
+        }
+
+        header p {
+            margin: 0;
+            color: #e6efff
+        }
+
+        main {
+            padding: 22px 16px 60px
+        }
+
+        .intro,
+        .topic,
+        .example,
+        .note,
+        .answer {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 18px;
+            margin: 0 0 18px;
+            box-shadow: 0 3px 12px rgba(16, 38, 74, .045)
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 1.55rem;
+            margin: 32px 0 12px;
+            border-bottom: 2px solid var(--line);
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: var(--blue);
+            font-size: 1.16rem;
+            margin: 22px 0 8px
+        }
+
+        h4 {
+            margin: 14px 0 6px;
+            color: var(--navy)
+        }
+
+        p {
+            margin: 8px 0
+        }
+
+        ul,
+        ol {
+            padding-left: 25px
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        .formula {
+            background: var(--pale);
+            border-left: 4px solid var(--blue);
+            padding: 12px 14px;
+            margin: 12px 0;
+            border-radius: 6px;
+            font-weight: 600;
+            overflow-wrap: anywhere
+        }
+
+        .example {
+            border-left: 5px solid #2e8b57
+        }
+
+        .example h3 {
+            margin-top: 0;
+            color: #17663b
+        }
+
+        .step {
+            margin: 8px 0;
+            padding-left: 12px;
+            border-left: 2px solid #b8cce8
+        }
+
+        .note {
+            background: var(--orange);
+            border-color: #f0dfc6
+        }
+
+        .answer {
+            background: var(--green);
+            border-color: #cce8d5
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            background: #fff
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left
+        }
+
+        th {
+            background: var(--pale);
+            color: var(--navy)
+        }
+
+        .small {
+            color: var(--muted);
+            font-size: .94rem
+        }
+
+        .toc a {
+            color: var(--blue);
+            text-decoration: none
+        }
+
+        .toc a:hover {
+            text-decoration: underline
+        }
+
+        sup,
+        sub {
+            line-height: 0
+        }
+
+        .math {
+            font-family: "Cambria Math", Georgia, serif;
+            font-size: 1.04em
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .intro,
+            .topic,
+            .example,
+            .note,
+            .answer {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            header {
+                background: #fff;
+                color: #000;
+                border-bottom: 2px solid #222
+            }
+
+            header p {
+                color: #333
+            }
+
+            a {
+                color: #000
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <h1>SS3 Mathematics: Equations</h1>
+            <p>Complete lesson note on simple (linear) equations, simultaneous equations and quadratic equations</p>
+        </div>
+    </header>
+    <main>
+        <section class="intro">
+            <h2 style="margin-top:0">Introduction</h2>
+            <p>An <b>equation</b> is a mathematical statement showing that two expressions are equal. It contains an
+                equals sign (=). A letter such as <i>x</i> or <i>y</i> represents an unknown number and is called a
+                <b>variable</b> or <b>unknown</b>.</p>
+            <p><b>Solving an equation</b> means finding the value or values of the unknown that make the statement true.
+                The value obtained is called the <b>solution</b> or <b>root</b>.</p>
+            <div class="formula">Golden rule: Whatever operation is performed on one side of an equation must also be
+                performed on the other side.</div>
+            <div class="toc"><b>Contents</b>
+                <ol>
+                    <li><a href="#simple">Simple (linear) equations</a></li>
+                    <li><a href="#simultaneous">Simultaneous linear equations</a></li>
+                    <li><a href="#quadratic">Quadratic equations</a></li>
+                    <li><a href="#word">Forming equations from word problems</a></li>
+                    <li><a href="#revision">Revision exercise and answers</a></li>
+                </ol>
+            </div>
+        </section>
+
+        <h2 id="simple">1. Simple Equations (Linear Equations)</h2>
+        <section class="topic">
+            <h3>1.1 Meaning and standard form</h3>
+            <p>A simple equation in one unknown is an equation in which the highest power of the unknown is one. It is
+                also called a <b>linear equation</b>.</p>
+            <div class="formula">ax + b = 0, where a ≠ 0</div>
+            <p>Examples include 3x + 5 = 20, 7y − 4 = 10 and 2(x + 3) = 14. The graph of a linear equation in two
+                variables is a straight line.</p>
+            <h3>1.2 Important terms and principles</h3>
+            <ul>
+                <li><b>Unknown:</b> the letter whose value is required.</li>
+                <li><b>Coefficient:</b> the number multiplying a variable. In 5x, the coefficient is 5.</li>
+                <li><b>Constant:</b> a number without a variable.</li>
+                <li><b>Like terms:</b> terms with the same variable raised to the same power, e.g. 3x and 7x.</li>
+                <li><b>Transposition:</b> moving a term across the equals sign; its sign changes because the same
+                    operation is applied to both sides.</li>
+            </ul>
+            <p>To solve, simplify brackets, clear fractions where necessary, collect variable terms on one side and
+                constants on the other, then divide by the coefficient.</p>
+            <h3>1.3 Equations involving brackets</h3>
+            <p>Use the distributive law: a(b + c) = ab + ac. Expand brackets before collecting like terms.</p>
+            <h3>1.4 Equations involving fractions</h3>
+            <p>Find the lowest common multiple (LCM) of the denominators and multiply every term on both sides by it.
+                This removes the fractions. Check that the LCM multiplies every term, not just the fractions.</p>
+            <h3>1.5 Equations with decimals</h3>
+            <p>Multiply every term by 10, 100, or 1,000 as appropriate to remove decimal places, then solve normally.
+            </p>
+            <h3>1.6 Equations with the unknown on both sides</h3>
+            <p>Collect all terms containing the unknown on one side and constants on the other. Combine like terms
+                carefully. If the variable terms cancel and a true statement remains, there are infinitely many
+                solutions; if a false statement remains, there is no solution.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Basic linear equation</h3>
+            <p><b>Solve:</b> 5x − 7 = 18</p>
+            <div class="step">Add 7 to both sides:<br>5x − 7 + 7 = 18 + 7<br>5x = 25</div>
+            <div class="step">Divide both sides by 5:<br>x = 25/5 = <b>5</b></div>
+            <p><b>Check:</b> 5(5) − 7 = 25 − 7 = 18. Correct.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Brackets</h3>
+            <p><b>Solve:</b> 3(2x − 1) = 4x + 9</p>
+            <div class="step">Expand the bracket:<br>6x − 3 = 4x + 9</div>
+            <div class="step">Subtract 4x from both sides:<br>2x − 3 = 9</div>
+            <div class="step">Add 3, then divide by 2:<br>2x = 12<br><b>x = 6</b></div>
+            <p><b>Check:</b> LHS = 3(12 − 1) = 33; RHS = 24 + 9 = 33.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Fractions</h3>
+            <p><b>Solve:</b> (x − 1)/3 + (x + 2)/2 = 4</p>
+            <div class="step">The LCM of 3 and 2 is 6. Multiply every term by 6:<br>2(x − 1) + 3(x + 2) = 24</div>
+            <div class="step">Expand:<br>2x − 2 + 3x + 6 = 24<br>5x + 4 = 24</div>
+            <div class="step">5x = 20, hence <b>x = 4</b>.</div>
+            <p><b>Check:</b> (4 − 1)/3 + (4 + 2)/2 = 1 + 3 = 4.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Unknown on both sides and decimals</h3>
+            <p><b>Solve:</b> 0.4x + 1.2 = 0.2x + 2.6</p>
+            <div class="step">Multiply every term by 10:<br>4x + 12 = 2x + 26</div>
+            <div class="step">Subtract 2x and subtract 12:<br>2x = 14</div>
+            <p>Therefore <b>x = 7</b>.</p>
+        </div>
+
+        <section class="topic">
+            <h3>1.7 Special cases</h3>
+            <ul>
+                <li><b>Identity:</b> an equation true for every value of the variable, e.g. 2(x + 3) = 2x + 6.
+                    Simplification gives 0 = 0.</li>
+                <li><b>Inconsistent equation:</b> an equation with no solution, e.g. 2x + 1 = 2x + 5. Simplification
+                    gives 1 = 5, which is false.</li>
+            </ul>
+            <h3>1.8 Changing the subject of a formula</h3>
+            <p>To make a particular letter the subject, rearrange the formula until that letter stands alone on one
+                side. Use inverse operations and preserve equality.</p>
+            <div class="formula">Example: If v = u + at, then t = (v − u)/a, provided a ≠ 0.</div>
+            <p>For a formula containing fractions, multiply through by the denominator first. For example, from A =
+                (1/2)bh, multiply by 2 and divide by b to obtain h = 2A/b.</p>
+        </section>
+
+        <h2 id="simultaneous">2. Simultaneous Equations</h2>
+        <section class="topic">
+            <h3>2.1 Meaning</h3>
+            <p>Simultaneous equations are two or more equations involving the same unknowns, which must be satisfied at
+                the same time. At SS3 level, the common case is two linear equations in two unknowns, usually x and y.
+            </p>
+            <div class="formula">General form: a₁x + b₁y = c₁<br>a₂x + b₂y = c₂</div>
+            <p>The solution is an ordered pair (x, y) that satisfies both equations. Geometrically, each linear equation
+                represents a straight line. If the lines cross, their point of intersection is the solution.</p>
+            <h3>2.2 Method 1: Substitution</h3>
+            <ol>
+                <li>Make one variable the subject in either equation.</li>
+                <li>Substitute that expression into the other equation.</li>
+                <li>Solve the resulting equation in one variable.</li>
+                <li>Substitute the value obtained into an original equation to find the second variable.</li>
+                <li>Check both values in both original equations.</li>
+            </ol>
+            <h3>2.3 Method 2: Elimination</h3>
+            <ol>
+                <li>Write the equations one below the other, aligning like terms.</li>
+                <li>Multiply one or both equations if necessary so that the coefficients of one variable are equal or
+                    opposites.</li>
+                <li>Add or subtract the equations to eliminate that variable.</li>
+                <li>Solve for the remaining variable.</li>
+                <li>Substitute back to find the other variable.</li>
+            </ol>
+            <h3>2.4 Method 3: Comparison</h3>
+            <p>Make the same variable the subject in both equations, then equate the two expressions. Solve for one
+                variable and substitute to find the other. This is useful when both equations can easily be rearranged.
+            </p>
+            <h3>2.5 Graphical method</h3>
+            <p>Rearrange each equation into y = mx + c form, make a table of values, plot the points and draw both
+                straight lines on the same axes. The coordinates of their intersection give the solution. Read-off
+                values may be approximate if the intersection does not fall exactly on grid points.</p>
+            <h3>2.6 Types of results</h3>
+            <ul>
+                <li><b>One solution:</b> two lines intersect at one point.</li>
+                <li><b>No solution:</b> parallel distinct lines; the equations are inconsistent.</li>
+                <li><b>Infinitely many solutions:</b> the equations represent the same line; one equation is a multiple
+                    of the other.</li>
+            </ul>
+            <h3>2.7 Choosing a method</h3>
+            <p>Use substitution when a variable already has coefficient 1 or is easy to make the subject. Use
+                elimination when coefficients are equal, opposites or easy to equalise. Use graphs when a visual or
+                approximate solution is required.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Substitution</h3>
+            <p><b>Solve:</b> x + y = 11 …(1); x − y = 3 …(2)</p>
+            <div class="step">From (1), x = 11 − y.</div>
+            <div class="step">Substitute in (2):<br>11 − y − y = 3<br>11 − 2y = 3<br>−2y = −8, so <b>y = 4</b>.</div>
+            <div class="step">x = 11 − 4 = <b>7</b>.</div>
+            <p><b>Answer:</b> x = 7, y = 4. Check: 7 + 4 = 11 and 7 − 4 = 3.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Elimination</h3>
+            <p><b>Solve:</b> 2x + 3y = 13 …(1); 3x + 2y = 12 …(2)</p>
+            <div class="step">Multiply (1) by 3: 6x + 9y = 39 …(3).<br>Multiply (2) by 2: 6x + 4y = 24 …(4).</div>
+            <div class="step">Subtract (4) from (3):<br>5y = 15, so <b>y = 3</b>.</div>
+            <div class="step">Put y = 3 in (1):<br>2x + 9 = 13<br>2x = 4, so <b>x = 2</b>.</div>
+            <p><b>Answer:</b> x = 2, y = 3. Both original equations are satisfied.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Negative coefficients</h3>
+            <p><b>Solve:</b> 4x − 3y = 5 …(1); 2x + 3y = 13 …(2)</p>
+            <div class="step">Add the equations to eliminate y:<br>6x = 18, therefore <b>x = 3</b>.</div>
+            <div class="step">Substitute in (2):<br>2(3) + 3y = 13<br>6 + 3y = 13<br>3y = 7, therefore <b>y = 7/3</b>.
+            </div>
+            <p><b>Answer:</b> x = 3, y = 7/3.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Word problem</h3>
+            <p><b>Problem:</b> Two adult tickets and three child tickets cost ₦4,500. Three adult tickets and two child
+                tickets cost ₦5,000. Find the cost of each ticket.</p>
+            <div class="step">Let adult ticket = ₦a and child ticket = ₦c.<br>2a + 3c = 4500 …(1)<br>3a + 2c = 5000 …(2)
+            </div>
+            <div class="step">Multiply (1) by 3: 6a + 9c = 13500.<br>Multiply (2) by 2: 6a + 4c = 10000.<br>Subtract: 5c
+                = 3500, so c = ₦700.</div>
+            <div class="step">Substitute in (1):<br>2a + 3(700) = 4500<br>2a = 2400, so a = ₦1,200.</div>
+            <p><b>Answer:</b> Adult ticket = ₦1,200; child ticket = ₦700.</p>
+        </div>
+
+        <section class="topic">
+            <h3>2.8 Three simultaneous linear equations (extension)</h3>
+            <p>When there are three unknowns, such as x, y and z, use elimination to remove one unknown at a time.
+                Combine pairs of equations to obtain two equations in two unknowns; solve those, then substitute into an
+                original equation to find the third unknown.</p>
+            <p>Example structure: x + y + z = 6; 2x − y + z = 3; x + 2y − z = 2. Eliminate z between suitable pairs,
+                solve the resulting two-variable system, then back-substitute. Always check all three original
+                equations.</p>
+            <h3>2.9 Common mistakes</h3>
+            <ul>
+                <li>Forgetting to multiply every term when scaling an equation.</li>
+                <li>Changing a sign incorrectly when subtracting an equation.</li>
+                <li>Finding one variable but failing to substitute back for the other.</li>
+                <li>Using a value from a rearranged equation without checking the original equations.</li>
+                <li>Mixing units or failing to define variables in word problems.</li>
+            </ul>
+        </section>
+
+        <h2 id="quadratic">3. Quadratic Equations</h2>
+        <section class="topic">
+            <h3>3.1 Meaning and standard form</h3>
+            <p>A quadratic equation is an equation in one unknown in which the highest power of the unknown is two.</p>
+            <div class="formula">ax² + bx + c = 0, where a ≠ 0</div>
+            <p>a, b and c are constants; a is the coefficient of x², b is the coefficient of x, and c is the constant
+                term. For example, in 2x² − 5x + 3 = 0, a = 2, b = −5 and c = 3.</p>
+            <h3>3.2 Writing an equation in standard form</h3>
+            <p>Move all terms to one side so that the other side is zero, then arrange in descending powers of x.
+                Collect like terms. Do not forget that the signs of terms change when they are moved across the equals
+                sign.</p>
+            <h3>3.3 Method 1: Factorisation</h3>
+            <p>Factorisation expresses the quadratic as a product of two linear factors. If (px + q)(rx + s) = 0, then
+                at least one factor must be zero:</p>
+            <div class="formula">If AB = 0, then A = 0 or B = 0.</div>
+            <p>For x² + bx + c, find two numbers whose product is c and whose sum is b. For ax² + bx + c, find factors
+                that multiply to ac and add to b, split the middle term, then factor by grouping.</p>
+            <h3>3.4 Method 2: Completing the square</h3>
+            <p>Move the constant term to the other side. Divide by the coefficient of x² if it is not 1. Take half the
+                coefficient of x, square it, and add that value to both sides. Express the left side as a perfect
+                square, then take square roots of both sides. Remember the positive and negative square roots.</p>
+            <h3>3.5 Method 3: Quadratic formula</h3>
+            <p>For any quadratic equation in standard form, identify a, b and c and substitute them carefully into the
+                quadratic formula.</p>
+            <LearningViz type_id="QUADRATIC_FORMULA" initial_values={{"a":1,"b":-5,"c":6}} locale_override="en-NG" />
+            <h3>3.6 The discriminant and nature of roots</h3>
+            <div class="formula">Discriminant: Δ = b² − 4ac</div>
+            <table>
+                <tr>
+                    <th>Value of Δ</th>
+                    <th>Nature of roots</th>
+                </tr>
+                <tr>
+                    <td>Δ &gt; 0</td>
+                    <td>Two distinct real roots.</td>
+                </tr>
+                <tr>
+                    <td>Δ = 0</td>
+                    <td>Two equal real roots (one repeated root).</td>
+                </tr>
+                <tr>
+                    <td>Δ &lt; 0</td>
+                    <td>No real roots; the roots are complex.</td>
+                </tr>
+            </table>
+            <h3>3.7 Sum and product of roots</h3>
+            <p>If the roots are α and β for ax² + bx + c = 0:</p>
+            <div class="formula">α + β = −b/a &nbsp;&nbsp;&nbsp; and &nbsp;&nbsp;&nbsp; αβ = c/a</div>
+            <p>These relationships can be used to check solutions or form a quadratic equation when the sum and product
+                of its roots are known.</p>
+            <h3>3.8 Forming a quadratic equation from its roots</h3>
+            <p>If the roots are α and β, the monic quadratic is:</p>
+            <div class="formula">x² − (α + β)x + αβ = 0</div>
+            <p>For example, if the roots are 2 and 5, their sum is 7 and product is 10, so x² − 7x + 10 = 0.</p>
+            <h3>3.9 Graph of a quadratic function</h3>
+            <p>The graph of y = ax² + bx + c is a parabola. If a is positive, it opens upwards and has a minimum point.
+                If a is negative, it opens downwards and has a maximum point. The points where the graph crosses the
+                x-axis are the real roots. If it touches the x-axis once, the roots are equal; if it does not meet the
+                x-axis, there are no real roots.</p>
+            <ul>
+                <li><b>Axis of symmetry:</b> x = −b/(2a).</li>
+                <li><b>Turning point:</b> the maximum or minimum point of the parabola.</li>
+                <li><b>y-intercept:</b> c, since y = c when x = 0.</li>
+            </ul>
+            <h3>3.10 Quadratic equations reducible to quadratic form</h3>
+            <p>Some equations can be changed into a quadratic by substitution. For example, x⁴ − 5x² + 4 = 0. Put u =
+                x², solve u² − 5u + 4 = 0, then replace u with x² and solve each resulting equation. Keep only values
+                that satisfy the original equation.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Factorisation</h3>
+            <p><b>Solve:</b> x² − 7x + 12 = 0</p>
+            <div class="step">Find two numbers whose product is 12 and sum is −7: they are −3 and −4.</div>
+            <div class="step">x² − 3x − 4x + 12 = 0<br>(x − 3)(x − 4) = 0</div>
+            <div class="step">x − 3 = 0 or x − 4 = 0.</div>
+            <p><b>x = 3 or x = 4.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Factorisation when a is not 1</h3>
+            <p><b>Solve:</b> 2x² + 7x + 3 = 0</p>
+            <div class="step">Multiply a × c = 2 × 3 = 6. Two numbers with product 6 and sum 7 are 6 and 1.</div>
+            <div class="step">2x² + 6x + x + 3 = 0<br>2x(x + 3) + 1(x + 3) = 0<br>(2x + 1)(x + 3) = 0</div>
+            <div class="step">2x + 1 = 0 or x + 3 = 0.</div>
+            <p><b>x = −1/2 or x = −3.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Completing the square</h3>
+            <p><b>Solve:</b> x² + 6x + 5 = 0</p>
+            <div class="step">Move the constant:<br>x² + 6x = −5</div>
+            <div class="step">Half of 6 is 3; its square is 9. Add 9 to both sides:<br>x² + 6x + 9 = −5 + 9<br>(x + 3)²
+                = 4</div>
+            <div class="step">Take both square roots:<br>x + 3 = ±2<br>x = −3 + 2 or x = −3 − 2.</div>
+            <p><b>x = −1 or x = −5.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Quadratic formula and discriminant</h3>
+            <p><b>Solve:</b> 2x² − 3x − 2 = 0</p>
+            <div class="step">Identify a = 2, b = −3, c = −2.</div>
+            <div class="step">Discriminant:<br>Δ = (−3)² − 4(2)(−2) = 9 + 16 = 25. Since Δ is positive, there are two
+                distinct real roots.</div>
+            <div class="step">Substitute:<br>x = [−(−3) ± √25]/[2(2)]<br>x = (3 ± 5)/4</div>
+            <div class="step">x = (3 + 5)/4 = 2, or x = (3 − 5)/4 = −1/2.</div>
+            <p><b>x = 2 or x = −1/2.</b></p>
+        </div>
+
+        <section class="topic">
+            <h3>3.11 Word problems involving quadratic equations</h3>
+            <p>Translate the information into an equation, define the unknown, form a quadratic, solve it, and interpret
+                the roots in the context. Reject impossible answers such as a negative length or negative age when the
+                situation requires a positive value.</p>
+            <h4>Example: Consecutive integers</h4>
+            <p>The product of two consecutive positive integers is 56. Let the smaller integer be n. Then n(n + 1) = 56,
+                so n² + n − 56 = 0. Factorising gives (n + 8)(n − 7) = 0. Thus n = −8 or n = 7. Since the integers are
+                positive, n = 7. The integers are <b>7 and 8</b>.</p>
+            <h3>3.12 Common errors in quadratic equations</h3>
+            <ul>
+                <li>Failing to write the equation in standard form before identifying a, b and c.</li>
+                <li>Forgetting that b includes its sign; in x² − 5x + 6 = 0, b = −5.</li>
+                <li>Using only one square root when completing the square.</li>
+                <li>Making a sign error while factorising or applying the formula.</li>
+                <li>Dividing by an expression that could be zero without considering that case.</li>
+                <li>Accepting a root that does not make sense in the word problem.</li>
+            </ul>
+        </section>
+
+        <h2 id="word">4. Forming Equations from Word Problems</h2>
+        <section class="topic">
+            <p>Word problems test whether mathematical relationships can be represented by equations. Use this
+                procedure:</p>
+            <ol>
+                <li>Read the question carefully and identify what is unknown.</li>
+                <li>Let the unknown quantity be a letter, e.g. x.</li>
+                <li>Translate key phrases into mathematical operations.</li>
+                <li>Form the equation or equations.</li>
+                <li>Solve using the appropriate method.</li>
+                <li>Check the result and state the answer with units where necessary.</li>
+            </ol>
+            <table>
+                <tr>
+                    <th>Words or phrase</th>
+                    <th>Mathematical meaning</th>
+                </tr>
+                <tr>
+                    <td>Sum, total, increased by</td>
+                    <td>Addition (+)</td>
+                </tr>
+                <tr>
+                    <td>Difference, decreased by, less than</td>
+                    <td>Subtraction (−); take care with order</td>
+                </tr>
+                <tr>
+                    <td>Product, times, of</td>
+                    <td>Multiplication (×)</td>
+                </tr>
+                <tr>
+                    <td>Quotient, divided by, per</td>
+                    <td>Division (÷)</td>
+                </tr>
+                <tr>
+                    <td>Is, gives, amounts to</td>
+                    <td>Equals (=)</td>
+                </tr>
+                <tr>
+                    <td>Consecutive integers</td>
+                    <td>x, x + 1, x + 2, …</td>
+                </tr>
+                <tr>
+                    <td>Even integer</td>
+                    <td>2n; odd integer = 2n + 1</td>
+                </tr>
+            </table>
+        </section>
+
+        <h2 id="revision">5. Revision Exercise</h2>
+        <section class="topic">
+            <h3>A. Simple equations</h3>
+            <ol>
+                <li>Solve 7x − 9 = 26.</li>
+                <li>Solve 4(2y − 3) = 3y + 12.</li>
+                <li>Solve (x + 1)/4 − (x − 2)/3 = 1.</li>
+                <li>Solve 0.3p + 1.5 = 0.5p + 0.7.</li>
+                <li>Make x the subject of y = (3x − 2)/5.</li>
+            </ol>
+            <h3>B. Simultaneous equations</h3>
+            <ol>
+                <li>Solve x + y = 9 and x − y = 1.</li>
+                <li>Solve 2x + 5y = 19 and 3x − y = 5.</li>
+                <li>Solve 4a + 2b = 18 and 3a − 2b = 3.</li>
+                <li>The sum of two numbers is 30 and their difference is 8. Find them.</li>
+                <li>Three pens and two books cost ₦1,600; two pens and three books cost ₦1,900. Find the cost of a pen
+                    and a book.</li>
+            </ol>
+            <h3>C. Quadratic equations</h3>
+            <ol>
+                <li>Solve x² − 9x + 20 = 0 by factorisation.</li>
+                <li>Solve 3x² − 5x − 2 = 0 by factorisation.</li>
+                <li>Solve x² − 4x − 1 = 0 using the quadratic formula.</li>
+                <li>Find the nature of the roots of 2x² + 4x + 5 = 0.</li>
+                <li>Form a quadratic equation whose roots are 3 and −2.</li>
+            </ol>
+        </section>
+
+        <section class="answer">
+            <h3>Answers to revision exercise</h3>
+            <h4>A. Simple equations</h4>
+            <ol>
+                <li>x = 5.</li>
+                <li>8y − 12 = 3y + 12; 5y = 24; y = 24/5.</li>
+                <li>Multiply by 12: 3(x + 1) − 4(x − 2) = 12; 3x + 3 − 4x + 8 = 12; −x = 1; x = −1.</li>
+                <li>Multiply by 10: 3p + 15 = 5p + 7; 8 = 2p; p = 4.</li>
+                <li>5y = 3x − 2; 3x = 5y + 2; x = (5y + 2)/3.</li>
+            </ol>
+            <h4>B. Simultaneous equations</h4>
+            <ol>
+                <li>x = 5, y = 4.</li>
+                <li>From 3x − y = 5, y = 3x − 5. Substitute: 2x + 5(3x − 5) = 19; 17x = 44; x = 44/17, y = 47/17.</li>
+                <li>Add the equations: 7a = 21, a = 3; then 12 + 2b = 18, b = 3.</li>
+                <li>Let numbers be x and y: x + y = 30, x − y = 8; x = 19, y = 11.</li>
+                <li>Let pen = p, book = b. 3p + 2b = 1600; 2p + 3b = 1900. Eliminate: 5p = 1000, p = ₦200; then 2(200) +
+                    3b = 1900, b = ₦500.</li>
+            </ol>
+            <h4>C. Quadratic equations</h4>
+            <ol>
+                <li>(x − 4)(x − 5) = 0; x = 4 or 5.</li>
+                <li>(3x + 1)(x − 2) = 0; x = −1/3 or 2.</li>
+                <li>x = [4 ± √(16 + 4)]/2 = [4 ± √20]/2 = 2 ± √5.</li>
+                <li>Δ = 4² − 4(2)(5) = 16 − 40 = −24. No real roots; two complex roots.</li>
+                <li>(x − 3)(x + 2) = 0; x² − x − 6 = 0.</li>
+            </ol>
+        </section>
+
+        <section class="note">
+            <h3>Final examination tips</h3>
+            <ul>
+                <li>Show every important step; do not write only the final answer.</li>
+                <li>Keep equations balanced by applying the same operation to both sides.</li>
+                <li>In simultaneous equations, label equations and show clearly which are multiplied, added or
+                    subtracted.</li>
+                <li>In quadratic formula questions, write a, b and c with their correct signs before substitution.</li>
+                <li>Check answers by substituting them into the original equation(s).</li>
+                <li>For word problems, define variables and include units in the final answer.</li>
+            </ul>
+        </section>
+        <footer>SS3 Mathematics • Equations • Study note</footer>
+    </main>
+</body>
+
+</html>

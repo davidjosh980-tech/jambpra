@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Detailed SS3 and JAMB Chemistry notes on stoichiometry, quantitative analysis and qualitative analysis with formulas, worked calculations, laboratory tests and practice questions.">
+    <title>SS3 Chemistry — Stoichiometry, Quantitative & Qualitative Analysis</title>
+    <style>
+        :root {
+            --ink: #182338;
+            --muted: #5c687d;
+            --blue: #174ea6;
+            --pale: #edf3ff;
+            --line: #dce4ef;
+            --bg: #f4f7fb;
+            --green: #eaf7ef;
+            --amber: #fff5df
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 16px/1.72 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(130deg, #102b57, #1d65ae);
+            color: #fff;
+            padding: 52px 22px
+        }
+
+        header .wrap,
+        .wrap {
+            max-width: 1120px;
+            margin: auto
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.25rem);
+            line-height: 1.12;
+            margin: 12px 0
+        }
+
+        header p {
+            max-width: 820px;
+            color: #e7efff
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: .14em;
+            font-size: .78rem;
+            font-weight: 800
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 270px minmax(0, 1fr);
+            gap: 26px;
+            align-items: start;
+            margin: 28px auto;
+            padding: 0 22px
+        }
+
+        nav {
+            position: sticky;
+            top: 14px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 17px;
+            max-height: calc(100vh - 28px);
+            overflow: auto
+        }
+
+        nav strong {
+            display: block;
+            margin-bottom: 8px
+        }
+
+        nav a {
+            display: block;
+            color: #33445e;
+            text-decoration: none;
+            padding: 5px 8px;
+            border-radius: 7px;
+            font-size: .9rem
+        }
+
+        nav a:hover {
+            background: var(--pale);
+            color: var(--blue)
+        }
+
+        main {
+            min-width: 0
+        }
+
+        .panel,
+        section {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 21px;
+            box-shadow: 0 3px 14px #14294b08
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            line-height: 1.25;
+            color: #153d79;
+            margin: 0 0 13px
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            color: #203e6c;
+            margin: 25px 0 8px
+        }
+
+        h4 {
+            font-size: 1.05rem;
+            margin: 18px 0 6px
+        }
+
+        p {
+            margin: 9px 0
+        }
+
+        ul,
+        ol {
+            padding-left: 25px
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--pale);
+            color: var(--blue);
+            padding: 3px 9px;
+            border-radius: 99px;
+            font-size: .78rem;
+            font-weight: 700;
+            margin: 2px
+        }
+
+        .note,
+        .tip,
+        .warning {
+            padding: 13px 16px;
+            margin: 15px 0;
+            border-radius: 8px
+        }
+
+        .note {
+            background: #eef4ff;
+            border-left: 4px solid #3776d0
+        }
+
+        .tip {
+            background: var(--green);
+            border-left: 4px solid #27945a
+        }
+
+        .warning {
+            background: var(--amber);
+            border-left: 4px solid #d99a18
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: .94rem
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 11px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #edf3fc
+        }
+
+        .eq {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            background: #f2f5fa;
+            border: 1px solid #e1e7f0;
+            border-radius: 7px;
+            padding: 11px 13px;
+            margin: 11px 0;
+            overflow-wrap: anywhere
+        }
+
+        .example {
+            background: #f7f9fc;
+            border: 1px solid var(--line);
+            padding: 13px 16px;
+            border-radius: 9px;
+            margin: 12px 0
+        }
+
+        .answer {
+            color: #17613a;
+            font-weight: 700
+        }
+
+        .small {
+            font-size: .9rem;
+            color: var(--muted)
+        }
+
+        .tocgrid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px
+        }
+
+        .tocgrid a {
+            padding: 12px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            text-decoration: none;
+            color: var(--blue);
+            font-weight: 650
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 28px 22px
+        }
+
+        @media(max-width:850px) {
+            .layout {
+                grid-template-columns: 1fr
+            }
+
+            nav {
+                position: static;
+                max-height: none
+            }
+
+            .tocgrid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                font-size: 11pt
+            }
+
+            .layout {
+                display: block
+            }
+
+            nav {
+                display: none
+            }
+
+            .panel,
+            section {
+                box-shadow: none;
+                border: 0;
+                padding: 10px;
+                break-inside: avoid
+            }
+
+            header {
+                background: #fff;
+                color: #111;
+                padding: 18px 0
+            }
+
+            header p {
+                color: #333
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="eyebrow">SS3 Chemistry • UTME • Complete study handbook</div>
+            <h1>Stoichiometry,<br>Quantitative & Qualitative Analysis</h1>
+            <p>A detailed chemistry revision guide covering chemical equations, mole calculations, reacting masses,
+                titration, concentration, gravimetric methods, laboratory identification tests, observations, inferences
+                and examination practice.</p>
+            <span class="tag">Stoichiometry</span><span class="tag">Quantitative Analysis</span><span
+                class="tag">Qualitative Analysis</span>
+        </div>
+    </header>
+    <div class="layout wrap">
+        <nav aria-label="Table of contents">
+            <strong>CONTENTS</strong>
+            <a href="#intro">How to use this note</a>
+            <a href="#foundation">Foundation and key terms</a>
+            <a href="#stoich">PART I — Stoichiometry</a>
+            <a href="#equations">Chemical formulae and equations</a>
+            <a href="#mole">The mole concept</a>
+            <a href="#masses">Molar mass and reacting masses</a>
+            <a href="#gas">Gas volumes and Avogadro's law</a>
+            <a href="#solutions">Solutions and concentration</a>
+            <a href="#limiting">Limiting reactants and yield</a>
+            <a href="#formula">Empirical and molecular formulae</a>
+            <a href="#quant">PART II — Quantitative Analysis</a>
+            <a href="#titration">Acid-base titration</a>
+            <a href="#titration-calc">Titration calculations</a>
+            <a href="#redox">Redox titration</a>
+            <a href="#gravimetric">Gravimetric analysis</a>
+            <a href="#errors">Errors and accuracy</a>
+            <a href="#qual">PART III — Qualitative Analysis</a>
+            <a href="#gases">Tests for gases</a>
+            <a href="#cations">Tests for cations</a>
+            <a href="#anions">Tests for anions</a>
+            <a href="#flame">Flame tests</a>
+            <a href="#organic">Basic organic tests</a>
+            <a href="#lab">Laboratory techniques and safety</a>
+            <a href="#practice">Practice questions</a>
+            <a href="#answers">Worked answers</a>
+            <a href="#checklist">Revision checklist</a>
+        </nav>
+        <main>
+            <div class="panel" id="intro">
+                <h2>How to study these topics</h2>
+                <p>These three areas are connected. Stoichiometry uses balanced equations and mole ratios to calculate
+                    amounts of substances. Quantitative analysis determines <b>how much</b> of a substance is present.
+                    Qualitative analysis identifies <b>what</b> substances or ions are present.</p>
+                <div class="note"><b>Important distinction:</b> qualitative = identity or nature; quantitative = amount
+                    or concentration. Stoichiometry is the calculation framework that helps with both, especially
+                    quantitative work.</div>
+                <p>For every calculation, write the formula, substitute values with units, show the mole ratio and state
+                    the final answer with the correct unit and significant figures. For qualitative tests, always
+                    separate the reagent, observation and inference.</p>
+            </div>
+
+            <section id="foundation">
+                <h2>Foundation: essential chemistry terms</h2>
+                <table>
+                    <tr>
+                        <th>Term</th>
+                        <th>Meaning</th>
+                    </tr>
+                    <tr>
+                        <td>Atom</td>
+                        <td>The smallest unit of an element that retains its chemical identity.</td>
+                    </tr>
+                    <tr>
+                        <td>Molecule</td>
+                        <td>Two or more atoms chemically bonded as a discrete particle.</td>
+                    </tr>
+                    <tr>
+                        <td>Ion</td>
+                        <td>An atom or group of atoms carrying an electric charge.</td>
+                    </tr>
+                    <tr>
+                        <td>Element</td>
+                        <td>A pure substance made of atoms with the same proton number.</td>
+                    </tr>
+                    <tr>
+                        <td>Compound</td>
+                        <td>A substance formed when different elements chemically combine in fixed proportions.</td>
+                    </tr>
+                    <tr>
+                        <td>Mixture</td>
+                        <td>Two or more substances physically combined, not chemically bonded in fixed proportions.</td>
+                    </tr>
+                    <tr>
+                        <td>Relative atomic mass, Aᵣ</td>
+                        <td>Weighted mean mass of an element's atoms relative to one-twelfth of a carbon-12 atom.</td>
+                    </tr>
+                    <tr>
+                        <td>Relative molecular mass, Mᵣ</td>
+                        <td>Sum of the relative atomic masses of atoms in a molecule.</td>
+                    </tr>
+                    <tr>
+                        <td>Molar mass, M</td>
+                        <td>Mass of one mole of a substance, usually expressed in g mol⁻¹.</td>
+                    </tr>
+                    <tr>
+                        <td>Concentration</td>
+                        <td>Amount of solute present in a stated volume of solution.</td>
+                    </tr>
+                    <tr>
+                        <td>Precipitate</td>
+                        <td>An insoluble solid formed when solutions react.</td>
+                    </tr>
+                    <tr>
+                        <td>Aliquot</td>
+                        <td>A measured portion of a solution taken for analysis.</td>
+                    </tr>
+                </table>
+                <h3>Useful SI units</h3>
+                <table>
+                    <tr>
+                        <th>Quantity</th>
+                        <th>Common unit</th>
+                        <th>Symbol</th>
+                    </tr>
+                    <tr>
+                        <td>Mass</td>
+                        <td>gram or kilogram</td>
+                        <td>g, kg</td>
+                    </tr>
+                    <tr>
+                        <td>Amount of substance</td>
+                        <td>mole</td>
+                        <td>mol</td>
+                    </tr>
+                    <tr>
+                        <td>Volume</td>
+                        <td>litre or cubic centimetre</td>
+                        <td>L, cm³</td>
+                    </tr>
+                    <tr>
+                        <td>Concentration</td>
+                        <td>moles per litre</td>
+                        <td>mol dm⁻³</td>
+                    </tr>
+                    <tr>
+                        <td>Temperature</td>
+                        <td>kelvin or degree Celsius</td>
+                        <td>K, °C</td>
+                    </tr>
+                    <tr>
+                        <td>Pressure</td>
+                        <td>pascal or atmosphere</td>
+                        <td>Pa, atm</td>
+                    </tr>
+                </table>
+                <div class="tip">Remember: 1 dm³ = 1 L = 1000 cm³; 1 cm³ = 1 mL. Convert cm³ to dm³ by dividing by 1000
+                    before using concentration in mol dm⁻³.</div>
+            </section>
+
+            <section id="stoich">
+                <h2>PART I — STOICHIOMETRY</h2>
+                <p>Stoichiometry is the quantitative study of the relationships between reactants and products in a
+                    chemical reaction. It is based on the law of conservation of mass and the fixed mole ratios shown by
+                    a balanced chemical equation.</p>
+                <h3>Why stoichiometry matters</h3>
+                <ul>
+                    <li>It predicts how much product can form from a given amount of reactant.</li>
+                    <li>It calculates the amount of reactant needed for a reaction.</li>
+                    <li>It helps determine purity, concentration and percentage yield.</li>
+                    <li>It is used in industrial production, laboratory analysis and environmental chemistry.</li>
+                </ul>
+            </section>
+
+            <section id="equations">
+                <h2>1. Chemical formulae and balanced equations</h2>
+                <h3>Writing chemical formulae</h3>
+                <p>A chemical formula shows the elements in a substance and the number or simplest ratio of their atoms.
+                    Ionic formulae are written so that the total positive and negative charges balance.</p>
+                <table>
+                    <tr>
+                        <th>Ion</th>
+                        <th>Symbol</th>
+                        <th>Charge</th>
+                    </tr>
+                    <tr>
+                        <td>Sodium</td>
+                        <td>Na⁺</td>
+                        <td>+1</td>
+                    </tr>
+                    <tr>
+                        <td>Calcium</td>
+                        <td>Ca²⁺</td>
+                        <td>+2</td>
+                    </tr>
+                    <tr>
+                        <td>Aluminium</td>
+                        <td>Al³⁺</td>
+                        <td>+3</td>
+                    </tr>
+                    <tr>
+                        <td>Chloride</td>
+                        <td>Cl⁻</td>
+                        <td>−1</td>
+                    </tr>
+                    <tr>
+                        <td>Sulphate</td>
+                        <td>SO₄²⁻</td>
+                        <td>−2</td>
+                    </tr>
+                    <tr>
+                        <td>Carbonate</td>
+                        <td>CO₃²⁻</td>
+                        <td>−2</td>
+                    </tr>
+                    <tr>
+                        <td>Nitrate</td>
+                        <td>NO₃⁻</td>
+                        <td>−1</td>
+                    </tr>
+                    <tr>
+                        <td>Phosphate</td>
+                        <td>PO₄³⁻</td>
+                        <td>−3</td>
+                    </tr>
+                    <tr>
+                        <td>Ammonium</td>
+                        <td>NH₄⁺</td>
+                        <td>+1</td>
+                    </tr>
+                </table>
+                <p>Example: calcium is Ca²⁺ and chloride is Cl⁻. Two chloride ions are needed to balance one calcium
+                    ion, so the formula is CaCl₂. Aluminium oxide combines Al³⁺ and O²⁻; the lowest neutral ratio is
+                    2:3, giving Al₂O₃.</p>
+                <h3>Writing and balancing equations</h3>
+                <p>A chemical equation represents a reaction using formulae. Reactants are written on the left and
+                    products on the right. A balanced equation has the same number of atoms of each element on both
+                    sides, and the total charge is conserved in ionic equations.</p>
+                <div class="eq">2H₂ + O₂ → 2H₂O</div>
+                <p>There are four hydrogen atoms and two oxygen atoms on each side. The coefficients (2, 1, 2) show the
+                    mole ratio 2:1:2.</p>
+                <h4>Steps for balancing</h4>
+                <ol>
+                    <li>Write the correct formulae of all reactants and products.</li>
+                    <li>Count atoms of each element on both sides.</li>
+                    <li>Change coefficients in front of formulae to balance atoms.</li>
+                    <li>Do not change subscripts in formulae; that would change the substances.</li>
+                    <li>Reduce coefficients to the smallest whole-number ratio where possible.</li>
+                    <li>Check every element and, for ionic equations, total charge.</li>
+                </ol>
+                <div class="example"><b>Worked example:</b> Balance aluminium reacting with oxygen to form aluminium
+                    oxide.<br>Unbalanced: Al + O₂ → Al₂O₃<br>Oxygen has 2 atoms on the left and 3 on the right. The
+                    lowest common multiple is 6: use 3O₂ and 2Al₂O₃. This gives 4 Al atoms on the right, so place 4
+                    before Al.<div class="eq">4Al + 3O₂ → 2Al₂O₃</div>
+                </div>
+                <h3>State symbols</h3>
+                <p>(s) solid; (l) liquid; (g) gas; (aq) aqueous solution (dissolved in water). Example: NaCl(aq) +
+                    AgNO₃(aq) → AgCl(s) + NaNO₃(aq).</p>
+                <h3>Ionic equations</h3>
+                <p>An ionic equation shows only the particles directly involved in a reaction. Ions that do not change
+                    are spectator ions and are cancelled.</p>
+                <div class="eq">Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</div>
+                <p>This is the net ionic equation for precipitation of silver chloride. It shows that silver ions and
+                    chloride ions form an insoluble white solid.</p>
+            </section>
+
+            <section id="mole">
+                <h2>2. The mole concept and Avogadro constant</h2>
+                <p>The mole is the SI unit for amount of substance. One mole contains exactly 6.02214076 × 10²³
+                    specified elementary entities. This number is the <b>Avogadro constant</b>, commonly written as 6.02
+                    × 10²³ mol⁻¹ for school calculations.</p>
+                <div class="eq">Number of particles, N = n × Nₐ</div>
+                <p>where n is amount in moles and Nₐ is Avogadro's constant. Rearranged: n = N/Nₐ.</p>
+                <h3>Mass–mole relationship</h3>
+                <div class="eq">n = m / M &nbsp;&nbsp;&nbsp; and &nbsp;&nbsp;&nbsp; m = n × M</div>
+                <p>n = amount (mol); m = mass (g); M = molar mass (g mol⁻¹).</p>
+                <div class="example"><b>Worked example 1:</b> Calculate the number of moles in 9.0 g of water,
+                    H₂O.<br>Mᵣ(H₂O) = (2 × 1) + 16 = 18 g mol⁻¹.<br>n = m/M = 9.0/18 = <span class="answer">0.50
+                        mol</span>.</div>
+                <div class="example"><b>Worked example 2:</b> How many molecules are in 0.50 mol of water?<br>N = n × Nₐ
+                    = 0.50 × 6.02 × 10²³ = <span class="answer">3.01 × 10²³ molecules</span>.</div>
+                <h3>Atoms in a compound</h3>
+                <p>One molecule of H₂O contains two hydrogen atoms and one oxygen atom. Therefore, one mole of H₂O
+                    contains 2 mol of hydrogen atoms and 1 mol of oxygen atoms. In 0.5 mol of H₂O there are 1.0 mol of H
+                    atoms and 0.5 mol of O atoms.</p>
+                <h3>Relative atomic and molecular mass</h3>
+                <p>Use the periodic table to obtain Aᵣ values. The relative molecular/formula mass is the sum of all
+                    atomic contributions.</p>
+                <table>
+                    <tr>
+                        <th>Substance</th>
+                        <th>Calculation</th>
+                        <th>Mᵣ</th>
+                    </tr>
+                    <tr>
+                        <td>CO₂</td>
+                        <td>12 + (2 × 16)</td>
+                        <td>44</td>
+                    </tr>
+                    <tr>
+                        <td>H₂SO₄</td>
+                        <td>(2 × 1) + 32 + (4 × 16)</td>
+                        <td>98</td>
+                    </tr>
+                    <tr>
+                        <td>CaCO₃</td>
+                        <td>40 + 12 + (3 × 16)</td>
+                        <td>100</td>
+                    </tr>
+                    <tr>
+                        <td>Na₂CO₃</td>
+                        <td>(2 × 23) + 12 + (3 × 16)</td>
+                        <td>106</td>
+                    </tr>
+                    <tr>
+                        <td>Al₂(SO₄)₃</td>
+                        <td>(2 × 27) + 3[32 + (4 × 16)]</td>
+                        <td>342</td>
+                    </tr>
+                </table>
+                <div class="warning">Molar mass has units (g mol⁻¹); relative molecular mass is a ratio and has no unit.
+                    At this level, their numerical values are often the same.</div>
+            </section>
+
+            <section id="masses">
+                <h2>3. Stoichiometric calculations: reacting masses</h2>
+                <p>The coefficients in a balanced equation give the mole ratio, not directly the mass ratio. Convert
+                    mass to moles, use the equation ratio, then convert the required moles to mass.</p>
+                <h3>Four-step method</h3>
+                <ol>
+                    <li>Write and balance the equation.</li>
+                    <li>Convert the known quantity to moles.</li>
+                    <li>Use the coefficient ratio to find moles of the unknown substance.</li>
+                    <li>Convert those moles to mass, volume or particles as required.</li>
+                </ol>
+                <div class="example"><b>Worked example:</b> What mass of magnesium oxide is formed when 12 g of
+                    magnesium burns completely in oxygen?<div class="eq">2Mg + O₂ → 2MgO</div>
+                    M(Mg) = 24 g mol⁻¹; M(MgO) = 24 + 16 = 40 g mol⁻¹.<br>n(Mg) = 12/24 = 0.50 mol.<br>Ratio Mg:MgO =
+                    2:2 = 1:1, so n(MgO) = 0.50 mol.<br>m(MgO) = 0.50 × 40 = <span class="answer">20 g</span>.</div>
+                <h3>Mass conservation</h3>
+                <p>In a closed system, total mass of reactants equals total mass of products. If a gas escapes from an
+                    open vessel, the measured mass may decrease even though mass is conserved overall.</p>
+                <div class="example"><b>Worked example:</b> 10 g of calcium carbonate decomposes completely. What mass
+                    of calcium oxide forms?<div class="eq">CaCO₃(s) → CaO(s) + CO₂(g)</div>
+                    M(CaCO₃) = 100; M(CaO) = 56. n(CaCO₃) = 10/100 = 0.10 mol. Ratio is 1:1, so 0.10 mol CaO forms. Mass
+                    = 0.10 × 56 = <span class="answer">5.6 g</span>.</div>
+                <h3>Percentage purity</h3>
+                <p>An impure sample contains the desired substance plus impurities. The pure portion is the mass that
+                    actually participates in the reaction.</p>
+                <div class="eq">% purity = (mass of pure substance ÷ mass of impure sample) × 100%</div>
+                <p>To find purity from experimental data, use the reaction equation to calculate the mass of pure
+                    reactant that reacted, then divide by the original sample mass and multiply by 100.</p>
+                <div class="example"><b>Example:</b> A 5.0 g impure sample contains 4.0 g of pure sodium carbonate.
+                    Purity = (4.0/5.0) × 100 = <b>80%</b>.</div>
+            </section>
+
+            <section id="gas">
+                <h2>4. Gas volumes and Avogadro's law</h2>
+                <p>Avogadro's law states that equal volumes of all gases, at the same temperature and pressure, contain
+                    equal numbers of molecules. Therefore, for gases measured at the same temperature and pressure,
+                    volume ratios follow mole ratios in a balanced equation.</p>
+                <h3>Molar gas volume</h3>
+                <p>At standard conditions used in many school problems, molar gas volume is often taken as 22.4 dm³
+                    mol⁻¹ at 0°C and 1 atm. At room temperature and pressure (RTP), many syllabuses use approximately
+                    24.0 dm³ mol⁻¹. Some examination questions state their own conditions or value: always use the value
+                    given in the question.</p>
+                <div class="eq">n = V / Vₘ &nbsp;&nbsp;&nbsp; and &nbsp;&nbsp;&nbsp; V = n × Vₘ</div>
+                <p>V must be in the same volume unit as Vₘ. If Vₘ = 24 dm³ mol⁻¹, convert cm³ to dm³ first.</p>
+                <div class="example"><b>Worked example:</b> Calculate the volume occupied by 0.25 mol of oxygen at RTP
+                    if molar gas volume is 24 dm³ mol⁻¹.<br>V = 0.25 × 24 = <span class="answer">6.0 dm³</span>.</div>
+                <div class="example"><b>Worked example:</b> What volume of oxygen at the same conditions reacts with 40
+                    cm³ of hydrogen?<div class="eq">2H₂(g) + O₂(g) → 2H₂O(l)</div>
+                    Gas volume ratio H₂:O₂ = 2:1. Oxygen volume = 40/2 = <span class="answer">20 cm³</span>.</div>
+                <h3>Gas laws sometimes needed in calculations</h3>
+                <ul>
+                    <li><b>Boyle's law:</b> at constant temperature, pressure is inversely proportional to volume: P₁V₁
+                        = P₂V₂.</li>
+                    <li><b>Charles's law:</b> at constant pressure, volume is directly proportional to absolute
+                        temperature: V₁/T₁ = V₂/T₂.</li>
+                    <li><b>Pressure law:</b> at constant volume, pressure is directly proportional to absolute
+                        temperature: P₁/T₁ = P₂/T₂.</li>
+                    <li><b>Combined gas law:</b> P₁V₁/T₁ = P₂V₂/T₂ for a fixed amount of gas.</li>
+                </ul>
+                <div class="warning">Use temperature in kelvin for gas-law calculations: K = °C + 273 (or 273.15). Do
+                    not substitute Celsius directly.</div>
+                <h3>Ideal gas equation</h3>
+                <div class="eq">PV = nRT</div>
+                <p>P = pressure, V = volume, n = moles, R = gas constant, T = kelvin temperature. Use consistent units
+                    for R and the other quantities. This equation may be useful in extension problems.</p>
+            </section>
+
+            <section id="solutions">
+                <h2>5. Solutions, concentration and dilution</h2>
+                <p>A solution is a homogeneous mixture of a solute dissolved in a solvent. Molar concentration expresses
+                    the amount of solute in moles per cubic decimetre of solution.</p>
+                <div class="eq">C = n / V &nbsp;&nbsp;&nbsp; so &nbsp;&nbsp;&nbsp; n = C × V</div>
+                <p>C is in mol dm⁻³, n in mol and V in dm³. Remember to convert volume in cm³ to dm³ by dividing by
+                    1000.</p>
+                <div class="example"><b>Worked example:</b> Find the concentration of a solution containing 0.20 mol of
+                    solute in 500 cm³.<br>V = 500/1000 = 0.500 dm³.<br>C = 0.20/0.500 = <span class="answer">0.40 mol
+                        dm⁻³</span>.</div>
+                <h3>Mass concentration</h3>
+                <div class="eq">Mass concentration (g dm⁻³) = mass of solute (g) ÷ volume of solution (dm³)</div>
+                <p>Convert mass concentration to molar concentration by dividing by molar mass:</p>
+                <div class="eq">C (mol dm⁻³) = mass concentration (g dm⁻³) ÷ M (g mol⁻¹)</div>
+                <h3>Dilution</h3>
+                <p>Dilution means adding solvent to lower a solution's concentration. The number of moles of solute
+                    stays the same, assuming no reaction or loss.</p>
+                <div class="eq">C₁V₁ = C₂V₂</div>
+                <p>C₁ and V₁ are the original concentration and volume; C₂ and V₂ are the final concentration and
+                    volume. Use matching volume units on both sides.</p>
+                <div class="example"><b>Worked example:</b> What volume of 2.0 mol dm⁻³ stock solution is needed to
+                    prepare 250 cm³ of 0.20 mol dm⁻³ solution?<br>V₁ = C₂V₂/C₁ = (0.20 × 250)/2.0 = <span
+                        class="answer">25 cm³</span>. Measure 25 cm³ of stock solution and dilute with water to a final
+                    volume of 250 cm³.</div>
+                <h3>Concentration units</h3>
+                <ul>
+                    <li>mol dm⁻³: moles of solute per dm³ of solution.</li>
+                    <li>g dm⁻³: grams of solute per dm³ of solution.</li>
+                    <li>Percentage by mass: (mass solute ÷ mass solution) × 100%.</li>
+                    <li>Percentage by volume: (volume solute ÷ volume solution) × 100%, for appropriate liquid mixtures.
+                    </li>
+                    <li>Parts per million (ppm): commonly mg of solute per kg of solution; for dilute aqueous solutions,
+                        often approximated as mg L⁻¹.</li>
+                </ul>
+            </section>
+
+            <section id="limiting">
+                <h2>6. Limiting reactants, excess reactants and yield</h2>
+                <p>The <b>limiting reactant</b> is used up first and determines the maximum amount of product. An
+                    <b>excess reactant</b> remains after the limiting reactant is consumed.</p>
+                <h3>How to find the limiting reactant</h3>
+                <ol>
+                    <li>Balance the equation.</li>
+                    <li>Convert each reactant amount to moles.</li>
+                    <li>Divide each mole amount by its coefficient in the equation.</li>
+                    <li>The smallest result identifies the limiting reactant.</li>
+                    <li>Use the limiting reactant to calculate product formed.</li>
+                </ol>
+                <div class="example"><b>Worked example:</b> 4 mol H₂ reacts with 1 mol O₂.<div class="eq">2H₂ + O₂ →
+                        2H₂O</div>
+                    For H₂: 4/2 = 2. For O₂: 1/1 = 1. Oxygen has the smaller ratio and is limiting. One mole of O₂ forms
+                    2 mol H₂O and uses 2 mol H₂, leaving 2 mol H₂ unreacted.</div>
+                <h3>Theoretical and actual yield</h3>
+                <p><b>Theoretical yield</b> is the maximum amount predicted by stoichiometry. <b>Actual yield</b> is the
+                    amount obtained experimentally. Actual yield may be lower due to incomplete reaction, side
+                    reactions, product loss during transfer or purification, or measurement errors.</p>
+                <div class="eq">% yield = (actual yield ÷ theoretical yield) × 100%</div>
+                <div class="example"><b>Worked example:</b> Theoretical yield = 12 g; actual yield = 9 g. Percentage
+                    yield = (9/12) × 100 = <span class="answer">75%</span>.</div>
+            </section>
+
+            <section id="formula">
+                <h2>7. Empirical and molecular formulae</h2>
+                <p>The <b>empirical formula</b> gives the simplest whole-number ratio of atoms in a compound. The
+                    <b>molecular formula</b> gives the actual number of each type of atom in one molecule.</p>
+                <h3>Finding an empirical formula from percentage composition</h3>
+                <ol>
+                    <li>Assume 100 g of compound, so each percentage becomes a mass in grams.</li>
+                    <li>Divide each mass by its element's relative atomic mass to obtain moles.</li>
+                    <li>Divide all mole values by the smallest.</li>
+                    <li>If necessary, multiply all ratios to obtain whole numbers.</li>
+                    <li>Write the formula using the simplest ratio.</li>
+                </ol>
+                <div class="example"><b>Worked example:</b> A compound contains 40.0% carbon, 6.7% hydrogen and 53.3%
+                    oxygen. Find its empirical formula.<br>Assume 100 g: C = 40.0 g; H = 6.7 g; O = 53.3 g.<br>Moles: C
+                    = 40/12 = 3.33; H = 6.7/1 = 6.7; O = 53.3/16 = 3.33.<br>Divide by 3.33: C:H:O ≈ 1:2:1.<br><span
+                        class="answer">Empirical formula = CH₂O.</span></div>
+                <h3>Finding a molecular formula</h3>
+                <div class="eq">Multiplier = molecular molar mass ÷ empirical formula mass</div>
+                <p>Multiply every subscript in the empirical formula by this whole-number multiplier.</p>
+                <div class="example">If empirical formula is CH₂O (formula mass = 30) and molecular mass is 180,
+                    multiplier = 180/30 = 6. Molecular formula = <b>C₆H₁₂O₆</b>.</div>
+                <h3>Hydrated salts</h3>
+                <p>A hydrated salt contains a fixed number of water molecules in its crystal structure. It is written
+                    salt·xH₂O. Heating may remove water of crystallisation, leaving anhydrous salt.</p>
+                <div class="example">If a hydrated salt loses 3.6 g of water and leaves 10.0 g of anhydrous salt,
+                    calculate moles of water and salt using their molar masses, then divide both mole values by the
+                    smaller to find x in salt·xH₂O.</div>
+            </section>
+
+            <section id="quant">
+                <h2>PART II — QUANTITATIVE ANALYSIS</h2>
+                <p>Quantitative analysis determines the amount or concentration of a substance in a sample. At SS3/JAMB
+                    level, the most important method is volumetric analysis (especially acid-base titration).
+                    Gravimetric analysis and other measurement methods are also useful.</p>
+            </section>
+
+            <section id="titration">
+                <h2>8. Volumetric analysis and acid-base titration</h2>
+                <p>Volumetric analysis determines an unknown concentration by measuring the volume of a solution of
+                    known concentration that reacts completely with a measured volume of the unknown solution.</p>
+                <h3>Key terms</h3>
+                <ul>
+                    <li><b>Titrant:</b> solution of known concentration placed in the burette.</li>
+                    <li><b>Analyte:</b> solution being analysed, usually measured into the conical flask.</li>
+                    <li><b>Standard solution:</b> solution with accurately known concentration.</li>
+                    <li><b>Aliquot:</b> accurately measured volume of analyte.</li>
+                    <li><b>Indicator:</b> substance that changes colour over a particular pH range.</li>
+                    <li><b>End point:</b> observed indicator colour change.</li>
+                    <li><b>Equivalence point:</b> point at which reactants have combined in the exact stoichiometric
+                        ratio.</li>
+                    <li><b>Titre:</b> volume delivered from the burette, calculated as final reading minus initial
+                        reading.</li>
+                </ul>
+                <h3>Apparatus and their uses</h3>
+                <table>
+                    <tr>
+                        <th>Apparatus</th>
+                        <th>Use</th>
+                    </tr>
+                    <tr>
+                        <td>Burette</td>
+                        <td>Delivers accurately measured variable volumes of titrant.</td>
+                    </tr>
+                    <tr>
+                        <td>Volumetric pipette</td>
+                        <td>Transfers one accurate fixed volume, e.g. 25.0 cm³.</td>
+                    </tr>
+                    <tr>
+                        <td>Conical flask</td>
+                        <td>Holds analyte and indicator; can be swirled safely.</td>
+                    </tr>
+                    <tr>
+                        <td>Volumetric flask</td>
+                        <td>Prepares a solution to an accurate fixed final volume.</td>
+                    </tr>
+                    <tr>
+                        <td>Funnel</td>
+                        <td>Helps fill a burette or flask; remove it from the burette before titration.</td>
+                    </tr>
+                    <tr>
+                        <td>White tile</td>
+                        <td>Makes a faint indicator colour change easier to see.</td>
+                    </tr>
+                    <tr>
+                        <td>Wash bottle</td>
+                        <td>Rinses flask walls with distilled water without changing moles of analyte.</td>
+                    </tr>
+                </table>
+                <h3>Standard titration procedure</h3>
+                <ol>
+                    <li>Rinse the burette with the titrant, then fill it and remove air bubbles from the tip. Record the
+                        initial meniscus reading at eye level.</li>
+                    <li>Rinse the pipette with the analyte. Use a pipette filler to transfer the exact aliquot into a
+                        clean conical flask.</li>
+                    <li>Add two or three drops of a suitable indicator.</li>
+                    <li>Run titrant into the flask while swirling. Near the end point, add it drop by drop.</li>
+                    <li>Stop at the first permanent colour change appropriate to the indicator. Record the final burette
+                        reading.</li>
+                    <li>Calculate titre = final reading − initial reading.</li>
+                    <li>Repeat until concordant titres are obtained (often within 0.10–0.20 cm³, according to the stated
+                        practical criterion). Average the concordant titres, not an obvious rough result.</li>
+                </ol>
+                <div class="tip"><b>Accuracy tips:</b> read the bottom of the meniscus for most colourless solutions;
+                    keep your eye level with it; remove the funnel before reading; use a white tile; rinse the flask
+                    walls with distilled water; do not blow out the final drop from a standard volumetric pipette unless
+                    it is designed for that.</div>
+                <h3>Rinsing rules</h3>
+                <ul>
+                    <li>Rinse a burette with the solution it will contain, because leftover water would dilute the
+                        titrant.</li>
+                    <li>Rinse a pipette with the solution it will transfer, for the same reason.</li>
+                    <li>Rinse a conical flask with distilled water. A little water changes the total volume but not the
+                        number of moles of analyte delivered by the pipette.</li>
+                    <li>Rinse a volumetric flask with distilled water before preparing a solution.</li>
+                </ul>
+                <h3>Indicators</h3>
+                <table>
+                    <tr>
+                        <th>Indicator</th>
+                        <th>Acid colour</th>
+                        <th>Alkaline colour</th>
+                        <th>Typical use</th>
+                    </tr>
+                    <tr>
+                        <td>Methyl orange</td>
+                        <td>Red</td>
+                        <td>Yellow</td>
+                        <td>Often suitable for strong acid–weak base titrations; orange near transition.</td>
+                    </tr>
+                    <tr>
+                        <td>Phenolphthalein</td>
+                        <td>Colourless</td>
+                        <td>Pink</td>
+                        <td>Often suitable for weak acid–strong base titrations.</td>
+                    </tr>
+                    <tr>
+                        <td>Litmus</td>
+                        <td>Red</td>
+                        <td>Blue</td>
+                        <td>General acid/alkali test; broad transition, not usually the best precise titration
+                            indicator.</td>
+                    </tr>
+                </table>
+                <p>The best indicator changes colour within the steep pH change around the equivalence point. Strong
+                    acid–strong base titrations can use several suitable indicators because the pH change is steep. Weak
+                    acid–strong base commonly uses phenolphthalein; strong acid–weak base commonly uses methyl orange.
+                    Weak acid–weak base titrations do not have a sharp colour-change end point with ordinary indicators.
+                </p>
+                <h3>Primary and secondary standards</h3>
+                <p>A <b>primary standard</b> is highly pure, stable, non-hygroscopic and has a known composition,
+                    allowing accurate preparation by weighing and dissolving. Examples often used in teaching include
+                    anhydrous sodium carbonate and potassium hydrogen phthalate. A <b>secondary standard</b> is
+                    standardised against a primary standard because its concentration may change or it is not suitable
+                    for direct accurate preparation. Hydrochloric acid and sodium hydroxide solutions are commonly
+                    standardised before use.</p>
+            </section>
+
+            <section id="titration-calc">
+                <h2>9. Titration calculations</h2>
+                <p>Never use a memorised shortcut without checking the balanced equation. The safest approach is always
+                    to calculate moles of the known solution, use the mole ratio, then calculate the unknown
+                    concentration.</p>
+                <h3>General method</h3>
+                <ol>
+                    <li>Write the balanced chemical equation.</li>
+                    <li>Convert the known volume to dm³.</li>
+                    <li>Calculate known moles using n = CV.</li>
+                    <li>Use the coefficient ratio to calculate unknown moles.</li>
+                    <li>Divide unknown moles by its volume in dm³ to obtain concentration.</li>
+                </ol>
+                <div class="example"><b>Worked example 1: 1:1 reaction</b>
+                    <p>25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.100 mol dm⁻³ HCl. Find the NaOH concentration.
+                    </p>
+                    <div class="eq">HCl + NaOH → NaCl + H₂O</div>
+                    Mole ratio HCl:NaOH = 1:1.<br>n(HCl) = 0.100 × 20.0/1000 = 0.00200 mol.<br>Therefore n(NaOH) =
+                    0.00200 mol.<br>V(NaOH) = 25.0/1000 = 0.0250 dm³.<br>C(NaOH) = 0.00200/0.0250 = <span
+                        class="answer">0.0800 mol dm⁻³</span>.
+                </div>
+                <div class="example"><b>Worked example 2: 1:2 reaction</b>
+                    <p>25.0 cm³ of H₂SO₄ is neutralised by 30.0 cm³ of 0.200 mol dm⁻³ NaOH. Find the acid concentration.
+                    </p>
+                    <div class="eq">H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O</div>
+                    n(NaOH) = 0.200 × 0.0300 = 0.00600 mol.<br>From the ratio 1 mol H₂SO₄ : 2 mol NaOH, n(H₂SO₄) =
+                    0.00600/2 = 0.00300 mol.<br>V(H₂SO₄) = 0.0250 dm³.<br>C = 0.00300/0.0250 = <span
+                        class="answer">0.120 mol dm⁻³</span>.
+                </div>
+                <h3>Useful relationship for a reaction aA + bB → products</h3>
+                <div class="eq">n(A)/a = n(B)/b</div>
+                <p>Since n = CV, the titration relationship is:</p>
+                <div class="eq">CₐVₐ / a = CᵦVᵦ / b</div>
+                <p>This form is valid when the coefficients a and b correspond to the balanced equation and both
+                    concentrations and volumes use consistent units. It is a rearrangement of the mole-ratio method, not
+                    a universal 1:1 formula.</p>
+                <h3>Calculating mass concentration or mass</h3>
+                <p>Once concentration is known, mass in a volume can be calculated:</p>
+                <div class="eq">n = C × V; &nbsp; m = n × M</div>
+                <div class="example"><b>Worked example:</b> Find the mass of NaOH in 250 cm³ of 0.20 mol dm⁻³ solution.
+                    M(NaOH) = 40 g mol⁻¹.<br>n = 0.20 × 0.250 = 0.050 mol.<br>m = 0.050 × 40 = <span class="answer">2.0
+                        g</span>.</div>
+                <h3>Water of crystallisation by titration or heating</h3>
+                <p>Some salts are hydrated. A quantitative experiment may determine the water content from mass loss on
+                    heating or by titrating a solution prepared from a known mass. Follow the exact equation and data
+                    given; do not assume the hydrate formula.</p>
+            </section>
+
+            <section id="redox">
+                <h2>10. Redox titration</h2>
+                <p>Redox titrations are based on oxidation–reduction reactions, in which electrons are transferred.
+                    Oxidation is loss of electrons or increase in oxidation number; reduction is gain of electrons or
+                    decrease in oxidation number. The two occur together.</p>
+                <h3>Oxidising and reducing agents</h3>
+                <ul>
+                    <li>An <b>oxidising agent</b> accepts electrons and is reduced.</li>
+                    <li>A <b>reducing agent</b> donates electrons and is oxidised.</li>
+                </ul>
+                <h3>Oxidation number rules</h3>
+                <ol>
+                    <li>An element in its free state has oxidation number 0 (e.g. Zn, O₂, Cl₂).</li>
+                    <li>A monatomic ion has oxidation number equal to its charge.</li>
+                    <li>Oxygen is usually −2; in peroxides it is −1.</li>
+                    <li>Hydrogen is usually +1 with non-metals and −1 in metal hydrides.</li>
+                    <li>The sum of oxidation numbers in a neutral compound is 0; in a polyatomic ion it equals the ion's
+                        charge.</li>
+                </ol>
+                <h3>Common redox titrants</h3>
+                <ul>
+                    <li><b>Acidified potassium manganate(VII), KMnO₄:</b> purple solution; in acidic medium it is
+                        reduced to nearly colourless Mn²⁺. It often acts as its own indicator; the end point is a faint
+                        permanent pink colour.</li>
+                    <li><b>Potassium dichromate(VI), K₂Cr₂O₇:</b> orange dichromate is reduced to green Cr³⁺ in acidic
+                        solution. A suitable redox indicator is normally required.</li>
+                    <li><b>Iodine/thiosulphate system:</b> starch forms a deep blue complex with iodine; near the end
+                        point the blue colour disappears when iodine is consumed.</li>
+                </ul>
+                <h3>Example: manganate(VII) and iron(II)</h3>
+                <div class="eq">MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺</div>
+                <p>One mole of MnO₄⁻ reacts with five moles of Fe²⁺ in acidic solution. The mole ratio must be used in
+                    any concentration calculation.</p>
+                <div class="warning">Potassium manganate(VII) and dichromate(VI) are oxidising chemicals. Follow
+                    laboratory safety instructions; never taste chemicals or handle them with bare hands.</div>
+            </section>
+
+            <section id="gravimetric">
+                <h2>11. Gravimetric analysis</h2>
+                <p>Gravimetric analysis determines the amount of an analyte by measuring mass. A common method converts
+                    the analyte into a pure, stable, insoluble compound (a precipitate) of known composition, which is
+                    filtered, washed, dried or ignited and weighed.</p>
+                <h3>Steps in precipitation gravimetry</h3>
+                <ol>
+                    <li>Dissolve a measured mass of sample if necessary.</li>
+                    <li>Add a suitable precipitating reagent slowly, with stirring, to form an insoluble product.</li>
+                    <li>Allow the precipitate to settle or digest so particles become easier to filter.</li>
+                    <li>Filter using suitable filter paper or a crucible.</li>
+                    <li>Wash the precipitate to remove soluble impurities.</li>
+                    <li>Dry or ignite as required to obtain a stable compound.</li>
+                    <li>Cool in a desiccator and weigh; repeat heating, cooling and weighing until constant mass is
+                        obtained.</li>
+                    <li>Use the balanced equation and molar masses to calculate analyte quantity.</li>
+                </ol>
+                <h3>Example: determining chloride as silver chloride</h3>
+                <div class="eq">Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</div>
+                <p>Chloride ions are precipitated with excess silver nitrate solution as silver chloride. The
+                    precipitate is filtered, washed, dried in suitable conditions and weighed. The mole ratio AgCl:Cl⁻
+                    is 1:1.</p>
+                <div class="example"><b>Worked example:</b> A sample produces 1.435 g of AgCl. Calculate the amount of
+                    chloride in moles. M(AgCl) = 108 + 35.5 = 143.5 g mol⁻¹.<br>n(AgCl) = 1.435/143.5 = 0.0100
+                    mol.<br>Ratio is 1:1, so n(Cl⁻) = <span class="answer">0.0100 mol</span>.</div>
+                <h3>Advantages and limitations</h3>
+                <p>It can be accurate and does not always require a calibrated volumetric measurement. However, it may
+                    be slow; incomplete precipitation, co-precipitation, loss during transfer, incomplete drying or
+                    contamination can cause errors.</p>
+            </section>
+
+            <section id="errors">
+                <h2>12. Experimental errors, accuracy and precision</h2>
+                <p><b>Accuracy</b> is closeness to the true or accepted value. <b>Precision</b> is closeness of repeated
+                    measurements to one another. A set of results can be precise but inaccurate if a systematic error
+                    affects every measurement.</p>
+                <table>
+                    <tr>
+                        <th>Error type</th>
+                        <th>Description</th>
+                        <th>Example / reduction</th>
+                    </tr>
+                    <tr>
+                        <td>Systematic error</td>
+                        <td>Consistent bias in one direction.</td>
+                        <td>Uncalibrated balance; calibrate apparatus.</td>
+                    </tr>
+                    <tr>
+                        <td>Random error</td>
+                        <td>Unpredictable variation.</td>
+                        <td>Small reading differences; repeat and average.</td>
+                    </tr>
+                    <tr>
+                        <td>Gross error</td>
+                        <td>Major mistake.</td>
+                        <td>Wrong reagent or misread scale; check procedure.</td>
+                    </tr>
+                    <tr>
+                        <td>Parallax error</td>
+                        <td>Reading a scale from above or below eye level.</td>
+                        <td>Read the meniscus at eye level.</td>
+                    </tr>
+                    <tr>
+                        <td>Endpoint error</td>
+                        <td>Overshooting the indicator colour change.</td>
+                        <td>Add titrant dropwise near the end point.</td>
+                    </tr>
+                    <tr>
+                        <td>Transfer loss</td>
+                        <td>Some sample is lost during transfer.</td>
+                        <td>Rinse quantitatively into the receiving vessel.</td>
+                    </tr>
+                </table>
+                <h3>Percentage error</h3>
+                <div class="eq">% error = |experimental value − accepted value| ÷ accepted value × 100%</div>
+                <h3>Significant figures</h3>
+                <p>Significant figures communicate measurement precision. Non-zero digits count; zeros between non-zero
+                    digits count; leading zeros do not count; trailing zeros after a decimal point count. In
+                    multiplication/division, a result is usually reported to the same number of significant figures as
+                    the least precise measured input. Follow the precision requested in the question.</p>
+                <h3>Sources of titration error</h3>
+                <ul>
+                    <li>Air bubble in burette tip: the recorded titre may not represent liquid delivered into the flask.
+                    </li>
+                    <li>Parallax when reading burette: use eye-level readings.</li>
+                    <li>Overshooting end point: add one drop at a time near colour change.</li>
+                    <li>Wrong indicator: select one whose transition range matches the steep pH change.</li>
+                    <li>Wet burette or pipette not rinsed with its solution: residual water dilutes the solution.</li>
+                    <li>Spillage or incomplete transfer: transfer carefully and rinse vessel walls where appropriate.
+                    </li>
+                </ul>
+            </section>
+
+            <section id="qual">
+                <h2>PART III — QUALITATIVE ANALYSIS</h2>
+                <p>Qualitative analysis identifies the ions, elements, gases or functional groups present in a sample.
+                    It relies on characteristic reactions such as precipitate formation, colour changes, gas evolution
+                    and flame colours.</p>
+                <div class="note"><b>How to write a qualitative answer:</b> state (1) the reagent and conditions, (2)
+                    the observation, and (3) the inference. Example: Add dilute nitric acid, then silver nitrate; a
+                    white precipitate forms — chloride ions may be present. Confirm by its behaviour with dilute
+                    ammonia.</div>
+            </section>
+
+            <section id="gases">
+                <h2>13. Tests for common gases</h2>
+                <table>
+                    <tr>
+                        <th>Gas</th>
+                        <th>Test</th>
+                        <th>Positive observation</th>
+                        <th>Inference</th>
+                    </tr>
+                    <tr>
+                        <td>Hydrogen, H₂</td>
+                        <td>Bring a lighted splint to the gas.</td>
+                        <td>Squeaky pop.</td>
+                        <td>Hydrogen present.</td>
+                    </tr>
+                    <tr>
+                        <td>Oxygen, O₂</td>
+                        <td>Insert a glowing splint.</td>
+                        <td>Splint relights.</td>
+                        <td>Oxygen supports combustion.</td>
+                    </tr>
+                    <tr>
+                        <td>Carbon dioxide, CO₂</td>
+                        <td>Bubble through limewater, Ca(OH)₂.</td>
+                        <td>Limewater turns milky due to CaCO₃.</td>
+                        <td>CO₂ present.</td>
+                    </tr>
+                    <tr>
+                        <td>Ammonia, NH₃</td>
+                        <td>Hold damp red litmus near gas.</td>
+                        <td>Paper turns blue.</td>
+                        <td>Ammonia is alkaline.</td>
+                    </tr>
+                    <tr>
+                        <td>Chlorine, Cl₂</td>
+                        <td>Hold damp blue litmus near gas.</td>
+                        <td>Turns red then is bleached white.</td>
+                        <td>Chlorine is acidic in moisture and bleaching.</td>
+                    </tr>
+                    <tr>
+                        <td>Sulphur dioxide, SO₂</td>
+                        <td>Use acidified potassium dichromate(VI) paper/solution.</td>
+                        <td>Orange changes to green.</td>
+                        <td>SO₂ is a reducing agent.</td>
+                    </tr>
+                    <tr>
+                        <td>Hydrogen chloride, HCl</td>
+                        <td>Bring a glass rod dipped in ammonia near the gas.</td>
+                        <td>Dense white fumes of NH₄Cl.</td>
+                        <td>Hydrogen chloride present.</td>
+                    </tr>
+                    <tr>
+                        <td>Water vapour</td>
+                        <td>Use anhydrous copper(II) sulphate.</td>
+                        <td>White solid turns blue.</td>
+                        <td>Water present.</td>
+                    </tr>
+                    <tr>
+                        <td>Water vapour</td>
+                        <td>Use blue cobalt chloride paper.</td>
+                        <td>Blue paper turns pink.</td>
+                        <td>Water present.</td>
+                    </tr>
+                </table>
+                <h3>Important equations</h3>
+                <div class="eq">CO₂ + Ca(OH)₂ → CaCO₃(s) + H₂O</div>
+                <div class="eq">NH₃ + HCl → NH₄Cl(s)</div>
+                <div class="eq">CuSO₄ (anhydrous, white) + 5H₂O → CuSO₄·5H₂O (blue)</div>
+                <p>Excess carbon dioxide can make the milky limewater clear again because soluble calcium
+                    hydrogencarbonate forms:</p>
+                <div class="eq">CaCO₃(s) + CO₂(g) + H₂O(l) → Ca(HCO₃)₂(aq)</div>
+                <div class="warning"><b>Safety:</b> never identify gases by smelling them directly. Chlorine, ammonia,
+                    sulphur dioxide and hydrogen chloride are irritating or harmful. Gas tests should be carried out by
+                    a teacher or in a properly equipped laboratory using small quantities and appropriate ventilation.
+                </div>
+            </section>
+
+            <section id="cations">
+                <h2>14. Qualitative tests for cations</h2>
+                <p>Cations are positively charged ions. A common school method is to add aqueous sodium hydroxide (NaOH)
+                    or aqueous ammonia (NH₃) dropwise, then in excess, and observe the precipitate.</p>
+                <h3>Tests with aqueous sodium hydroxide</h3>
+                <table>
+                    <tr>
+                        <th>Cation</th>
+                        <th>NaOH added dropwise</th>
+                        <th>NaOH in excess</th>
+                        <th>Likely inference</th>
+                    </tr>
+                    <tr>
+                        <td>Cu²⁺</td>
+                        <td>Light blue precipitate</td>
+                        <td>Insoluble</td>
+                        <td>Cu(OH)₂</td>
+                    </tr>
+                    <tr>
+                        <td>Fe²⁺</td>
+                        <td>Green precipitate</td>
+                        <td>Insoluble; may turn brown on standing</td>
+                        <td>Fe(OH)₂ oxidises to brown Fe(OH)₃.</td>
+                    </tr>
+                    <tr>
+                        <td>Fe³⁺</td>
+                        <td>Reddish-brown precipitate</td>
+                        <td>Insoluble</td>
+                        <td>Fe(OH)₃</td>
+                    </tr>
+                    <tr>
+                        <td>Al³⁺</td>
+                        <td>White precipitate</td>
+                        <td>Dissolves in excess</td>
+                        <td>Amphoteric Al(OH)₃</td>
+                    </tr>
+                    <tr>
+                        <td>Zn²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Dissolves in excess</td>
+                        <td>Amphoteric Zn(OH)₂</td>
+                    </tr>
+                    <tr>
+                        <td>Pb²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Dissolves in excess</td>
+                        <td>Pb(OH)₂ is amphoteric</td>
+                    </tr>
+                    <tr>
+                        <td>Ca²⁺</td>
+                        <td>White precipitate, often slight</td>
+                        <td>Insoluble</td>
+                        <td>Ca(OH)₂</td>
+                    </tr>
+                    <tr>
+                        <td>Mg²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Insoluble</td>
+                        <td>Mg(OH)₂</td>
+                    </tr>
+                    <tr>
+                        <td>NH₄⁺</td>
+                        <td>On warming with NaOH, ammonia gas evolves</td>
+                        <td>—</td>
+                        <td>Damp red litmus turns blue.</td>
+                    </tr>
+                </table>
+                <h3>Tests with aqueous ammonia</h3>
+                <table>
+                    <tr>
+                        <th>Cation</th>
+                        <th>Ammonia added dropwise</th>
+                        <th>Ammonia in excess</th>
+                    </tr>
+                    <tr>
+                        <td>Cu²⁺</td>
+                        <td>Light blue precipitate</td>
+                        <td>Dissolves to form deep blue solution</td>
+                    </tr>
+                    <tr>
+                        <td>Fe²⁺</td>
+                        <td>Green precipitate</td>
+                        <td>Insoluble; may turn brown on standing</td>
+                    </tr>
+                    <tr>
+                        <td>Fe³⁺</td>
+                        <td>Reddish-brown precipitate</td>
+                        <td>Insoluble</td>
+                    </tr>
+                    <tr>
+                        <td>Al³⁺</td>
+                        <td>White precipitate</td>
+                        <td>Insoluble</td>
+                    </tr>
+                    <tr>
+                        <td>Zn²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Dissolves in excess to a colourless solution</td>
+                    </tr>
+                    <tr>
+                        <td>Pb²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Usually insoluble in excess aqueous ammonia</td>
+                    </tr>
+                    <tr>
+                        <td>Ca²⁺</td>
+                        <td>Usually no precipitate</td>
+                        <td>No characteristic change</td>
+                    </tr>
+                    <tr>
+                        <td>Mg²⁺</td>
+                        <td>White precipitate</td>
+                        <td>Insoluble</td>
+                    </tr>
+                </table>
+                <h3>Equations for common precipitates</h3>
+                <div class="eq">Cu²⁺ + 2OH⁻ → Cu(OH)₂(s)</div>
+                <div class="eq">Fe²⁺ + 2OH⁻ → Fe(OH)₂(s)</div>
+                <div class="eq">Fe³⁺ + 3OH⁻ → Fe(OH)₃(s)</div>
+                <div class="eq">Al³⁺ + 3OH⁻ → Al(OH)₃(s)</div>
+                <div class="eq">Zn²⁺ + 2OH⁻ → Zn(OH)₂(s)</div>
+                <h3>Amphoteric hydroxides</h3>
+                <p>Aluminium hydroxide, zinc hydroxide and lead(II) hydroxide dissolve in excess strong alkali because
+                    they are amphoteric: they react with both acids and bases. This behaviour helps distinguish them
+                    from many other metal hydroxides.</p>
+                <h3>Confirmatory tests</h3>
+                <ul>
+                    <li><b>Cu²⁺:</b> excess ammonia gives a characteristic deep blue solution.</li>
+                    <li><b>Fe²⁺:</b> potassium hexacyanoferrate(III) can give a deep blue precipitate; the test is used
+                        under appropriate laboratory conditions.</li>
+                    <li><b>Fe³⁺:</b> thiocyanate ions give a blood-red complex solution.</li>
+                    <li><b>NH₄⁺:</b> warm with aqueous NaOH; evolved ammonia turns damp red litmus blue.</li>
+                </ul>
+                <div class="warning">Precipitate colours can vary with concentration, reagent quantity, oxidation by air
+                    and experimental conditions. Treat colour and solubility patterns as evidence, and use confirmatory
+                    tests when required.</div>
+            </section>
+
+            <section id="anions">
+                <h2>15. Qualitative tests for anions</h2>
+                <p>Anions are negatively charged ions. Tests often involve adding dilute acids, silver nitrate, barium
+                    salts or other specific reagents. The order of testing matters because one reagent may interfere
+                    with another test.</p>
+                <table>
+                    <tr>
+                        <th>Anion</th>
+                        <th>Test/reagent</th>
+                        <th>Observation</th>
+                        <th>Inference</th>
+                    </tr>
+                    <tr>
+                        <td>Carbonate, CO₃²⁻</td>
+                        <td>Add dilute acid; test evolved gas with limewater.</td>
+                        <td>Effervescence; gas turns limewater milky.</td>
+                        <td>Carbon dioxide formed; carbonate likely.</td>
+                    </tr>
+                    <tr>
+                        <td>Hydrogencarbonate, HCO₃⁻</td>
+                        <td>Add dilute acid; pass gas into limewater.</td>
+                        <td>Effervescence; CO₂ turns limewater milky.</td>
+                        <td>Hydrogencarbonate may be present; use additional tests to distinguish.</td>
+                    </tr>
+                    <tr>
+                        <td>Sulphate, SO₄²⁻</td>
+                        <td>Acidify with dilute HCl or HNO₃, then add BaCl₂ or Ba(NO₃)₂.</td>
+                        <td>White precipitate insoluble in dilute acid.</td>
+                        <td>BaSO₄; sulphate present.</td>
+                    </tr>
+                    <tr>
+                        <td>Sulphite, SO₃²⁻</td>
+                        <td>Add dilute acid; test gas with acidified dichromate.</td>
+                        <td>SO₂ evolves; orange dichromate turns green.</td>
+                        <td>Sulphite likely.</td>
+                    </tr>
+                    <tr>
+                        <td>Chloride, Cl⁻</td>
+                        <td>Acidify with dilute nitric acid, then add AgNO₃.</td>
+                        <td>White precipitate; dissolves in dilute ammonia.</td>
+                        <td>AgCl; chloride present.</td>
+                    </tr>
+                    <tr>
+                        <td>Bromide, Br⁻</td>
+                        <td>Acidify with dilute nitric acid, then add AgNO₃.</td>
+                        <td>Cream precipitate; dissolves in concentrated ammonia more readily than dilute.</td>
+                        <td>AgBr; bromide likely.</td>
+                    </tr>
+                    <tr>
+                        <td>Iodide, I⁻</td>
+                        <td>Acidify with dilute nitric acid, then add AgNO₃.</td>
+                        <td>Yellow precipitate; insoluble in ammonia.</td>
+                        <td>AgI; iodide likely.</td>
+                    </tr>
+                    <tr>
+                        <td>Nitrate, NO₃⁻</td>
+                        <td>Brown-ring test using freshly prepared FeSO₄ and carefully layered concentrated H₂SO₄.</td>
+                        <td>Brown ring at the liquid junction.</td>
+                        <td>Nitrate present.</td>
+                    </tr>
+                    <tr>
+                        <td>Ethanoate, CH₃COO⁻</td>
+                        <td>Add dilute acid or warm with ethanol and concentrated H₂SO₄ only in a supervised lab.</td>
+                        <td>Vinegar-like smell on acidification; ester-like fruity smell in ester test.</td>
+                        <td>Ethanoate may be present.</td>
+                    </tr>
+                    <tr>
+                        <td>Phosphate, PO₄³⁻</td>
+                        <td>Ammonium molybdate in nitric acid, warm gently.</td>
+                        <td>Yellow precipitate.</td>
+                        <td>Phosphate present.</td>
+                    </tr>
+                </table>
+                <h3>Equations to know</h3>
+                <div class="eq">CO₃²⁻ + 2H⁺ → CO₂(g) + H₂O(l)</div>
+                <div class="eq">Ba²⁺ + SO₄²⁻ → BaSO₄(s)</div>
+                <div class="eq">Ag⁺ + Cl⁻ → AgCl(s)</div>
+                <div class="eq">Ag⁺ + Br⁻ → AgBr(s)</div>
+                <div class="eq">Ag⁺ + I⁻ → AgI(s)</div>
+                <h3>Why acidify before testing halides or sulphate?</h3>
+                <p>For the silver nitrate test, dilute nitric acid removes interfering carbonate ions that could
+                    otherwise form a precipitate with silver ions. Nitric acid is used because nitrate ions do not
+                    normally form an insoluble silver salt. For sulphate testing, acidification helps remove interfering
+                    anions such as carbonate; the chosen acid must not introduce the ion being tested.</p>
+                <div class="warning">Do not acidify a chloride sample with hydrochloric acid before the silver nitrate
+                    test: that would add chloride ions and create a false positive. Use dilute nitric acid as specified.
+                </div>
+                <h3>Distinguishing carbonate and sulphite</h3>
+                <p>Both can release a gas when acid is added. Carbonate produces CO₂, which turns limewater milky but
+                    does not reduce acidified potassium dichromate. Sulphite produces SO₂, which turns acidified
+                    dichromate from orange to green and can also decolourise acidified permanganate.</p>
+            </section>
+
+            <section id="flame">
+                <h2>16. Flame tests</h2>
+                <p>Flame tests help identify certain metal ions. Heat excites electrons to higher energy levels. When
+                    electrons return to lower levels, light of characteristic wavelengths is emitted.</p>
+                <table>
+                    <tr>
+                        <th>Ion</th>
+                        <th>Typical flame colour</th>
+                    </tr>
+                    <tr>
+                        <td>Lithium, Li⁺</td>
+                        <td>Crimson red</td>
+                    </tr>
+                    <tr>
+                        <td>Sodium, Na⁺</td>
+                        <td>Intense yellow</td>
+                    </tr>
+                    <tr>
+                        <td>Potassium, K⁺</td>
+                        <td>Lilac</td>
+                    </tr>
+                    <tr>
+                        <td>Calcium, Ca²⁺</td>
+                        <td>Brick/orange-red</td>
+                    </tr>
+                    <tr>
+                        <td>Strontium, Sr²⁺</td>
+                        <td>Scarlet red</td>
+                    </tr>
+                    <tr>
+                        <td>Barium, Ba²⁺</td>
+                        <td>Apple green</td>
+                    </tr>
+                    <tr>
+                        <td>Copper, Cu²⁺</td>
+                        <td>Blue-green</td>
+                    </tr>
+                </table>
+                <h3>Procedure</h3>
+                <ol>
+                    <li>Clean a nichrome or platinum wire loop with suitable acid and heat it until it gives no colour
+                        (as directed by the laboratory method).</li>
+                    <li>Dip the clean loop into the sample.</li>
+                    <li>Place it in the non-luminous flame of a Bunsen burner.</li>
+                    <li>Observe the flame colour and compare it with known references.</li>
+                </ol>
+                <p>Sodium contamination is common and its strong yellow emission can mask other colours. A cobalt-blue
+                    glass may help reduce sodium's yellow light when testing potassium in appropriate school procedures.
+                </p>
+            </section>
+
+            <section id="organic">
+                <h2>17. Basic tests in organic chemistry</h2>
+                <p>Some qualitative tests identify common functional groups or types of organic compounds. The result
+                    should be interpreted with the structure and conditions in mind.</p>
+                <table>
+                    <tr>
+                        <th>Substance/group</th>
+                        <th>Test</th>
+                        <th>Positive observation</th>
+                    </tr>
+                    <tr>
+                        <td>Unsaturation (C=C or C≡C)</td>
+                        <td>Add bromine water and shake.</td>
+                        <td>Orange/brown colour is decolourised (in the absence of interfering reactions).</td>
+                    </tr>
+                    <tr>
+                        <td>Unsaturation</td>
+                        <td>Cold, dilute alkaline KMnO₄ (Baeyer's test).</td>
+                        <td>Purple colour decolourises and brown MnO₂ may form.</td>
+                    </tr>
+                    <tr>
+                        <td>Carboxylic acid</td>
+                        <td>Add sodium hydrogencarbonate or carbonate.</td>
+                        <td>Effervescence of CO₂.</td>
+                    </tr>
+                    <tr>
+                        <td>Alcohol (some primary/secondary)</td>
+                        <td>Acidified potassium dichromate, warm under controlled conditions.</td>
+                        <td>Orange may turn green when oxidised.</td>
+                    </tr>
+                    <tr>
+                        <td>Aldehyde</td>
+                        <td>Tollens' reagent, warmed carefully by trained staff.</td>
+                        <td>Silver mirror or grey silver deposit.</td>
+                    </tr>
+                    <tr>
+                        <td>Aldehyde</td>
+                        <td>Fehling's solution, warm.</td>
+                        <td>Blue solution gives brick-red Cu₂O precipitate for many aliphatic aldehydes.</td>
+                    </tr>
+                    <tr>
+                        <td>Starch</td>
+                        <td>Add iodine solution.</td>
+                        <td>Blue-black colour.</td>
+                    </tr>
+                    <tr>
+                        <td>Protein</td>
+                        <td>Biuret test (alkali and dilute copper(II) sulphate).</td>
+                        <td>Violet/purple colour.</td>
+                    </tr>
+                </table>
+                <p>These are introductory screening tests, not proof of a unique structure. Other substances can
+                    sometimes give similar results, so confirmatory tests and appropriate controls are important.</p>
+                <div class="warning">Tollens' reagent must be freshly prepared and never stored; residues can form
+                    hazardous explosive compounds. Concentrated acids, alkalis and oxidising reagents must only be
+                    handled under trained supervision with suitable protective equipment.</div>
+            </section>
+
+            <section id="lab">
+                <h2>18. Laboratory techniques, apparatus and safety</h2>
+                <h3>Separation and preparation techniques</h3>
+                <ul>
+                    <li><b>Filtration:</b> separates an insoluble solid from a liquid. Solid retained is residue; liquid
+                        passing through is filtrate.</li>
+                    <li><b>Crystallisation:</b> obtains crystals from a solution by concentrating and cooling it. Avoid
+                        excessive heating if the substance decomposes.</li>
+                    <li><b>Evaporation:</b> removes solvent to concentrate or recover a dissolved solid; not suitable if
+                        the solute decomposes on heating.</li>
+                    <li><b>Distillation:</b> separates liquids by differences in boiling point or recovers a solvent
+                        from a solution.</li>
+                    <li><b>Fractional distillation:</b> separates miscible liquids with closer boiling points using a
+                        fractionating column.</li>
+                    <li><b>Decantation:</b> carefully pours off liquid from a settled solid or from an immiscible liquid
+                        layer.</li>
+                    <li><b>Chromatography:</b> separates components by different affinities for stationary and mobile
+                        phases.</li>
+                </ul>
+                <h3>Common apparatus</h3>
+                <table>
+                    <tr>
+                        <th>Apparatus</th>
+                        <th>Purpose</th>
+                    </tr>
+                    <tr>
+                        <td>Balance</td>
+                        <td>Measures mass.</td>
+                    </tr>
+                    <tr>
+                        <td>Measuring cylinder</td>
+                        <td>Measures approximate liquid volume.</td>
+                    </tr>
+                    <tr>
+                        <td>Beaker</td>
+                        <td>Holds, mixes or heats liquids; not for precise volume measurement.</td>
+                    </tr>
+                    <tr>
+                        <td>Test tube</td>
+                        <td>Small-scale reactions.</td>
+                    </tr>
+                    <tr>
+                        <td>Dropper</td>
+                        <td>Adds small amounts of liquid.</td>
+                    </tr>
+                    <tr>
+                        <td>Thermometer</td>
+                        <td>Measures temperature.</td>
+                    </tr>
+                    <tr>
+                        <td>Filter funnel and paper</td>
+                        <td>Separate precipitate from liquid.</td>
+                    </tr>
+                    <tr>
+                        <td>Desiccator</td>
+                        <td>Cools and stores dry samples away from moisture.</td>
+                    </tr>
+                    <tr>
+                        <td>Crucible</td>
+                        <td>Strongly heats small solid samples.</td>
+                    </tr>
+                </table>
+                <h3>Laboratory safety rules</h3>
+                <ul>
+                    <li>Wear safety goggles, a lab coat and suitable gloves when required.</li>
+                    <li>Never taste chemicals or pipette by mouth.</li>
+                    <li>Never smell a gas directly; use only an approved wafting method if instructed and safe.</li>
+                    <li>Add acid to water slowly when dilution is required, never water to concentrated acid.</li>
+                    <li>Keep flammable liquids away from flames.</li>
+                    <li>Label all solutions and dispose of chemicals as instructed.</li>
+                    <li>Report spills, broken glass and accidents immediately.</li>
+                    <li>Do not carry out brown-ring, strong-acid, toxic-gas or hazardous organic reagent tests without
+                        trained supervision.</li>
+                </ul>
+            </section>
+
+            <section id="practice">
+                <h2>19. Practice questions</h2>
+                <p>Attempt the questions before reading the worked answers. These are original revision questions, not
+                    actual JAMB past questions.</p>
+                <h3>Stoichiometry</h3>
+                <ol>
+                    <li>Balance: Fe + O₂ → Fe₂O₃.</li>
+                    <li>Calculate the molar mass of Ca(OH)₂. (Ca = 40, O = 16, H = 1.)</li>
+                    <li>How many moles are present in 11 g of CO₂? (C = 12, O = 16.)</li>
+                    <li>How many molecules are present in 0.25 mol of a substance? Use Nₐ = 6.02 × 10²³ mol⁻¹.</li>
+                    <li>What mass of MgO is produced when 6.0 g of Mg reacts completely with oxygen? (Mg = 24, O = 16.)
+                    </li>
+                    <li>Calculate the volume of 0.50 mol of a gas at RTP if molar volume = 24 dm³ mol⁻¹.</li>
+                    <li>What is the concentration of a solution containing 0.15 mol in 300 cm³?</li>
+                    <li>What volume of 1.0 mol dm⁻³ stock solution is needed to prepare 100 cm³ of 0.10 mol dm⁻³
+                        solution?</li>
+                    <li>A reaction has a theoretical yield of 20 g and an actual yield of 15 g. Calculate percentage
+                        yield.</li>
+                    <li>A compound contains 24 g carbon and 4 g hydrogen only. Find its empirical formula. (C = 12, H =
+                        1.)</li>
+                </ol>
+                <h3>Quantitative analysis</h3>
+                <ol start="11">
+                    <li>25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.10 mol dm⁻³ HCl. Calculate the NaOH
+                        concentration.</li>
+                    <li>25.0 cm³ of H₂SO₄ reacts with 40.0 cm³ of 0.10 mol dm⁻³ NaOH. Calculate the H₂SO₄ concentration.
+                    </li>
+                    <li>State two reasons why a conical flask is rinsed with distilled water rather than the solution
+                        being analysed.</li>
+                    <li>What is the difference between an end point and an equivalence point?</li>
+                    <li>Give one suitable indicator for a strong acid–weak base titration.</li>
+                </ol>
+                <h3>Qualitative analysis</h3>
+                <ol start="16">
+                    <li>Which gas relights a glowing splint?</li>
+                    <li>What is observed when carbon dioxide is bubbled through limewater?</li>
+                    <li>A solution gives a light blue precipitate with NaOH, insoluble in excess. Which common cation is
+                        indicated?</li>
+                    <li>A solution gives a white precipitate with NaOH that dissolves in excess. Name two possible
+                        cations.</li>
+                    <li>What is the confirmatory observation for chloride ions with acidified silver nitrate followed by
+                        dilute ammonia?</li>
+                    <li>Which anion gives a white precipitate with acidified barium solution that remains insoluble in
+                        dilute acid?</li>
+                    <li>What flame colour is typical of potassium ions?</li>
+                    <li>What is the gas test for ammonium ions when warmed with aqueous sodium hydroxide?</li>
+                    <li>How can carbonate and sulphite be distinguished after adding dilute acid?</li>
+                    <li>What does decolourisation of bromine water commonly indicate in an organic sample?</li>
+                </ol>
+            </section>
+
+            <section id="answers">
+                <h2>20. Worked answers and explanations</h2>
+                <ol>
+                    <li><b>4Fe + 3O₂ → 2Fe₂O₃.</b> This balances four iron atoms and six oxygen atoms on both sides.
+                    </li>
+                    <li>M[Ca(OH)₂] = 40 + 2(16 + 1) = <b>74 g mol⁻¹</b>.</li>
+                    <li>M(CO₂) = 44 g mol⁻¹. n = 11/44 = <b>0.25 mol</b>.</li>
+                    <li>N = 0.25 × 6.02 × 10²³ = <b>1.505 × 10²³ molecules/entities</b>.</li>
+                    <li>2Mg + O₂ → 2MgO. n(Mg) = 6/24 = 0.25 mol. Ratio Mg:MgO = 1:1. M(MgO) = 40. Mass = 0.25 × 40 =
+                        <b>10 g</b>.</li>
+                    <li>V = nVₘ = 0.50 × 24 = <b>12 dm³</b>.</li>
+                    <li>V = 300/1000 = 0.300 dm³. C = 0.15/0.300 = <b>0.50 mol dm⁻³</b>.</li>
+                    <li>C₁V₁ = C₂V₂. V₁ = (0.10 × 100)/1.0 = <b>10 cm³</b>.</li>
+                    <li>% yield = (15/20) × 100 = <b>75%</b>.</li>
+                    <li>Moles C = 24/12 = 2; moles H = 4/1 = 4. Ratio 1:2. Empirical formula = <b>CH₂</b>.</li>
+                    <li>HCl + NaOH → NaCl + H₂O. n(HCl) = 0.10 × 0.0200 = 0.00200 mol. Ratio 1:1, so n(NaOH) = 0.00200
+                        mol. C(NaOH) = 0.00200/0.0250 = <b>0.0800 mol dm⁻³</b>.</li>
+                    <li>H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. n(NaOH) = 0.10 × 0.0400 = 0.00400 mol. n(H₂SO₄) = 0.00400/2 =
+                        0.00200 mol. C = 0.00200/0.0250 = <b>0.0800 mol dm⁻³</b>.</li>
+                    <li>Distilled water does not add more analyte or change the number of moles delivered by the
+                        pipette; it also rinses all analyte into the reaction mixture. The flask does not need to be dry
+                        for titration.</li>
+                    <li>The equivalence point is the exact stoichiometric completion point; the end point is the
+                        observed indicator colour change. A good indicator makes them occur very close together.</li>
+                    <li><b>Methyl orange</b> is commonly suitable for strong acid–weak base titration.</li>
+                    <li><b>Oxygen.</b> It supports combustion and relights a glowing splint.</li>
+                    <li>Limewater turns <b>milky</b> due to insoluble calcium carbonate.</li>
+                    <li><b>Cu²⁺ (copper(II)).</b> It gives a light blue copper(II) hydroxide precipitate.</li>
+                    <li><b>Al³⁺ and Zn²⁺</b> are common possibilities; Pb²⁺ can also dissolve in excess NaOH.</li>
+                    <li>A white AgCl precipitate forms and <b>dissolves in dilute ammonia</b>.</li>
+                    <li><b>Sulphate, SO₄²⁻.</b> It forms white barium sulphate insoluble in dilute acid.</li>
+                    <li><b>Lilac.</b></li>
+                    <li>Warm with aqueous NaOH; ammonia gas is released and turns <b>damp red litmus paper blue</b>.
+                    </li>
+                    <li>Both may release gas. CO₂ turns limewater milky but does not reduce acidified dichromate; SO₂
+                        turns acidified potassium dichromate from orange to green.</li>
+                    <li>It commonly indicates <b>unsaturation</b>, such as a carbon–carbon double bond or triple bond,
+                        subject to test conditions and possible interferences.</li>
+                </ol>
+            </section>
+
+            <section id="checklist">
+                <h2>21. Final revision checklist</h2>
+                <ul>
+                    <li>□ I can write formulae from ion charges and balance chemical equations.</li>
+                    <li>□ I understand the mole, Avogadro constant, Aᵣ, Mᵣ and molar mass.</li>
+                    <li>□ I can convert between mass, moles, particles and gas volume.</li>
+                    <li>□ I can use balanced equations to calculate reacting masses and volumes.</li>
+                    <li>□ I can calculate concentration, dilution, purity, yield and limiting reactants.</li>
+                    <li>□ I can determine empirical and molecular formulae.</li>
+                    <li>□ I understand volumetric analysis, apparatus, indicators and titration procedure.</li>
+                    <li>□ I can calculate unknown concentrations using the correct mole ratio.</li>
+                    <li>□ I understand redox titration and oxidation numbers.</li>
+                    <li>□ I can explain the steps and calculations in gravimetric analysis.</li>
+                    <li>□ I can distinguish accuracy, precision and sources of experimental error.</li>
+                    <li>□ I know the tests for hydrogen, oxygen, carbon dioxide, ammonia, chlorine and other common
+                        gases.</li>
+                    <li>□ I can identify common cations using NaOH and aqueous ammonia.</li>
+                    <li>□ I can identify carbonate, sulphate, sulphite, halide and nitrate ions.</li>
+                    <li>□ I know common flame-test colours.</li>
+                    <li>□ I can describe basic organic tests for unsaturation, acids, aldehydes, starch and proteins.
+                    </li>
+                    <li>□ I know laboratory apparatus, safe handling and correct experimental procedure.</li>
+                    <li>□ I have practised calculations without looking at the worked examples.</li>
+                </ul>
+                <div class="note"><b>Final advice:</b> Practise at least a few mole and titration calculations every
+                    day. For qualitative analysis, memorise the reagent–observation–inference pattern, but understand
+                    why each result occurs. Check the current JAMB Chemistry syllabus for any year-specific changes.
+                </div>
+            </section>
+
+            <section>
+                <h2>Further study and syllabus check</h2>
+                <ul>
+                    <li><a href="https://ibass.jamb.gov.ng/" target="_blank" rel="noopener">JAMB Integrated Brochure and
+                            Syllabus System (IBASS)</a> — confirm the current official Chemistry syllabus.</li>
+                    <li><a href="https://www.rsc.org/" target="_blank" rel="noopener">Royal Society of Chemistry</a> —
+                        chemistry learning and laboratory resources.</li>
+                    <li><a href="https://www.nist.gov/pml/owm" target="_blank" rel="noopener">NIST Office of Weights and
+                            Measures</a> — measurement and standards reference.</li>
+                </ul>
+                <p class="small">Prepared as a teaching and revision resource for senior secondary chemistry and JAMB
+                    preparation. Practical tests described here are for supervised school laboratories; they are not
+                    instructions to perform hazardous reactions at home.</p>
+            </section>
+        </main>
+    </div>
+    <footer>SS3 Chemistry • Stoichiometry, Quantitative & Qualitative Analysis</footer>
+</body>
+
+</html>

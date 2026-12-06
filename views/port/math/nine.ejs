@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Mathematics: Trigonometry Complete Lesson Note</title>
+    <style>
+        :root {
+            --navy: #10264a;
+            --blue: #2457a7;
+            --pale: #edf4ff;
+            --ink: #202938;
+            --muted: #5b6678;
+            --line: #d9e2ef;
+            --green: #eaf7ef;
+            --orange: #fff5e8
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f4f7fb;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        header {
+            background: linear-gradient(135deg, #10264a, #2457a7);
+            color: #fff;
+            padding: 34px 20px
+        }
+
+        header .wrap,
+        main {
+            max-width: 1000px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.6rem);
+            line-height: 1.2;
+            margin: 0 0 10px
+        }
+
+        header p {
+            margin: 0;
+            color: #e6efff
+        }
+
+        main {
+            padding: 22px 16px 60px
+        }
+
+        .intro,
+        .topic,
+        .example,
+        .note,
+        .answer {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 18px;
+            margin: 0 0 18px;
+            box-shadow: 0 3px 12px rgba(16, 38, 74, .045)
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 1.55rem;
+            margin: 32px 0 12px;
+            border-bottom: 2px solid var(--line);
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: var(--blue);
+            font-size: 1.16rem;
+            margin: 22px 0 8px
+        }
+
+        h4 {
+            margin: 14px 0 6px;
+            color: var(--navy)
+        }
+
+        p {
+            margin: 8px 0
+        }
+
+        ul,
+        ol {
+            padding-left: 25px
+        }
+
+        li {
+            margin: 4px 0
+        }
+
+        .formula {
+            background: var(--pale);
+            border-left: 4px solid var(--blue);
+            padding: 12px 14px;
+            margin: 12px 0;
+            border-radius: 6px;
+            font-weight: 600;
+            overflow-wrap: anywhere
+        }
+
+        .example {
+            border-left: 5px solid #2e8b57
+        }
+
+        .example h3 {
+            margin-top: 0;
+            color: #17663b
+        }
+
+        .step {
+            margin: 8px 0;
+            padding-left: 12px;
+            border-left: 2px solid #b8cce8
+        }
+
+        .note {
+            background: var(--orange);
+            border-color: #f0dfc6
+        }
+
+        .answer {
+            background: var(--green);
+            border-color: #cce8d5
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+            background: #fff
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: var(--pale);
+            color: var(--navy)
+        }
+
+        .toc a {
+            color: var(--blue);
+            text-decoration: none
+        }
+
+        .toc a:hover {
+            text-decoration: underline
+        }
+
+        .small {
+            color: var(--muted);
+            font-size: .94rem
+        }
+
+        .math {
+            font-family: "Cambria Math", Georgia, serif;
+            font-size: 1.04em
+        }
+
+        svg {
+            max-width: 100%;
+            height: auto
+        }
+
+        .diagram {
+            background: #fbfdff;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 10px;
+            margin: 12px 0;
+            text-align: center
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .intro,
+            .topic,
+            .example,
+            .note,
+            .answer {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            header {
+                background: #fff;
+                color: #000;
+                border-bottom: 2px solid #222
+            }
+
+            header p {
+                color: #333
+            }
+
+            a {
+                color: #000
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <h1>SS3 Mathematics: Trigonometry</h1>
+            <p>Complete lesson note: ratios, identities, graphs, equations, triangles, bearings and applications</p>
+        </div>
+    </header>
+    <main>
+        <section class="intro">
+            <h2 style="margin-top:0">Introduction</h2>
+            <p><b>Trigonometry</b> is the branch of mathematics that studies the relationships between the angles and
+                sides of triangles. The word comes from Greek words meaning triangle measurement. It is used in
+                surveying, navigation, engineering, architecture, physics and many everyday measurement problems.</p>
+            <p>Trigonometry is especially concerned with the six trigonometric ratios: sine, cosine, tangent, cosecant,
+                secant and cotangent.</p>
+            <div class="toc"><b>Contents</b>
+                <ol>
+                    <li><a href="#angles">Angles and angle measurement</a></li>
+                    <li><a href="#right">Right-angled triangles and basic ratios</a></li>
+                    <li><a href="#special">Special angles and exact values</a></li>
+                    <li><a href="#identities">Trigonometric identities</a></li>
+                    <li><a href="#quadrants">Signs in the four quadrants</a></li>
+                    <li><a href="#graphs">Graphs of trigonometric functions</a></li>
+                    <li><a href="#equations">Trigonometric equations</a></li>
+                    <li><a href="#nonright">Sine rule, cosine rule and area</a></li>
+                    <li><a href="#bearings">Bearings, elevation and depression</a></li>
+                    <li><a href="#radian">Radians and arc measurement</a></li>
+                    <li><a href="#applications">Applications and word problems</a></li>
+                    <li><a href="#revision">Revision exercise and answers</a></li>
+                </ol>
+            </div>
+        </section>
+
+        <h2 id="angles">1. Angles and Angle Measurement</h2>
+        <section class="topic">
+            <h3>1.1 Meaning of an angle</h3>
+            <p>An angle is the amount of rotation between two lines or rays that meet at a common point called the
+                vertex. Angles are commonly measured in degrees (°) or radians.</p>
+            <h3>1.2 Types of angles</h3>
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Size</th>
+                </tr>
+                <tr>
+                    <td>Acute</td>
+                    <td>Greater than 0° but less than 90°</td>
+                </tr>
+                <tr>
+                    <td>Right</td>
+                    <td>Exactly 90°</td>
+                </tr>
+                <tr>
+                    <td>Obtuse</td>
+                    <td>Greater than 90° but less than 180°</td>
+                </tr>
+                <tr>
+                    <td>Straight</td>
+                    <td>Exactly 180°</td>
+                </tr>
+                <tr>
+                    <td>Reflex</td>
+                    <td>Greater than 180° but less than 360°</td>
+                </tr>
+                <tr>
+                    <td>Complete revolution</td>
+                    <td>360°</td>
+                </tr>
+            </table>
+            <h3>1.3 Important angle facts</h3>
+            <ul>
+                <li>Angles on a straight line add up to 180°.</li>
+                <li>Angles at a point add up to 360°.</li>
+                <li>Vertically opposite angles are equal.</li>
+                <li>Angles in a triangle add up to 180°.</li>
+                <li>Angles in a quadrilateral add up to 360°.</li>
+                <li>For parallel lines cut by a transversal, corresponding angles are equal, alternate interior angles
+                    are equal, and co-interior angles add up to 180°.</li>
+            </ul>
+            <h3>1.4 Positive and negative angles</h3>
+            <p>By convention, anticlockwise rotation is positive and clockwise rotation is negative. An angle greater
+                than 360° may represent one or more complete rotations plus an additional angle. A negative angle
+                represents clockwise rotation.</p>
+            <h3>1.5 Complementary and supplementary angles</h3>
+            <ul>
+                <li><b>Complementary angles:</b> two angles whose sum is 90°.</li>
+                <li><b>Supplementary angles:</b> two angles whose sum is 180°.</li>
+            </ul>
+        </section>
+
+        <h2 id="right">2. Right-Angled Triangles and Trigonometric Ratios</h2>
+        <section class="topic">
+            <h3>2.1 Parts of a right-angled triangle</h3>
+            <p>In a right-angled triangle, the longest side, opposite the 90° angle, is the <b>hypotenuse</b>. Relative
+                to a chosen acute angle θ, the side directly opposite it is the <b>opposite</b>, while the side next to
+                it (not the hypotenuse) is the <b>adjacent</b>.</p>
+            <div class="diagram">
+                <svg viewBox="0 0 430 250" role="img"
+                    aria-label="Right triangle showing opposite, adjacent, hypotenuse and angle theta">
+                    <polygon points="70,195 350,195 350,55" fill="#eaf2ff" stroke="#2457a7" stroke-width="3" />
+                    <path d="M330 195 L330 175 L350 175" fill="none" stroke="#2457a7" stroke-width="2" />
+                    <path d="M110 195 A40 40 0 0 0 108 176" fill="none" stroke="#17663b" stroke-width="2" />
+                    <text x="108" y="183" fill="#17663b" font-size="17">θ</text>
+                    <text x="180" y="220" fill="#10264a" font-size="16">Adjacent</text>
+                    <text x="360" y="128" fill="#10264a" font-size="16">Opposite</text>
+                    <text x="175" y="105" fill="#10264a" font-size="16"
+                        transform="rotate(-26 175 105)">Hypotenuse</text>
+                    <text x="55" y="215" fill="#10264a" font-size="13">A</text><text x="354" y="212" fill="#10264a"
+                        font-size="13">B</text><text x="354" y="48" fill="#10264a" font-size="13">C</text>
+                </svg>
+                <small class="small">The side names opposite and adjacent are defined relative to the selected angle
+                    θ.</small>
+            </div>
+            <h3>2.2 The three primary trigonometric ratios</h3>
+            <p>For an acute angle θ in a right-angled triangle:</p>
+            <div class="formula">SOH: sin θ = Opposite / Hypotenuse<br>CAH: cos θ = Adjacent / Hypotenuse<br>TOA: tan θ
+                = Opposite / Adjacent</div>
+            <p>The memory aid <b>SOH–CAH–TOA</b> helps you remember which sides are used.</p>
+            <h3>2.3 The reciprocal ratios</h3>
+            <div class="formula">cosec θ = 1/sin θ = Hypotenuse/Opposite<br>sec θ = 1/cos θ = Hypotenuse/Adjacent<br>cot
+                θ = 1/tan θ = Adjacent/Opposite</div>
+            <p>These are read as cosecant, secant and cotangent. The abbreviations are cosec, sec and cot.</p>
+            <h3>2.4 Relationship between tangent, sine and cosine</h3>
+            <p>Dividing the sine ratio by the cosine ratio gives the tangent ratio:</p>
+            <div class="formula">tan θ = sin θ / cos θ</div>
+            <h3>2.5 Pythagoras' theorem</h3>
+            <p>In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two
+                sides.</p>
+            <div class="formula">Hypotenuse² = Opposite² + Adjacent²</div>
+            <p>This theorem is often used to find a missing side before calculating a trigonometric ratio.</p>
+            <h3>2.6 Finding a side or an angle</h3>
+            <p>To find a missing side, select the ratio containing the known side and the unknown side, substitute the
+                values, and rearrange. To find an angle, use the inverse trigonometric key on a calculator: sin⁻¹, cos⁻¹
+                or tan⁻¹. These are called inverse functions; sin⁻¹ does not mean 1/sin.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Finding a side using sine</h3>
+            <p>A right-angled triangle has an angle of 30° and a hypotenuse of 12 cm. Find the side opposite the angle.
+            </p>
+            <div class="step">Use sin θ = opposite/hypotenuse.<br>sin 30° = x/12</div>
+            <div class="step">Since sin 30° = 0.5:<br>0.5 = x/12<br>x = 12 × 0.5 = 6 cm.</div>
+            <p><b>Answer: 6 cm.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Finding a side using cosine</h3>
+            <p>A ladder 10 m long makes an angle of 60° with level ground. How far is the foot of the ladder from the
+                wall?</p>
+            <div class="step">The ground distance is adjacent and the ladder is the hypotenuse.<br>cos 60° = adjacent/10
+            </div>
+            <div class="step">Adjacent = 10 × 0.5 = <b>5 m</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Finding a side using tangent</h3>
+            <p>An observer stands 20 m from a tree. The angle of elevation to the top is 35°. Find the height of the
+                tree, assuming level ground.</p>
+            <div class="step">tan 35° = height/20</div>
+            <div class="step">height = 20 tan 35° ≈ 20 × 0.7002 = <b>14.0 m</b> (to 3 significant figures).</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Finding an angle</h3>
+            <p>In a right-angled triangle, the opposite side is 8 cm and the adjacent side is 6 cm. Find θ.</p>
+            <div class="step">tan θ = 8/6 = 4/3.</div>
+            <div class="step">θ = tan⁻¹(4/3) ≈ <b>53.1°</b>.</div>
+        </div>
+
+        <h2 id="special">3. Special Angles and Exact Values</h2>
+        <section class="topic">
+            <h3>3.1 Standard angles</h3>
+            <p>The most frequently used special angles are 0°, 30°, 45°, 60° and 90°. Their exact trigonometric values
+                should be memorised.</p>
+            <table>
+                <tr>
+                    <th>θ</th>
+                    <th>0°</th>
+                    <th>30°</th>
+                    <th>45°</th>
+                    <th>60°</th>
+                    <th>90°</th>
+                </tr>
+                <tr>
+                    <th>sin θ</th>
+                    <td>0</td>
+                    <td>1/2</td>
+                    <td>√2/2</td>
+                    <td>√3/2</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <th>cos θ</th>
+                    <td>1</td>
+                    <td>√3/2</td>
+                    <td>√2/2</td>
+                    <td>1/2</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <th>tan θ</th>
+                    <td>0</td>
+                    <td>√3/3</td>
+                    <td>1</td>
+                    <td>√3</td>
+                    <td>Undefined</td>
+                </tr>
+            </table>
+            <p>At 90°, tangent is undefined because tan 90° = sin 90°/cos 90° and cos 90° = 0; division by zero is not
+                defined.</p>
+            <h3>3.2 Special triangles</h3>
+            <ul>
+                <li><b>45°–45°–90° triangle:</b> side ratio 1 : 1 : √2.</li>
+                <li><b>30°–60°–90° triangle:</b> side ratio 1 : √3 : 2, opposite 30°, opposite 60°, hypotenuse
+                    respectively.</li>
+            </ul>
+            <h3>3.3 Using a scientific calculator</h3>
+            <p>Set the calculator to the correct angle mode (DEG for degrees, RAD for radians). Enter the angle and
+                select sin, cos or tan. For an angle from side ratios, use sin⁻¹, cos⁻¹ or tan⁻¹. Check the display mode
+                before calculating; a correct method in the wrong mode gives a wrong answer.</p>
+        </section>
+
+        <h2 id="identities">4. Trigonometric Identities</h2>
+        <section class="topic">
+            <h3>4.1 Meaning of an identity</h3>
+            <p>A trigonometric identity is an equality involving trigonometric functions that is true for every angle
+                for which both sides are defined. Identities are used to simplify expressions, prove relationships and
+                solve equations.</p>
+            <h3>4.2 Fundamental Pythagorean identity</h3>
+            <div class="formula">sin² θ + cos² θ = 1</div>
+            <p>Dividing this identity by cos² θ gives another identity; dividing it by sin² θ gives a third:</p>
+            <div class="formula">1 + tan² θ = sec² θ<br>1 + cot² θ = cosec² θ</div>
+            <h3>4.3 Reciprocal identities</h3>
+            <div class="formula">sin θ = 1/cosec θ; &nbsp; cos θ = 1/sec θ; &nbsp; tan θ = 1/cot θ</div>
+            <h3>4.4 Quotient identities</h3>
+            <div class="formula">tan θ = sin θ/cos θ; &nbsp; cot θ = cos θ/sin θ</div>
+            <h3>4.5 Complementary-angle identities</h3>
+            <p>For complementary angles (two angles adding up to 90°):</p>
+            <div class="formula">sin(90° − θ) = cos θ<br>cos(90° − θ) = sin θ<br>tan(90° − θ) = cot θ</div>
+            <h3>4.6 Negative-angle identities</h3>
+            <div class="formula">sin(−θ) = −sin θ<br>cos(−θ) = cos θ<br>tan(−θ) = −tan θ</div>
+            <p>Sine and tangent are odd functions; cosine is an even function.</p>
+            <h3>4.7 Compound-angle formulae</h3>
+            <p>For angles A and B:</p>
+            <div class="formula">sin(A + B) = sin A cos B + cos A sin B<br>sin(A − B) = sin A cos B − cos A sin
+                B<br>cos(A + B) = cos A cos B − sin A sin B<br>cos(A − B) = cos A cos B + sin A sin B<br>tan(A ± B) =
+                (tan A ± tan B)/(1 ∓ tan A tan B)</div>
+            <h3>4.8 Double-angle formulae</h3>
+            <div class="formula">sin 2A = 2 sin A cos A<br>cos 2A = cos² A − sin² A<br>cos 2A = 1 − 2sin² A = 2cos² A −
+                1<br>tan 2A = 2tan A/(1 − tan² A)</div>
+            <h3>4.9 Proving an identity</h3>
+            <p>Start with one side, usually the more complicated side. Use known identities, factorisation and algebraic
+                simplification to transform it into the other side. Do not assume the identity is true by using the
+                result you are trying to prove. Avoid dividing by an expression that could be zero unless its domain is
+                considered.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Using the Pythagorean identity</h3>
+            <p>If sin θ = 3/5 and θ is acute, find cos θ.</p>
+            <div class="step">sin² θ + cos² θ = 1<br>(3/5)² + cos² θ = 1<br>9/25 + cos² θ = 1</div>
+            <div class="step">cos² θ = 16/25. Since θ is acute, cosine is positive.<br><b>cos θ = 4/5.</b></div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Finding tangent from sine and cosine</h3>
+            <p>If sin θ = 5/13 and cos θ = 12/13, find tan θ.</p>
+            <div class="step">tan θ = sin θ/cos θ<br>=(5/13)/(12/13) = <b>5/12</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Simplifying an expression</h3>
+            <p>Simplify (1 − cos² θ)/sin θ, where sin θ ≠ 0.</p>
+            <div class="step">From sin² θ + cos² θ = 1:<br>1 − cos² θ = sin² θ.</div>
+            <div class="step">Therefore the expression = sin² θ/sin θ = <b>sin θ</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Double-angle identity</h3>
+            <p>If sin A = 3/5 and cos A = 4/5, find sin 2A.</p>
+            <div class="step">sin 2A = 2 sin A cos A<br>= 2 × 3/5 × 4/5<br>= <b>24/25</b>.</div>
+        </div>
+
+        <h2 id="quadrants">5. Signs of Trigonometric Ratios in the Four Quadrants</h2>
+        <section class="topic">
+            <h3>5.1 The Cartesian plane and quadrants</h3>
+            <p>The x-axis and y-axis divide the plane into four quadrants. Angles are normally measured from the
+                positive x-axis, anticlockwise for positive angles.</p>
+            <table>
+                <tr>
+                    <th>Quadrant</th>
+                    <th>Angle range</th>
+                    <th>Positive ratios</th>
+                </tr>
+                <tr>
+                    <td>I</td>
+                    <td>0° to 90°</td>
+                    <td>All six ratios</td>
+                </tr>
+                <tr>
+                    <td>II</td>
+                    <td>90° to 180°</td>
+                    <td>Sine and cosecant</td>
+                </tr>
+                <tr>
+                    <td>III</td>
+                    <td>180° to 270°</td>
+                    <td>Tangent and cotangent</td>
+                </tr>
+                <tr>
+                    <td>IV</td>
+                    <td>270° to 360°</td>
+                    <td>Cosine and secant</td>
+                </tr>
+            </table>
+            <p>Memory aid: <b>All Students Take Calculus</b> (ASTC). It indicates which primary ratio is positive in
+                each quadrant.</p>
+            <h3>5.2 Reference angle</h3>
+            <p>The reference angle is the acute angle between the terminal arm of an angle and the x-axis. Use the
+                reference angle to find the size of the trigonometric ratio, then use the quadrant to decide its sign.
+            </p>
+            <ul>
+                <li>Quadrant I: reference angle = θ.</li>
+                <li>Quadrant II: reference angle = 180° − θ.</li>
+                <li>Quadrant III: reference angle = θ − 180°.</li>
+                <li>Quadrant IV: reference angle = 360° − θ.</li>
+            </ul>
+            <h3>5.3 Periodicity</h3>
+            <p>Sine and cosine repeat every 360°; tangent repeats every 180°.</p>
+            <div class="formula">sin(θ + 360°) = sin θ<br>cos(θ + 360°) = cos θ<br>tan(θ + 180°) = tan θ</div>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: A quadrant sign</h3>
+            <p>Find sin 150° exactly.</p>
+            <div class="step">150° is in quadrant II, where sine is positive. Its reference angle is 180° − 150° = 30°.
+            </div>
+            <div class="step">sin 150° = sin 30° = <b>1/2</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Negative cosine</h3>
+            <p>Find cos 120° exactly.</p>
+            <div class="step">120° is in quadrant II, where cosine is negative. Reference angle = 180° − 120° = 60°.
+            </div>
+            <p>cos 120° = −cos 60° = <b>−1/2</b>.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Tangent in quadrant III</h3>
+            <p>Find tan 225° exactly.</p>
+            <div class="step">Reference angle = 225° − 180° = 45°. Tangent is positive in quadrant III.</div>
+            <p>tan 225° = tan 45° = <b>1</b>.</p>
+        </div>
+
+        <h2 id="graphs">6. Graphs of Trigonometric Functions</h2>
+        <section class="topic">
+            <h3>6.1 The sine graph</h3>
+            <p>The graph y = sin x is a smooth wave. In degrees, it passes through (0°, 0), (90°, 1), (180°, 0), (270°,
+                −1) and (360°, 0).</p>
+            <ul>
+                <li>Amplitude: 1.</li>
+                <li>Period: 360° (or 2π radians).</li>
+                <li>Range: −1 ≤ y ≤ 1.</li>
+            </ul>
+            <h3>6.2 The cosine graph</h3>
+            <p>The graph y = cos x starts at 1 when x = 0°. It passes through (90°, 0), (180°, −1), (270°, 0) and (360°,
+                1).</p>
+            <ul>
+                <li>Amplitude: 1.</li>
+                <li>Period: 360° (or 2π radians).</li>
+                <li>Range: −1 ≤ y ≤ 1.</li>
+            </ul>
+            <h3>6.3 The tangent graph</h3>
+            <p>The graph y = tan x passes through (0°, 0), (45°, 1) and (−45°, −1). It is undefined at 90° + 180°k,
+                where k is an integer, and has vertical asymptotes at these values.</p>
+            <ul>
+                <li>Period: 180° (or π radians).</li>
+                <li>Range: all real numbers.</li>
+                <li>It has no maximum or minimum value.</li>
+            </ul>
+            <h3>6.4 General transformations</h3>
+            <div class="formula">y = a sin(bx) or y = a cos(bx): amplitude = |a|; period = 360°/|b| (degree mode).<br>y
+                = a tan(bx): period = 180°/|b| (degree mode).</div>
+            <p>A vertical shift c changes the midline to y = c in y = a sin(bx) + c or y = a cos(bx) + c. A horizontal
+                shift changes the phase or starting position of the wave.</p>
+            <h3>6.5 Constructing a trigonometric table</h3>
+            <p>To sketch a graph, choose a suitable interval, calculate the function values at key angles, plot the
+                coordinate pairs and join them with a smooth curve. Use a consistent scale and label both axes and
+                units.</p>
+            <table>
+                <tr>
+                    <th>x</th>
+                    <th>0°</th>
+                    <th>90°</th>
+                    <th>180°</th>
+                    <th>270°</th>
+                    <th>360°</th>
+                </tr>
+                <tr>
+                    <th>sin x</th>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>−1</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <th>cos x</th>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>−1</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+            </table>
+        </section>
+
+        <h2 id="equations">7. Trigonometric Equations</h2>
+        <section class="topic">
+            <h3>7.1 Meaning</h3>
+            <p>A trigonometric equation contains a trigonometric function of an unknown angle, such as sin θ = 1/2. The
+                required solutions depend on the interval stated in the question.</p>
+            <h3>7.2 Solving within 0° to 360°</h3>
+            <ol>
+                <li>Find the reference angle using the inverse trigonometric function or exact values.</li>
+                <li>Identify the quadrants in which the ratio has the required sign.</li>
+                <li>Use the reference angle to obtain all solutions in the required interval.</li>
+                <li>Check that each answer lies within the stated interval.</li>
+            </ol>
+            <h3>7.3 General solutions</h3>
+            <div class="formula">sin θ = sin α: θ = α + 360°k or θ = 180° − α + 360°k.<br>cos θ = cos α: θ = ±α +
+                360°k.<br>tan θ = tan α: θ = α + 180°k, where k is any integer.</div>
+            <p>These forms are in degrees. In radians, replace 360° with 2π and 180° with π.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Sine equation</h3>
+            <p><b>Solve for 0° ≤ θ &lt; 360°:</b> sin θ = 1/2</p>
+            <div class="step">Reference angle = 30°, because sin 30° = 1/2. Sine is positive in quadrants I and II.
+            </div>
+            <p><b>θ = 30° or 150°.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Cosine equation</h3>
+            <p><b>Solve for 0° ≤ θ &lt; 360°:</b> cos θ = −√2/2</p>
+            <div class="step">Reference angle = 45°. Cosine is negative in quadrants II and III.</div>
+            <p><b>θ = 135° or 225°.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Tangent equation</h3>
+            <p><b>Solve for 0° ≤ θ &lt; 360°:</b> tan θ = 1</p>
+            <div class="step">Reference angle = 45°. Tangent is positive in quadrants I and III.</div>
+            <p><b>θ = 45° or 225°.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: A multiple-angle equation</h3>
+            <p><b>Solve for 0° ≤ x &lt; 360°:</b> 2 sin x − 1 = 0</p>
+            <div class="step">2 sin x = 1, so sin x = 1/2.</div>
+            <div class="step">From the sine equation, x = 30° or 150°.</div>
+            <p><b>Answer: x = 30°, 150°.</b></p>
+        </div>
+
+        <h2 id="nonright">8. Sine Rule, Cosine Rule and Area of a Triangle</h2>
+        <section class="topic">
+            <h3>8.1 Naming the sides and angles</h3>
+            <p>In triangle ABC, side a is opposite angle A, side b is opposite angle B, and side c is opposite angle C.
+                The angles A, B and C add up to 180°.</p>
+            <h3>8.2 The sine rule</h3>
+            <div class="formula">a/sin A = b/sin B = c/sin C</div>
+            <p>Use the sine rule when you know an opposite side-angle pair and another side or angle. It is useful for
+                ASA, AAS and suitable SSA cases. In the SSA case, there may be two possible triangles (the ambiguous
+                case), one triangle or no triangle; check the geometry.</p>
+            <h3>8.3 The cosine rule</h3>
+            <div class="formula">a² = b² + c² − 2bc cos A<br>b² = a² + c² − 2ac cos B<br>c² = a² + b² − 2ab cos C</div>
+            <p>Use the cosine rule when you know two sides and the included angle (SAS), or all three sides (SSS) and
+                need an angle. It is an extension of Pythagoras' theorem to non-right-angled triangles.</p>
+            <h3>8.4 Area of a triangle using trigonometry</h3>
+            <div class="formula">Area = 1/2 ab sin C = 1/2 bc sin A = 1/2 ca sin B</div>
+            <p>Use the two sides and the included angle. This formula works for acute and obtuse triangles.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Sine rule to find a side</h3>
+            <p>In triangle ABC, A = 30°, B = 45° and side a = 8 cm. Find side b.</p>
+            <div class="step">Using a/sin A = b/sin B:<br>8/sin 30° = b/sin 45°</div>
+            <div class="step">b = 8 sin 45°/sin 30°<br>= 8 × 0.7071/0.5 ≈ <b>11.31 cm</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Cosine rule to find a side</h3>
+            <p>Two sides of a triangle are 5 cm and 7 cm, and their included angle is 60°. Find the third side.</p>
+            <div class="step">c² = 5² + 7² − 2(5)(7)cos 60°<br>= 25 + 49 − 70(0.5)<br>= 39</div>
+            <p>c = √39 ≈ <b>6.24 cm</b>.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Cosine rule to find an angle</h3>
+            <p>A triangle has sides 5 cm, 6 cm and 7 cm. Find the angle opposite the 7 cm side.</p>
+            <div class="step">cos C = (5² + 6² − 7²)/(2 × 5 × 6)<br>= (25 + 36 − 49)/60 = 12/60 = 0.2</div>
+            <p>C = cos⁻¹(0.2) ≈ <b>78.5°</b>.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Area using sine</h3>
+            <p>Find the area of a triangle with two sides 8 cm and 10 cm and included angle 30°.</p>
+            <div class="step">Area = 1/2 × 8 × 10 × sin 30°<br>= 40 × 0.5 = <b>20 cm²</b>.</div>
+        </div>
+
+        <h2 id="bearings">9. Bearings, Angles of Elevation and Depression</h2>
+        <section class="topic">
+            <h3>9.1 Bearings</h3>
+            <p>A bearing is the direction of one point from another, measured clockwise from the north direction.
+                Bearings are written as three digits, from 000° to 360°. For example, 045°, 120° and 270°.</p>
+            <ul>
+                <li>North = 000° or 360°.</li>
+                <li>East = 090°.</li>
+                <li>South = 180°.</li>
+                <li>West = 270°.</li>
+            </ul>
+            <p>A bearing should be measured from the north line at the starting point, clockwise to the line joining the
+                two locations. Do not measure it from the east-west line.</p>
+            <h3>9.2 Angles of elevation and depression</h3>
+            <ul>
+                <li><b>Angle of elevation:</b> the angle between the horizontal line and the line of sight when looking
+                    upwards at an object.</li>
+                <li><b>Angle of depression:</b> the angle between the horizontal line and the line of sight when looking
+                    downwards at an object.</li>
+            </ul>
+            <p>Horizontal lines at different heights are parallel. Therefore, the angle of depression from one point
+                equals the corresponding angle of elevation from the other point, when measured along the same line of
+                sight.</p>
+            <h3>9.3 Strategy for bearings and height-distance questions</h3>
+            <ol>
+                <li>Draw a clear diagram and mark north at the relevant point.</li>
+                <li>Write the bearing as a three-figure angle measured clockwise from north.</li>
+                <li>Mark right angles, known lengths and the angle given.</li>
+                <li>Identify the right triangle and choose sine, cosine or tangent.</li>
+                <li>Calculate and state the answer with units and suitable accuracy.</li>
+            </ol>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Angle of elevation</h3>
+            <p>A person stands 30 m from the foot of a vertical tower. The angle of elevation to its top is 40°. Find
+                the tower's height.</p>
+            <div class="step">tan 40° = height/30<br>height = 30 tan 40°</div>
+            <p>height ≈ 30 × 0.8391 = <b>25.2 m</b>.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Angle of depression</h3>
+            <p>From the top of a cliff 50 m high, the angle of depression to a boat is 25°. Find the horizontal distance
+                of the boat from the foot of the cliff.</p>
+            <div class="step">The angle of elevation from the boat is also 25°. Let horizontal distance be d.<br>tan 25°
+                = 50/d</div>
+            <div class="step">d = 50/tan 25° ≈ <b>107.2 m</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Finding a bearing angle</h3>
+            <p>A ship travels due east from point A to point B. What is the bearing of B from A?</p>
+            <p>East is 90° clockwise from north. Written as a three-figure bearing, the answer is <b>090°</b>.</p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Distance and bearing in a right triangle</h3>
+            <p>A person walks 6 km east and then 8 km north. Find the straight-line distance from the starting point and
+                the bearing of the final position from the starting point.</p>
+            <div class="step">Distance d = √(6² + 8²) = √100 = <b>10 km</b>.</div>
+            <div class="step">Angle east of north: tan θ = 6/8, so θ ≈ 36.87°.</div>
+            <p>The bearing is measured clockwise from north: <b>037°</b> (to the nearest degree).</p>
+        </div>
+
+        <h2 id="radian">10. Radians, Arc Length and Sector Area</h2>
+        <section class="topic">
+            <h3>10.1 Meaning of a radian</h3>
+            <p>A radian is the angle subtended at the centre of a circle by an arc whose length is equal to the radius.
+                One complete revolution is 2π radians.</p>
+            <div class="formula">180° = π radians; &nbsp; 360° = 2π radians.</div>
+            <h3>10.2 Converting degrees and radians</h3>
+            <div class="formula">Degrees to radians: multiply by π/180.<br>Radians to degrees: multiply by 180/π.</div>
+            <h3>10.3 Arc length</h3>
+            <p>For a circle of radius r and central angle θ measured in radians:</p>
+            <div class="formula">Arc length, s = rθ</div>
+            <h3>10.4 Area of a sector</h3>
+            <div class="formula">Sector area, A = 1/2 r²θ</div>
+            <p>These formulae require θ to be in radians. If the angle is in degrees, convert it first or use the
+                corresponding fraction of a full circle.</p>
+            <h3>10.5 Perimeter of a sector</h3>
+            <div class="formula">Perimeter of sector = 2r + rθ</div>
+            <p>This consists of the two radii and the curved arc.</p>
+        </section>
+
+        <div class="example">
+            <h3>Worked Example 1: Degrees to radians</h3>
+            <p>Convert 150° to radians.</p>
+            <div class="step">150 × π/180 = 5π/6.</div>
+            <p><b>Answer: 5π/6 radians.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 2: Radians to degrees</h3>
+            <p>Convert 3π/4 radians to degrees.</p>
+            <div class="step">(3π/4) × 180/π = 135°.</div>
+            <p><b>Answer: 135°.</b></p>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 3: Arc length</h3>
+            <p>Find the arc length of a circle of radius 7 cm subtending an angle of 2 radians at the centre.</p>
+            <div class="step">s = rθ = 7 × 2 = <b>14 cm</b>.</div>
+        </div>
+
+        <div class="example">
+            <h3>Worked Example 4: Sector area</h3>
+            <p>Find the area of a sector of radius 6 cm and angle 60°.</p>
+            <div class="step">Convert 60° to radians: θ = π/3.</div>
+            <div class="step">A = 1/2 × 6² × π/3 = 18 × π/3 = <b>6π cm²</b> ≈ 18.85 cm².</div>
+        </div>
+
+        <h2 id="applications">11. Applications of Trigonometry</h2>
+        <section class="topic">
+            <h3>11.1 Common applications</h3>
+            <ul>
+                <li>Finding the height of buildings, towers, trees and mountains.</li>
+                <li>Finding distances that cannot be measured directly.</li>
+                <li>Navigation, map reading and bearings.</li>
+                <li>Surveying and land measurement.</li>
+                <li>Construction, architecture and engineering.</li>
+                <li>Calculating forces and resolving vectors in physics.</li>
+                <li>Describing waves, sound, light and periodic motion.</li>
+            </ul>
+            <h3>11.2 Resolving a vector into components</h3>
+            <p>If a vector of magnitude V makes an angle θ with the positive horizontal direction, its horizontal and
+                vertical components are:</p>
+            <div class="formula">Horizontal component = V cos θ<br>Vertical component = V sin θ</div>
+            <p>The signs of the components depend on the direction of the vector. This method is widely used in
+                mechanics and physics.</p>
+            <h3>11.3 Choosing the correct method</h3>
+            <table>
+                <tr>
+                    <th>Information given</th>
+                    <th>Useful method</th>
+                </tr>
+                <tr>
+                    <td>Right-angled triangle, two sides/angle relation</td>
+                    <td>SOH–CAH–TOA and Pythagoras</td>
+                </tr>
+                <tr>
+                    <td>Non-right triangle, opposite side-angle pair</td>
+                    <td>Sine rule</td>
+                </tr>
+                <tr>
+                    <td>Two sides and included angle, or three sides</td>
+                    <td>Cosine rule</td>
+                </tr>
+                <tr>
+                    <td>Two sides and included angle, area required</td>
+                    <td>Area = 1/2 ab sin C</td>
+                </tr>
+                <tr>
+                    <td>Angle in a circle and arc/sector</td>
+                    <td>Radians, s = rθ, A = 1/2 r²θ</td>
+                </tr>
+            </table>
+        </section>
+
+        <h2 id="revision">12. Revision Exercise</h2>
+        <section class="topic">
+            <h3>A. Basic ratios and right triangles</h3>
+            <ol>
+                <li>In a right triangle, opposite = 9 cm and hypotenuse = 15 cm. Find sin θ and cos θ.</li>
+                <li>A 13 m ladder rests against a wall. Its foot is 5 m from the wall. Find the height reached.</li>
+                <li>If tan θ = 3/4 and θ is acute, find sin θ and cos θ.</li>
+                <li>A pole casts a 12 m shadow when the angle of elevation of the sun is 40°. Find the height of the
+                    pole.</li>
+            </ol>
+            <h3>B. Special angles, identities and quadrants</h3>
+            <ol>
+                <li>Find the exact values of sin 60°, cos 30° and tan 45°.</li>
+                <li>Find sin 210° and cos 150° exactly.</li>
+                <li>If cos θ = 5/13 and θ is acute, find sin θ and tan θ.</li>
+                <li>Simplify (1 − sin² θ)/cos θ, where cos θ ≠ 0.</li>
+            </ol>
+            <h3>C. Trigonometric equations and graphs</h3>
+            <ol>
+                <li>Solve sin θ = √3/2 for 0° ≤ θ &lt; 360°.</li>
+                <li>Solve cos θ = 1/2 for 0° ≤ θ &lt; 360°.</li>
+                <li>Solve tan θ = −1 for 0° ≤ θ &lt; 360°.</li>
+                <li>State the amplitude and period of y = 3 sin 2x, where x is measured in degrees.</li>
+            </ol>
+            <h3>D. Sine rule, cosine rule and area</h3>
+            <ol>
+                <li>In a triangle, A = 30°, B = 60° and a = 10 cm. Find b.</li>
+                <li>Two sides of a triangle are 6 cm and 8 cm with included angle 90°. Find the third side.</li>
+                <li>Find the area of a triangle with sides 12 cm and 9 cm and included angle 30°.</li>
+                <li>A triangle has sides 7 cm, 8 cm and 9 cm. Find the angle opposite the 9 cm side.</li>
+            </ol>
+            <h3>E. Bearings and radians</h3>
+            <ol>
+                <li>State the three-figure bearing of west.</li>
+                <li>A building is 40 m high. The angle of elevation from a point on level ground is 30°. Find the
+                    horizontal distance from the point to the building.</li>
+                <li>Convert 225° to radians.</li>
+                <li>Find the arc length for radius 5 cm and angle 1.2 radians.</li>
+            </ol>
+        </section>
+
+        <section class="answer">
+            <h3>Answers to Revision Exercise</h3>
+            <h4>A. Basic ratios and right triangles</h4>
+            <ol>
+                <li>sin θ = 9/15 = 3/5. Adjacent = √(15² − 9²) = 12 cm, so cos θ = 12/15 = 4/5.</li>
+                <li>Height = √(13² − 5²) = √144 = 12 m.</li>
+                <li>Use a 3–4–5 triangle: sin θ = 3/5 and cos θ = 4/5.</li>
+                <li>tan 40° = h/12; h = 12 tan 40° ≈ 10.07 m.</li>
+            </ol>
+            <h4>B. Special angles, identities and quadrants</h4>
+            <ol>
+                <li>√3/2, √3/2, 1 respectively.</li>
+                <li>sin 210° = −1/2; cos 150° = −√3/2.</li>
+                <li>sin θ = 12/13; tan θ = 12/5.</li>
+                <li>Using 1 − sin² θ = cos² θ, expression = cos² θ/cos θ = cos θ.</li>
+            </ol>
+            <h4>C. Trigonometric equations and graphs</h4>
+            <ol>
+                <li>θ = 60° or 120°.</li>
+                <li>θ = 60° or 300°.</li>
+                <li>θ = 135° or 315°.</li>
+                <li>Amplitude = 3; period = 360°/2 = 180°.</li>
+            </ol>
+            <h4>D. Sine rule, cosine rule and area</h4>
+            <ol>
+                <li>b = 10 sin 60°/sin 30° = 10√3 ≈ 17.32 cm.</li>
+                <li>Third side = √(6² + 8²) = 10 cm.</li>
+                <li>Area = 1/2 × 12 × 9 × sin 30° = 27 cm².</li>
+                <li>cos C = (7² + 8² − 9²)/(2 × 7 × 8) = 32/112 = 2/7; C = cos⁻¹(2/7) ≈ 73.4°.</li>
+            </ol>
+            <h4>E. Bearings and radians</h4>
+            <ol>
+                <li>270°.</li>
+                <li>tan 30° = 40/d; d = 40/tan 30° = 40√3 ≈ 69.3 m.</li>
+                <li>225 × π/180 = 5π/4 radians.</li>
+                <li>s = rθ = 5 × 1.2 = 6 cm.</li>
+            </ol>
+        </section>
+
+        <section class="note">
+            <h3>13. Examination Tips and Common Mistakes</h3>
+            <ul>
+                <li>Identify the hypotenuse first. It is always opposite the right angle.</li>
+                <li>Opposite and adjacent depend on the angle being considered; they are not fixed names for a
+                    triangle's sides.</li>
+                <li>Check that your calculator is in DEG or RAD mode as required.</li>
+                <li>Do not confuse inverse sine (sin⁻¹) with reciprocal sine (1/sin).</li>
+                <li>In a non-right triangle, use the sine rule or cosine rule rather than SOH–CAH–TOA.</li>
+                <li>For bearings, measure clockwise from north and write three digits.</li>
+                <li>For trigonometric equations, find every solution in the given interval, not just the reference
+                    angle.</li>
+                <li>For radians, use s = rθ and A = 1/2r²θ only when θ is in radians.</li>
+                <li>Keep exact answers in surd or π form when requested; round only when the question asks for an
+                    approximation.</li>
+                <li>Always include units for lengths and areas.</li>
+            </ul>
+        </section>
+        <footer>SS3 Mathematics • Trigonometry • Complete study note</footer>
+    </main>
+</body>
+
+</html>

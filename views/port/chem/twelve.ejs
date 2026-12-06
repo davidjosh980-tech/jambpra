@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS3 Chemistry: Oxygen and Its Common Compounds</title>
+    <style>
+        :root {
+            --ink: #182338;
+            --muted: #5b687b;
+            --blue: #174ea6;
+            --pale: #edf4ff;
+            --line: #d9e2ef;
+            --green: #eaf7ee;
+            --gold: #fff5d9
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f2f5fa;
+            color: var(--ink);
+            font: 16px/1.72 Arial, Helvetica, sans-serif
+        }
+
+        .wrap {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 15px 55px
+        }
+
+        .paper {
+            background: #fff;
+            padding: clamp(18px, 4vw, 42px);
+            border-radius: 15px;
+            box-shadow: 0 8px 28px #1c315014
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: #102d58;
+            line-height: 1.25
+        }
+
+        h1 {
+            font-size: clamp(29px, 5vw, 42px);
+            margin: 8px 0
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 42px;
+            border-bottom: 2px solid var(--line);
+            padding-bottom: 9px
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 27px
+        }
+
+        h4 {
+            font-size: 17px;
+            margin-top: 20px
+        }
+
+        p {
+            margin: 10px 0
+        }
+
+        li {
+            margin: 5px 0
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: .09em;
+            text-transform: uppercase;
+            color: var(--blue);
+            font-weight: bold
+        }
+
+        .lead {
+            font-size: 18px;
+            color: #3e4d63
+        }
+
+        .meta,
+        .small {
+            font-size: 13px;
+            color: var(--muted)
+        }
+
+        .toc {
+            background: var(--pale);
+            border: 1px solid #d7e5fb;
+            border-radius: 11px;
+            padding: 17px 20px;
+            margin: 24px 0
+        }
+
+        .toc ol {
+            columns: 2;
+            column-gap: 35px;
+            padding-left: 22px
+        }
+
+        .toc li {
+            break-inside: avoid
+        }
+
+        .note,
+        .example,
+        .warning {
+            padding: 14px 17px;
+            border-radius: 10px;
+            margin: 15px 0
+        }
+
+        .note {
+            background: var(--pale);
+            border-left: 4px solid var(--blue)
+        }
+
+        .example {
+            background: var(--green);
+            border-left: 4px solid #26814a
+        }
+
+        .warning {
+            background: var(--gold);
+            border-left: 4px solid #d39a16
+        }
+
+        .formula {
+            background: #f5f7fb;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 12px 15px;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+            margin: 12px 0
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+            font-size: 14px
+        }
+
+        th,
+        td {
+            border: 1px solid var(--line);
+            padding: 9px 10px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eaf1fb;
+            color: #16345e
+        }
+
+        .diagram {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 18px auto;
+            background: #fbfdff;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 10px
+        }
+
+        .q {
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            padding: 13px 15px;
+            margin: 12px 0
+        }
+
+        .answer {
+            color: #1d613a;
+            font-weight: 600
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            margin-top: 40px;
+            padding-top: 17px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media(max-width:650px) {
+            .wrap {
+                padding: 9px
+            }
+
+            .paper {
+                padding: 18px 15px
+            }
+
+            .toc ol {
+                columns: 1
+            }
+
+            table {
+                display: block;
+                overflow-x: auto
+            }
+
+            h2 {
+                font-size: 22px
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff
+            }
+
+            .wrap {
+                padding: 0
+            }
+
+            .paper {
+                box-shadow: none;
+                padding: 0
+            }
+
+            h2,
+            h3 {
+                break-after: avoid
+            }
+
+            table,
+            .note,
+            .example {
+                break-inside: avoid
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <article class="paper">
+            <div class="eyebrow">Senior Secondary Chemistry • SS3</div>
+            <h1>Oxygen and Its Common Compounds</h1>
+            <p class="lead">A comprehensive lesson on the occurrence, preparation, physical and chemical properties,
+                uses of oxygen, and the preparation, properties and uses of important oxygen compounds.</p>
+            <p class="meta">Lesson note • Equations • Laboratory methods • Industrial processes • Worked examples •
+                Revision questions</p>
+            <div class="toc"><b>Contents</b>
+                <ol>
+                    <li>Introduction and position in the periodic table</li>
+                    <li>Occurrence and natural sources</li>
+                    <li>Preparation of oxygen in the laboratory</li>
+                    <li>Industrial preparation of oxygen</li>
+                    <li>Collection, drying and tests</li>
+                    <li>Physical properties of oxygen</li>
+                    <li>Chemical properties of oxygen</li>
+                    <li>Combustion and oxides</li>
+                    <li>Uses of oxygen</li>
+                    <li>Ozone</li>
+                    <li>Water</li>
+                    <li>Hydrogen peroxide</li>
+                    <li>Oxides of carbon</li>
+                    <li>Oxides of sulfur</li>
+                    <li>Oxides of nitrogen</li>
+                    <li>Other important oxygen compounds</li>
+                    <li>Revision questions and answers</li>
+                </ol>
+            </div>
+
+            <h2>1. Introduction to oxygen</h2>
+            <p>Oxygen is a chemical element with the symbol <b>O</b> and atomic number <b>8</b>. It belongs to Group 16
+                of the periodic table, the oxygen family or chalcogens. Its relative atomic mass is approximately 16.
+            </p>
+            <p>At ordinary room temperature, oxygen exists mainly as a diatomic molecule, <b>O₂</b>. Each molecule
+                contains two oxygen atoms joined by a double covalent bond. Oxygen is a reactive non-metal and is
+                essential for aerobic respiration and many combustion reactions.</p>
+            <div class="formula">Electronic configuration: 1s² 2s² 2p⁴<br>Shell arrangement: 2, 6</div>
+            <p>Oxygen has six electrons in its outermost shell. It commonly gains two electrons to form the oxide ion,
+                O²⁻, in ionic compounds, or shares electrons in covalent compounds.</p>
+            <div class="note"><b>Important distinction:</b> oxygen (O) is the element; oxygen gas (O₂) is the common
+                diatomic form; oxide (O²⁻) is an ion in compounds; ozone (O₃) is a different molecular form called an
+                allotrope of oxygen.</div>
+
+            <h2>2. Occurrence and natural sources</h2>
+            <p>Oxygen is abundant in nature and occurs both in the free state and in combined forms.</p>
+            <ul>
+                <li><b>Atmosphere:</b> oxygen makes up about 20.95% of dry air by volume.</li>
+                <li><b>Water:</b> it is chemically combined with hydrogen in water (H₂O), and dissolved oxygen is
+                    present in rivers, lakes and oceans.</li>
+                <li><b>Earth's crust:</b> oxygen is found in minerals such as silicates, oxides, carbonates and
+                    sulfates.</li>
+                <li><b>Living organisms:</b> oxygen occurs in carbohydrates, proteins, fats, nucleic acids and other
+                    biological substances.</li>
+            </ul>
+            <p>Green plants release oxygen during photosynthesis. This process helps replenish atmospheric oxygen.</p>
+
+            <h2>3. Preparation of oxygen in the laboratory</h2>
+            <p>Oxygen can be prepared in the laboratory by decomposing suitable oxygen-containing compounds. Common
+                school-laboratory methods include the decomposition of hydrogen peroxide using manganese(IV) oxide as a
+                catalyst, or heating potassium chlorate with a suitable catalyst.</p>
+            <h3>3.1 Decomposition of hydrogen peroxide</h3>
+            <div class="formula">2H₂O₂(aq) → 2H₂O(l) + O₂(g)</div>
+            <p>Manganese(IV) oxide, MnO₂, is often used as a catalyst. A catalyst increases the rate of a reaction
+                without being consumed overall.</p>
+            <h3>3.2 Heating potassium chlorate</h3>
+            <div class="formula">2KClO₃(s) → 2KCl(s) + 3O₂(g)</div>
+            <p>Manganese(IV) oxide may be used as a catalyst to make the decomposition occur more readily. The reaction
+                produces potassium chloride and oxygen gas.</p>
+            <h3>Collection of oxygen</h3>
+            <p>Oxygen can be collected over water because it is only slightly soluble in water and does not react
+                significantly with it under ordinary collection conditions. It can also be collected by downward
+                displacement of air where appropriate.</p>
+            <svg class="diagram" viewBox="0 0 720 300" role="img"
+                aria-label="Schematic of laboratory oxygen preparation by decomposition of hydrogen peroxide">
+                <path
+                    d="M70 165 L70 112 Q70 92 90 92 L175 92 Q195 92 195 112 L195 165 Q195 200 160 200 L105 200 Q70 200 70 165Z"
+                    fill="#e8f0ff" stroke="#244c82" stroke-width="3" />
+                <path d="M83 150 Q132 138 182 150 L182 177 Q132 190 83 177Z" fill="#cde7ff" />
+                <text x="132" y="121" text-anchor="middle" font-size="13" fill="#17365f">H₂O₂ + MnO₂</text>
+                <path d="M160 92 L160 55 L240 55 L240 115 L305 115 L305 205" fill="none" stroke="#244c82"
+                    stroke-width="4" />
+                <path d="M270 205 L340 205 L340 250 L270 250Z" fill="#d8edff" stroke="#244c82" stroke-width="3" />
+                <path d="M305 205 L305 135" stroke="#244c82" stroke-width="4" />
+                <path d="M470 50 L620 50 L620 230 L470 230Z" fill="#f7fbff" stroke="#244c82" stroke-width="3" />
+                <path d="M480 220 L610 220 L610 228 L480 228Z" fill="#cde7ff" />
+                <path d="M520 220 L520 70" stroke="#244c82" stroke-width="3" />
+                <text x="545" y="38" text-anchor="middle" font-size="13" fill="#17365f">Inverted gas jar</text>
+                <text x="545" y="140" text-anchor="middle" font-size="17" font-weight="bold" fill="#2367a8">O₂</text>
+                <text x="305" y="276" text-anchor="middle" font-size="12" fill="#586579">Water trough</text>
+                <text x="132" y="230" text-anchor="middle" font-size="12" fill="#586579">Reaction flask</text>
+                <text x="360" y="292" text-anchor="middle" font-size="11" fill="#586579">Simplified schematic; apparatus
+                    and procedure must be supervised by a qualified teacher.</text>
+            </svg>
+            <h3>Observations</h3>
+            <ul>
+                <li>Bubbles of a colourless gas are produced.</li>
+                <li>The gas collected relights a glowing splint.</li>
+                <li>In the hydrogen peroxide method, manganese(IV) oxide remains as a catalyst and is not a product of
+                    the overall reaction.</li>
+            </ul>
+            <div class="warning"><b>Laboratory safety:</b> use only small quantities and follow an approved
+                school-laboratory procedure. Hydrogen peroxide can irritate or burn skin and eyes, and potassium
+                chlorate is a strong oxidising agent. Heating chlorates or mixing them with combustible materials can
+                cause fire or explosion. Do not attempt these preparations at home.</div>
+
+            <h2>4. Industrial preparation of oxygen</h2>
+            <p>The main industrial method is the <b>fractional distillation of liquid air</b>.</p>
+            <h3>Stages involved</h3>
+            <ol>
+                <li><b>Purification:</b> air is filtered to remove dust. Water vapour and carbon dioxide are removed
+                    because they can freeze and block equipment.</li>
+                <li><b>Compression and cooling:</b> the purified air is compressed and cooled until it becomes liquid.
+                </li>
+                <li><b>Fractional distillation:</b> liquid air is separated into components according to their different
+                    boiling points.</li>
+                <li><b>Collection:</b> nitrogen, which has a lower boiling point (about −196°C), boils off before oxygen
+                    (about −183°C). Oxygen-rich liquid is collected and further purified as required.</li>
+            </ol>
+            <table>
+                <tr>
+                    <th>Gas</th>
+                    <th>Approximate boiling point at 1 atm</th>
+                </tr>
+                <tr>
+                    <td>Nitrogen</td>
+                    <td>−196°C</td>
+                </tr>
+                <tr>
+                    <td>Argon</td>
+                    <td>−186°C</td>
+                </tr>
+                <tr>
+                    <td>Oxygen</td>
+                    <td>−183°C</td>
+                </tr>
+            </table>
+            <p>Oxygen may also be produced by water electrolysis in certain applications, but fractional distillation of
+                air is the major large-scale industrial source.</p>
+            <div class="note"><b>Why fractional distillation works:</b> the gases in air have different boiling points.
+                When liquid air is warmed gradually, the components vaporise at different temperatures and can be
+                separated.</div>
+
+            <h2>5. Collection, drying and tests for oxygen</h2>
+            <h3>Collection</h3>
+            <p>Oxygen is slightly soluble in water, so it can be collected over water. It is also slightly denser than
+                air, so downward displacement of air may be used in some demonstrations.</p>
+            <h3>Drying</h3>
+            <p>When dry oxygen is required, a suitable drying agent such as anhydrous calcium chloride or concentrated
+                sulfuric acid may be used in an appropriate apparatus. The drying agent must not react with oxygen under
+                the conditions used.</p>
+            <h3>Test for oxygen</h3>
+            <p>Insert a glowing splint into a test tube containing the gas. If the splint relights, the gas supports
+                combustion and is oxygen.</p>
+            <div class="note"><b>Remember:</b> oxygen supports combustion; it is not itself a fuel. A glowing splint
+                relighting is the standard school test for oxygen.</div>
+
+            <h2>6. Physical properties of oxygen</h2>
+            <ol>
+                <li>Oxygen is a colourless, odourless and tasteless gas at room temperature.</li>
+                <li>It is slightly denser than air.</li>
+                <li>It is only slightly soluble in water.</li>
+                <li>It can be liquefied by cooling and compression; liquid oxygen is pale blue.</li>
+                <li>It supports combustion but is not itself combustible.</li>
+                <li>It exists mainly as diatomic O₂ molecules under ordinary conditions.</li>
+                <li>It is paramagnetic: liquid oxygen is attracted by a magnetic field because O₂ has unpaired
+                    electrons.</li>
+            </ol>
+            <table>
+                <tr>
+                    <th>Property</th>
+                    <th>Information</th>
+                </tr>
+                <tr>
+                    <td>Symbol</td>
+                    <td>O</td>
+                </tr>
+                <tr>
+                    <td>Common molecular formula</td>
+                    <td>O₂</td>
+                </tr>
+                <tr>
+                    <td>Atomic number</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Relative atomic mass</td>
+                    <td>About 16</td>
+                </tr>
+                <tr>
+                    <td>Relative molecular mass of O₂</td>
+                    <td>32</td>
+                </tr>
+                <tr>
+                    <td>State at room temperature</td>
+                    <td>Gas</td>
+                </tr>
+                <tr>
+                    <td>Colour and smell</td>
+                    <td>Colourless and odourless</td>
+                </tr>
+                <tr>
+                    <td>Approximate proportion in dry air</td>
+                    <td>20.95% by volume</td>
+                </tr>
+            </table>
+
+            <h2>7. Chemical properties of oxygen</h2>
+            <p>Oxygen is chemically reactive and combines with many elements to form oxides. In many reactions, oxygen
+                acts as an oxidising agent because it gains electrons or causes another substance to lose electrons.</p>
+            <h3>7.1 Reaction with metals</h3>
+            <p>Many metals react with oxygen to form metal oxides.</p>
+            <div class="formula">2Mg + O₂ → 2MgO</div>
+            <div class="formula">4Na + O₂ → 2Na₂O</div>
+            <div class="formula">4Fe + 3O₂ → 2Fe₂O₃</div>
+            <p>Magnesium burns with a bright white flame to form a white powder of magnesium oxide. Iron rusting is a
+                slower oxidation process that requires oxygen and water.</p>
+            <h3>7.2 Reaction with non-metals</h3>
+            <p>Oxygen reacts with many non-metals to form non-metal oxides.</p>
+            <div class="formula">C + O₂ → CO₂</div>
+            <div class="formula">S + O₂ → SO₂</div>
+            <div class="formula">P₄ + 5O₂ → P₄O₁₀</div>
+            <p>Some non-metal oxides dissolve in water to form acids. For example, sulfur dioxide forms sulfurous acid
+                in water, while carbon dioxide forms a weak acidic solution.</p>
+            <h3>7.3 Reaction with hydrogen</h3>
+            <div class="formula">2H₂ + O₂ → 2H₂O</div>
+            <p>Hydrogen burns in oxygen to form water. A mixture of hydrogen and oxygen can be explosive when ignited,
+                so it must never be prepared or ignited casually.</p>
+            <h3>7.4 Reaction with carbon monoxide</h3>
+            <div class="formula">2CO + O₂ → 2CO₂</div>
+            <p>Carbon monoxide is oxidised to carbon dioxide. Carbon monoxide is a highly poisonous gas.</p>
+            <h3>7.5 Oxidation and rusting</h3>
+            <p>Rusting is the gradual corrosion of iron in the presence of both oxygen and water. Rust is hydrated
+                iron(III) oxide, often represented as Fe₂O₃·xH₂O. Salt speeds up rusting by increasing the electrical
+                conductivity of the water layer.</p>
+            <h3>7.6 Combustion</h3>
+            <p>Combustion is a rapid chemical reaction with an oxidant, commonly oxygen, that releases heat and often
+                light. Complete combustion of a carbon-containing fuel generally produces carbon dioxide and water when
+                oxygen is sufficient. Incomplete combustion can produce carbon monoxide or soot when oxygen is limited.
+            </p>
+            <div class="formula">CH₄ + 2O₂ → CO₂ + 2H₂O (complete combustion)<br>2CH₄ + 3O₂ → 2CO + 4H₂O (one possible
+                incomplete-combustion equation)</div>
+
+            <h2>8. Combustion, oxidation and types of oxides</h2>
+            <h3>Combustion versus respiration</h3>
+            <p>Both combustion and aerobic respiration involve oxidation and release energy. Combustion is usually rapid
+                and may produce a flame; respiration is a controlled series of enzyme-regulated reactions in living
+                cells.</p>
+            <div class="formula">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy</div>
+            <h3>Types of oxides</h3>
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Meaning</th>
+                    <th>Examples</th>
+                </tr>
+                <tr>
+                    <td>Basic oxides</td>
+                    <td>Usually metal oxides that react with acids to form salt and water</td>
+                    <td>Na₂O, CaO, MgO</td>
+                </tr>
+                <tr>
+                    <td>Acidic oxides</td>
+                    <td>Usually non-metal oxides that react with bases; some form acids in water</td>
+                    <td>CO₂, SO₂, SO₃</td>
+                </tr>
+                <tr>
+                    <td>Amphoteric oxides</td>
+                    <td>React with both acids and bases</td>
+                    <td>Al₂O₃, ZnO</td>
+                </tr>
+                <tr>
+                    <td>Neutral oxides</td>
+                    <td>Do not show typical acidic or basic reactions with water</td>
+                    <td>CO, NO, N₂O</td>
+                </tr>
+            </table>
+            <p>Not every oxide fits a simple rule, and some oxides have more complex behaviour.</p>
+
+            <h2>9. Uses of oxygen</h2>
+            <ul>
+                <li><b>Medical oxygen:</b> supplied to patients who need oxygen therapy under clinical supervision.
+                    Oxygen is not a substitute for medical assessment.</li>
+                <li><b>Steel manufacture:</b> high-purity oxygen is used in basic oxygen steelmaking to remove
+                    impurities from molten iron.</li>
+                <li><b>Welding and metal cutting:</b> oxygen supports high-temperature oxy-fuel flames when used with a
+                    suitable fuel gas.</li>
+                <li><b>Rocket propulsion:</b> liquid oxygen is used as an oxidiser in some rocket engines.</li>
+                <li><b>Wastewater treatment:</b> oxygen supports aerobic microorganisms that break down organic matter.
+                </li>
+                <li><b>Breathing systems:</b> used in aviation, diving and space systems with specialised equipment.
+                </li>
+                <li><b>Chemical manufacture:</b> used in oxidation processes and the manufacture of important chemicals.
+                </li>
+            </ul>
+            <div class="warning"><b>Safety:</b> oxygen itself is not flammable, but it strongly supports combustion.
+                Oxygen-enriched environments make fires start more easily and burn more fiercely. Keep oxygen cylinders
+                and equipment away from flames, sparks, oil and grease. Medical oxygen should be used only as directed
+                by a qualified health professional.</div>
+
+            <h2>10. Ozone (O₃)</h2>
+            <p>Ozone is an allotrope of oxygen. An allotrope is a different structural form of the same element. Oxygen
+                gas is O₂, while ozone is O₃.</p>
+            <h3>Preparation and formation</h3>
+            <p>Ozone can form naturally when ultraviolet radiation or electrical discharges split oxygen molecules and
+                the oxygen atoms then combine with O₂.</p>
+            <div class="formula">O₂ + energy → 2O<br>O + O₂ → O₃</div>
+            <p>In laboratories and industry, ozone is generated using specialised ozone generators, commonly by passing
+                oxygen or air through a controlled electrical discharge.</p>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>Pale blue gas at ordinary temperatures when sufficiently concentrated.</li>
+                <li>Has a sharp smell detectable at very low concentrations, but it is toxic and must not be
+                    deliberately inhaled.</li>
+                <li>More soluble in water than oxygen.</li>
+                <li>Unstable compared with O₂ and decomposes to oxygen.</li>
+            </ul>
+            <h3>Chemical properties</h3>
+            <ul>
+                <li>It is a powerful oxidising agent.</li>
+                <li>It decomposes to oxygen: 2O₃ → 3O₂.</li>
+                <li>It oxidises many substances and can disinfect water under controlled treatment conditions.</li>
+            </ul>
+            <h3>Uses and importance</h3>
+            <ul>
+                <li>The ozone layer in the stratosphere absorbs much of the Sun's harmful ultraviolet radiation.</li>
+                <li>Ozone is used in specialised water and air treatment systems.</li>
+                <li>Ground-level ozone is an air pollutant that can harm lungs, plants and materials.</li>
+            </ul>
+            <div class="note"><b>Ozone layer versus ground-level ozone:</b> stratospheric ozone is beneficial because it
+                absorbs harmful UV radiation. Ozone near the ground is a harmful air pollutant.</div>
+
+            <h2>11. Water (H₂O)</h2>
+            <p>Water is a compound of hydrogen and oxygen. Each molecule contains two hydrogen atoms covalently bonded
+                to one oxygen atom. Water is essential for life and is an important solvent.</p>
+            <h3>Preparation</h3>
+            <p>Water can be formed by combining hydrogen and oxygen, but the reaction is highly exothermic and mixtures
+                can explode. In the laboratory, pure water is commonly obtained by distillation of suitable water rather
+                than by directly combining the gases.</p>
+            <div class="formula">2H₂ + O₂ → 2H₂O</div>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>Pure water is colourless, odourless and tasteless.</li>
+                <li>It freezes at 0°C and boils at 100°C at standard atmospheric pressure.</li>
+                <li>It has a maximum density of approximately 1 g cm⁻³ at 4°C.</li>
+                <li>It is a good solvent for many ionic and polar substances.</li>
+                <li>It has a relatively high specific heat capacity and high surface tension.</li>
+            </ul>
+            <h3>Chemical properties</h3>
+            <ul>
+                <li>Reacts with some active metals to release hydrogen.</li>
+                <li>Reacts with basic oxides of some metals to form hydroxides.</li>
+                <li>Reacts with some acidic oxides to form acids.</li>
+                <li>Can be decomposed by electrolysis into hydrogen and oxygen.</li>
+            </ul>
+            <div class="formula">2H₂O(l) → 2H₂(g) + O₂(g) (electrolysis)</div>
+            <h3>Hardness of water</h3>
+            <p>Hard water does not lather easily with soap because it contains dissolved calcium and/or magnesium ions.
+            </p>
+            <ul>
+                <li><b>Temporary hardness:</b> mainly due to dissolved hydrogencarbonates of calcium and magnesium. It
+                    can be removed by boiling.</li>
+                <li><b>Permanent hardness:</b> commonly due to dissolved sulfates or chlorides of calcium and magnesium.
+                    Boiling does not remove it; methods include ion exchange or suitable chemical treatment.</li>
+            </ul>
+            <h3>Uses</h3>
+            <p>Water is used for drinking, cooking, washing, irrigation, industrial cooling, steam generation, chemical
+                manufacture and as a solvent in laboratories.</p>
+
+            <h2>12. Hydrogen peroxide (H₂O₂)</h2>
+            <p>Hydrogen peroxide is a compound of hydrogen and oxygen. It is a pale blue liquid in its pure form, but is
+                commonly supplied as a colourless aqueous solution. It is unstable and decomposes into water and oxygen.
+            </p>
+            <h3>Preparation</h3>
+            <p>Commercial hydrogen peroxide is manufactured using industrial chemical processes, especially the
+                anthraquinone process. It should not be prepared by an improvised home method.</p>
+            <h3>Physical properties</h3>
+            <ul>
+                <li>Pure hydrogen peroxide is pale blue; dilute solutions are colourless.</li>
+                <li>It is miscible with water.</li>
+                <li>It is more viscous than water in concentrated form.</li>
+                <li>It is unstable and decomposes faster in the presence of heat, light or certain contaminants.</li>
+            </ul>
+            <h3>Chemical properties</h3>
+            <div class="formula">2H₂O₂ → 2H₂O + O₂</div>
+            <p>Hydrogen peroxide can act as an oxidising agent and, in some reactions, as a reducing agent. Its
+                decomposition is accelerated by catalysts such as manganese(IV) oxide and by the enzyme catalase.</p>
+            <h3>Uses</h3>
+            <ul>
+                <li>Bleaching paper pulp, textiles and some hair products at controlled concentrations.</li>
+                <li>Disinfection and cleaning in specific approved applications.</li>
+                <li>Oxidising agent in chemical processes.</li>
+                <li>Laboratory source of oxygen in supervised demonstrations.</li>
+            </ul>
+            <div class="warning">Concentrated hydrogen peroxide is corrosive and can cause serious burns. Never mix it
+                with household chemicals or metals, and follow the product safety instructions.</div>
+
+            <h2>13. Oxides of carbon</h2>
+            <h3>13.1 Carbon monoxide (CO)</h3>
+            <p>Carbon monoxide is a colourless, odourless and highly poisonous gas. It forms during incomplete
+                combustion of carbon-containing fuels when oxygen is insufficient.</p>
+            <div class="formula">2C + O₂ → 2CO</div>
+            <p><b>Physical properties:</b> colourless, odourless gas; slightly less dense than air; only slightly
+                soluble in water.</p>
+            <p><b>Chemical properties:</b> burns in oxygen to form carbon dioxide; acts as a reducing agent and reduces
+                some metal oxides to metals.</p>
+            <div class="formula">2CO + O₂ → 2CO₂<br>CuO + CO → Cu + CO₂</div>
+            <p><b>Uses:</b> used as a reducing agent in some metallurgical processes and as a component of synthesis gas
+                in chemical manufacture.</p>
+            <div class="warning"><b>Danger:</b> carbon monoxide prevents blood from carrying oxygen effectively. It
+                cannot be detected reliably by smell. Fuel-burning appliances must be properly installed and ventilated;
+                carbon monoxide alarms are important where applicable.</div>
+            <h3>13.2 Carbon dioxide (CO₂)</h3>
+            <p>Carbon dioxide is produced by complete combustion of carbon, respiration, fermentation and decomposition
+                of carbonates by acids.</p>
+            <div class="formula">C + O₂ → CO₂<br>CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂</div>
+            <p><b>Physical properties:</b> colourless, odourless gas; denser than air; moderately soluble in water; can
+                be solidified as dry ice.</p>
+            <p><b>Chemical properties:</b> acidic oxide; dissolves in water to form carbonic acid; reacts with alkalis
+                to form carbonates or hydrogencarbonates; does not support ordinary combustion.</p>
+            <div class="formula">CO₂ + H₂O ⇌ H₂CO₃<br>CO₂ + Ca(OH)₂ → CaCO₃ + H₂O</div>
+            <p>Carbon dioxide turns limewater milky because insoluble calcium carbonate forms. Excess carbon dioxide can
+                make the milkiness disappear as soluble calcium hydrogencarbonate forms.</p>
+            <p><b>Uses:</b> carbonated drinks, fire extinguishers, dry ice for cooling, greenhouse enrichment under
+                controlled conditions and food packaging.</p>
+
+            <h2>14. Oxides of sulfur</h2>
+            <h3>14.1 Sulfur dioxide (SO₂)</h3>
+            <p>Sulfur dioxide is formed when sulfur burns in oxygen and during the roasting of some sulfide ores.</p>
+            <div class="formula">S + O₂ → SO₂</div>
+            <p><b>Physical properties:</b> colourless gas with a sharp, choking smell; soluble in water; denser than
+                air.</p>
+            <p><b>Chemical properties:</b> acidic oxide; dissolves in water to form sulfurous acid; can act as a
+                reducing agent and also shows bleaching action in moist conditions.</p>
+            <div class="formula">SO₂ + H₂O ⇌ H₂SO₃</div>
+            <p><b>Uses:</b> manufacture of sulfuric acid, food preservation in regulated applications, and bleaching of
+                delicate materials such as wool and silk under controlled conditions.</p>
+            <h3>14.2 Sulfur trioxide (SO₃)</h3>
+            <p>Sulfur trioxide is formed by oxidation of sulfur dioxide, commonly using a catalyst in the Contact
+                process.</p>
+            <div class="formula">2SO₂ + O₂ ⇌ 2SO₃</div>
+            <p><b>Properties:</b> acidic oxide; reacts vigorously with water to form sulfuric acid. Industrially it is
+                absorbed in concentrated sulfuric acid to form oleum, which is then carefully diluted.</p>
+            <div class="formula">SO₃ + H₂O → H₂SO₄</div>
+            <p><b>Uses:</b> manufacture of sulfuric acid and sulfonation processes.</p>
+
+            <h2>15. Oxides of nitrogen</h2>
+            <h3>15.1 Nitrogen monoxide (NO)</h3>
+            <p>Nitrogen monoxide, also called nitric oxide, is a colourless gas. It can form at high temperatures when
+                nitrogen and oxygen in air react, such as in engines and lightning.</p>
+            <div class="formula">N₂ + O₂ → 2NO</div>
+            <p>It reacts rapidly with oxygen in air to form brown nitrogen dioxide:</p>
+            <div class="formula">2NO + O₂ → 2NO₂</div>
+            <h3>15.2 Nitrogen dioxide (NO₂)</h3>
+            <p>Nitrogen dioxide is a reddish-brown, poisonous gas with a sharp irritating smell. It is an acidic oxide
+                and contributes to air pollution and acid deposition.</p>
+            <div class="formula">2NO₂ + H₂O → HNO₂ + HNO₃</div>
+            <p>It is involved in the manufacture of nitric acid and atmospheric chemical reactions. Nitrogen dioxide can
+                seriously irritate the lungs and must not be inhaled.</p>
+            <h3>15.3 Dinitrogen monoxide (N₂O)</h3>
+            <p>Nitrous oxide is a colourless gas, sometimes called laughing gas. It has medical and industrial uses, but
+                it is also a greenhouse gas and must be used under appropriate controls.</p>
+
+            <h2>16. Other important oxygen compounds</h2>
+            <h3>16.1 Calcium oxide (quicklime), CaO</h3>
+            <p><b>Preparation:</b> heating limestone (calcium carbonate) strongly in a lime kiln.</p>
+            <div class="formula">CaCO₃(s) → CaO(s) + CO₂(g)</div>
+            <p><b>Physical properties:</b> white solid with a high melting point.</p>
+            <p><b>Chemical properties:</b> reacts vigorously with water to form calcium hydroxide and releases heat;
+                reacts with acids to form salts and water; reacts with acidic oxides.</p>
+            <div class="formula">CaO + H₂O → Ca(OH)₂</div>
+            <p><b>Uses:</b> cement and steel manufacture, neutralising acidic soils and treating some industrial wastes.
+            </p>
+            <h3>16.2 Calcium hydroxide (slaked lime), Ca(OH)₂</h3>
+            <p><b>Preparation:</b> adding water carefully to calcium oxide.</p>
+            <div class="formula">CaO + H₂O → Ca(OH)₂</div>
+            <p><b>Properties:</b> white powder, sparingly soluble in water; its clear aqueous solution is limewater and
+                is alkaline. It reacts with carbon dioxide to form calcium carbonate.</p>
+            <div class="formula">Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</div>
+            <p><b>Uses:</b> testing for carbon dioxide, making mortar, treating acidic soils and water treatment.</p>
+            <h3>16.3 Magnesium oxide (MgO)</h3>
+            <p><b>Preparation:</b> burning magnesium in oxygen or heating magnesium carbonate.</p>
+            <div class="formula">2Mg + O₂ → 2MgO<br>MgCO₃ → MgO + CO₂</div>
+            <p><b>Properties:</b> white solid, high melting point and basic oxide; reacts with acids to form magnesium
+                salts and water.</p>
+            <p><b>Uses:</b> refractory furnace linings, some medicines and specialised industrial materials.</p>
+            <h3>16.4 Silicon dioxide (SiO₂)</h3>
+            <p>Silicon dioxide occurs naturally as quartz and is the major component of sand. It is a hard solid with a
+                giant covalent structure, high melting point and low solubility in water. It is an acidic oxide and
+                reacts with strong bases at high temperature to form silicates.</p>
+            <div class="formula">SiO₂ + 2NaOH → Na₂SiO₃ + H₂O</div>
+            <p><b>Uses:</b> glass manufacture, ceramics, construction materials and electronics-grade silicon production
+                after further processing.</p>
+
+            <h2>17. Oxygen cycle and environmental importance</h2>
+            <p>The oxygen cycle describes the movement of oxygen between the atmosphere, living organisms, water and the
+                Earth's crust.</p>
+            <ul>
+                <li><b>Photosynthesis:</b> green plants, algae and some bacteria use light energy to convert carbon
+                    dioxide and water into organic matter, releasing oxygen.</li>
+                <li><b>Respiration:</b> organisms use oxygen to release energy from food, producing carbon dioxide and
+                    water.</li>
+                <li><b>Combustion:</b> burning fuels consumes oxygen and produces oxides.</li>
+                <li><b>Decomposition and oxidation:</b> oxygen is used in the breakdown and oxidation of organic and
+                    inorganic materials.</li>
+            </ul>
+            <div class="formula">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (simplified photosynthesis equation)</div>
+            <p>Oxygen supports most aerobic life, but excessive combustion and air pollution can harm ecosystems and
+                human health.</p>
+
+            <h2>18. Worked examples</h2>
+            <div class="example"><b>Example 1: Calculate the relative molecular mass of oxygen gas, O₂.</b><br>Relative
+                atomic mass of oxygen = 16.<br>Mr(O₂) = 2 × 16 = <b>32</b>.</div>
+            <div class="example"><b>Example 2: Balance the equation for magnesium burning in oxygen.</b><br>Unbalanced:
+                Mg + O₂ → MgO.<br>Balanced: <b>2Mg + O₂ → 2MgO</b>.</div>
+            <div class="example"><b>Example 3: What volume of oxygen is produced by complete decomposition of 2 moles of
+                    hydrogen peroxide?</b><br>2H₂O₂ → 2H₂O + O₂. Two moles of H₂O₂ produce one mole of O₂. At 0°C and 1
+                atm, one mole of gas occupies approximately 22.4 dm³, so the theoretical oxygen volume is <b>22.4
+                    dm³</b>.</div>
+            <div class="example"><b>Example 4: How can carbon dioxide be distinguished from oxygen?</b><br>Bubble each
+                gas through limewater. Carbon dioxide turns limewater milky; oxygen does not. Oxygen also relights a
+                glowing splint.</div>
+
+            <h2>19. Summary of key facts</h2>
+            <ul>
+                <li>Oxygen has symbol O, atomic number 8 and common molecular formula O₂.</li>
+                <li>It makes up about 20.95% of dry air by volume and is also abundant in water and minerals.</li>
+                <li>Laboratory oxygen can be prepared by decomposition of hydrogen peroxide or potassium chlorate under
+                    controlled conditions.</li>
+                <li>Industrially, oxygen is obtained mainly by fractional distillation of liquid air.</li>
+                <li>Oxygen is colourless, odourless, slightly soluble in water and supports combustion.</li>
+                <li>It reacts with metals and non-metals to form oxides.</li>
+                <li>Ozone (O₃) is an allotrope of oxygen; stratospheric ozone protects life from harmful ultraviolet
+                    radiation.</li>
+                <li>Important oxygen compounds include water, hydrogen peroxide, carbon oxides, sulfur oxides, nitrogen
+                    oxides, calcium oxide and silicon dioxide.</li>
+                <li>Carbon monoxide and nitrogen dioxide are poisonous; oxygen-enriched atmospheres increase fire risk.
+                </li>
+            </ul>
+
+            <h2>20. Revision questions</h2>
+            <div class="q"><b>1.</b> State the symbol, atomic number and common molecular formula of oxygen.</div>
+            <div class="q"><b>2.</b> Mention four natural sources or forms in which oxygen occurs.</div>
+            <div class="q"><b>3.</b> Describe two laboratory methods of preparing oxygen and write their equations.
+            </div>
+            <div class="q"><b>4.</b> Explain the industrial preparation of oxygen by fractional distillation of liquid
+                air.</div>
+            <div class="q"><b>5.</b> State five physical properties of oxygen.</div>
+            <div class="q"><b>6.</b> What is the laboratory test for oxygen?</div>
+            <div class="q"><b>7.</b> Write balanced equations for oxygen reacting with magnesium, carbon and hydrogen.
+            </div>
+            <div class="q"><b>8.</b> Explain the difference between combustion and respiration.</div>
+            <div class="q"><b>9.</b> Give five uses of oxygen.</div>
+            <div class="q"><b>10.</b> What is ozone? State two beneficial and one harmful effect associated with ozone.
+            </div>
+            <div class="q"><b>11.</b> State the physical and chemical properties of hydrogen peroxide.</div>
+            <div class="q"><b>12.</b> Distinguish between carbon monoxide and carbon dioxide.</div>
+            <div class="q"><b>13.</b> How is carbon dioxide tested in the laboratory?</div>
+            <div class="q"><b>14.</b> State the preparation, properties and uses of calcium oxide.</div>
+            <div class="q"><b>15.</b> Explain temporary and permanent hardness of water.</div>
+            <div class="q"><b>16.</b> Give two examples each of acidic, basic, amphoteric and neutral oxides.</div>
+            <div class="q"><b>17.</b> Describe the oxygen cycle.</div>
+            <div class="q"><b>18.</b> Calculate the relative molecular mass of O₂ and CO₂. (C = 12, O = 16.)</div>
+
+            <h2>21. Answers to revision questions</h2>
+            <ol>
+                <li class="answer">Symbol O; atomic number 8; common molecular formula O₂.</li>
+                <li class="answer">Atmospheric oxygen, water, oxides and silicate minerals, carbonates, and organic
+                    compounds in living organisms.</li>
+                <li class="answer">Hydrogen peroxide decomposition: 2H₂O₂ → 2H₂O + O₂, often using MnO₂ catalyst.
+                    Potassium chlorate decomposition: 2KClO₃ → 2KCl + 3O₂, often using MnO₂ catalyst.</li>
+                <li class="answer">Air is filtered and purified, compressed and cooled until liquefied, then
+                    fractionally distilled. Nitrogen boils off before oxygen because its boiling point is lower.</li>
+                <li class="answer">Colourless, odourless, tasteless, slightly denser than air, slightly soluble in
+                    water, and can be liquefied.</li>
+                <li class="answer">A glowing splint relights in oxygen.</li>
+                <li class="answer">2Mg + O₂ → 2MgO; C + O₂ → CO₂; 2H₂ + O₂ → 2H₂O.</li>
+                <li class="answer">Combustion is usually rapid oxidation that releases heat and often light; respiration
+                    is a controlled enzyme-regulated process in living cells that releases usable energy.</li>
+                <li class="answer">Medical oxygen therapy, steel manufacture, welding/cutting, wastewater treatment,
+                    rocket oxidiser and chemical manufacture.</li>
+                <li class="answer">Ozone is O₃, an allotrope of oxygen. Stratospheric ozone absorbs harmful UV radiation
+                    and can be used for controlled water treatment; ground-level ozone is a harmful pollutant.</li>
+                <li class="answer">Hydrogen peroxide is miscible with water and unstable; it decomposes into water and
+                    oxygen and acts as an oxidising agent (and in some reactions a reducing agent).</li>
+                <li class="answer">CO is highly poisonous, colourless and odourless, and forms in incomplete combustion.
+                    CO₂ is produced in complete combustion and respiration, is an acidic oxide, and turns limewater
+                    milky.</li>
+                <li class="answer">Bubble it through limewater; it turns milky due to calcium carbonate formation.</li>
+                <li class="answer">Heat limestone: CaCO₃ → CaO + CO₂. Calcium oxide is a white basic solid; it reacts
+                    with water to form Ca(OH)₂ and is used in cement/steel manufacture and soil treatment.</li>
+                <li class="answer">Temporary hardness is mainly caused by calcium and magnesium hydrogencarbonates and
+                    can be removed by boiling. Permanent hardness is mainly caused by their sulfates or chlorides and is
+                    not removed by boiling.</li>
+                <li class="answer">Acidic: CO₂, SO₂. Basic: Na₂O, CaO. Amphoteric: Al₂O₃, ZnO. Neutral: CO, NO.</li>
+                <li class="answer">Photosynthesis releases oxygen; respiration, combustion and decomposition consume
+                    oxygen; oxygen moves among air, water, organisms and rocks.</li>
+                <li class="answer">Mr(O₂) = 2 × 16 = 32. Mr(CO₂) = 12 + (2 × 16) = 44.</li>
+            </ol>
+            <footer><b>End of lesson note.</b> Preparation methods and reactions are included for syllabus learning.
+                Practical work involving oxidisers, flames, gases or concentrated chemicals must be performed only under
+                qualified supervision in an approved laboratory.</footer>
+        </article>
+    </main>
+</body>
+
+</html>

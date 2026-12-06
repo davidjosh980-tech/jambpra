@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Complete SS3 Mathematics notes on Statistics and Probability with definitions, formulas, worked examples, diagrams, revision questions and answers.">
+  <title>SS3 Mathematics — Statistics and Probability</title>
+  <style>
+    :root {
+      --navy: #14213d;
+      --blue: #2457a7;
+      --sky: #eaf2ff;
+      --ink: #202938;
+      --muted: #5d6878;
+      --line: #dce3ed;
+      --paper: #fff;
+      --bg: #f3f6fb;
+      --gold: #f4b942;
+      --green: #16794b;
+      --red: #a33a3a
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.72 Arial, Helvetica, sans-serif
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: auto;
+      padding: 24px
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #14213d, #2457a7);
+      color: #fff;
+      padding: 48px 42px;
+      border-radius: 18px;
+      margin: 20px 0 24px
+    }
+
+    .hero .tag {
+      display: inline-block;
+      background: #ffffff20;
+      border: 1px solid #ffffff55;
+      border-radius: 30px;
+      padding: 5px 12px;
+      font-size: .82rem;
+      letter-spacing: .04em
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      margin: 18px 0 12px
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #e6edff;
+      margin: 0
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px
+    }
+
+    .meta span {
+      background: #ffffff18;
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: .88rem
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start
+    }
+
+    .toc,
+    .panel,
+    .chapter {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px
+    }
+
+    .toc {
+      padding: 18px;
+      position: sticky;
+      top: 16px;
+      max-height: calc(100vh - 32px);
+      overflow: auto
+    }
+
+    .toc h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px;
+      color: var(--navy)
+    }
+
+    .toc a {
+      display: block;
+      color: #34445d;
+      text-decoration: none;
+      padding: 5px 7px;
+      border-radius: 6px;
+      font-size: .9rem
+    }
+
+    .toc a:hover {
+      background: var(--sky);
+      color: var(--blue)
+    }
+
+    main {
+      min-width: 0
+    }
+
+    .chapter {
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      scroll-margin-top: 18px
+    }
+
+    .chapter h2 {
+      color: var(--navy);
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin: 0 0 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--sky)
+    }
+
+    h3 {
+      color: #1d477f;
+      margin: 25px 0 8px;
+      font-size: 1.2rem
+    }
+
+    h4 {
+      color: #293d5b;
+      margin: 18px 0 6px
+    }
+
+    .lead {
+      font-size: 1.06rem;
+      color: #46556b
+    }
+
+    .note,
+    .example,
+    .warning,
+    .tip,
+    .answer {
+      padding: 14px 17px;
+      border-radius: 9px;
+      margin: 14px 0
+    }
+
+    .note {
+      background: #eef4ff;
+      border-left: 4px solid var(--blue)
+    }
+
+    .example {
+      background: #f5f8fc;
+      border-left: 4px solid var(--gold)
+    }
+
+    .warning {
+      background: #fff5f2;
+      border-left: 4px solid #d36a4c
+    }
+
+    .tip {
+      background: #eef9f2;
+      border-left: 4px solid var(--green)
+    }
+
+    .answer {
+      background: #f2f8ff;
+      border: 1px solid #d5e5fa
+    }
+
+    .formula {
+      background: #14213d;
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      display: block;
+      overflow-x: auto;
+      font-family: Cambria, Georgia, serif;
+      font-size: 1.08rem;
+      margin: 12px 0;
+      white-space: normal
+    }
+
+    .math {
+      font-family: Cambria, Georgia, serif;
+      font-size: 1.08rem
+    }
+
+    .small {
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: .95rem
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top
+    }
+
+    th {
+      background: #edf3fc;
+      color: #1d3558
+    }
+
+    tr:nth-child(even) td {
+      background: #fbfcfe
+    }
+
+    .scroll {
+      overflow-x: auto
+    }
+
+    ul,
+    ol {
+      padding-left: 25px
+    }
+
+    li {
+      margin: 4px 0
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px
+    }
+
+    .pill {
+      display: inline-block;
+      border-radius: 20px;
+      padding: 3px 9px;
+      background: #eaf2ff;
+      color: #244d88;
+      font-size: .8rem;
+      font-weight: bold
+    }
+
+    .chart {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      margin: 14px 0
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: .88rem;
+      text-align: center;
+      padding: 20px
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      padding: 9px 13px;
+      border-radius: 8px;
+      margin: 4px 4px 4px 0
+    }
+
+    .toplink {
+      float: right;
+      font-size: .85rem;
+      text-decoration: none;
+      color: var(--blue)
+    }
+
+    .question {
+      margin: 15px 0;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 9px
+    }
+
+    .question strong {
+      color: var(--navy)
+    }
+
+    .pagebreak {
+      break-before: page
+    }
+
+    @media(max-width:850px) {
+      .layout {
+        grid-template-columns: 1fr
+      }
+
+      .toc {
+        position: static;
+        max-height: none
+      }
+
+      .chapter {
+        padding: 22px 19px
+      }
+
+      .hero {
+        padding: 34px 23px
+      }
+
+      .two {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        font-size: 11pt
+      }
+
+      .wrap {
+        max-width: none;
+        padding: 0
+      }
+
+      .hero {
+        border-radius: 0;
+        margin: 0 0 16px;
+        print-color-adjust: exact
+      }
+
+      .layout {
+        display: block
+      }
+
+      .toc {
+        display: none
+      }
+
+      .chapter {
+        break-inside: avoid;
+        border: 0;
+        border-top: 1px solid #bbb;
+        border-radius: 0;
+        padding: 18px 0;
+        margin: 0
+      }
+
+      .formula,
+      .note,
+      .example,
+      .warning,
+      .tip,
+      th {
+        print-color-adjust: exact
+      }
+
+      .toplink,
+      .btn {
+        display: none
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="hero" id="top">
+      <span class="tag">SENIOR SECONDARY SCHOOL 3 · MATHEMATICS</span>
+      <h1>STATISTICS<br>&amp; PROBABILITY</h1>
+      <p>A complete classroom and examination-preparation note: clear explanations, formulae, tables, worked
+        calculations, graph guidance, common errors and practice questions.</p>
+      <div class="meta"><span>SS3 / SSS 3</span><span>WAEC · NECO · School examinations</span><span>Study notes + worked
+          examples</span></div>
+    </header>
+    <div class="layout">
+      <nav class="toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#intro">1. Meaning and uses</a><a href="#data">2. Data and data collection</a><a href="#frequency">3.
+          Frequency distributions</a><a href="#charts">4. Statistical charts</a><a href="#central">5. Measures of
+          central tendency</a><a href="#grouped">6. Grouped-data averages</a><a href="#cumulative">7. Cumulative
+          frequency and ogive</a><a href="#position">8. Quartiles, deciles and percentiles</a><a href="#dispersion">9.
+          Measures of dispersion</a><a href="#variance">10. Variance and standard deviation</a><a href="#interpret">11.
+          Comparing and interpreting data</a><a href="#probability">12. Related probability</a><a href="#formula">13.
+          Formula summary</a><a href="#practice">14. Revision questions</a><a href="#answers">15. Answers and
+          solutions</a><a href="#glossary">16. Glossary</a><a href="#sources">Syllabus references</a>
+      </nav>
+      <main>
+        <section class="chapter" id="intro">
+          <h2>1. Meaning, nature and uses of statistics</h2>
+          <p><b>Statistics</b> is the branch of mathematics concerned with the collection, organisation, presentation,
+            analysis and interpretation of data in order to make decisions or draw conclusions.</p>
+          <p><b>Data</b> are facts, figures, measurements or observations collected for a purpose. Examples include
+            students' ages, examination scores, daily rainfall, prices of food and the number of customers visiting a
+            shop.</p>
+          <h3>1.1 Branches of statistics</h3>
+          <ul>
+            <li><b>Descriptive statistics:</b> methods used to organise, summarise and present data. Examples include
+              tables, charts, averages and standard deviation.</li>
+            <li><b>Inferential statistics:</b> methods used to draw conclusions about a population from information
+              obtained from a sample. Formal confidence intervals and hypothesis tests are beyond the main SS3 WAEC
+              statistics scope, but the idea is useful.</li>
+          </ul>
+          <h3>1.2 Uses of statistics</h3>
+          <ul>
+            <li>Government uses population data for planning schools, hospitals and roads.</li>
+            <li>Schools use test scores to assess students' performance.</li>
+            <li>Businesses analyse sales, costs and customer demand.</li>
+            <li>Hospitals study patient records and disease patterns.</li>
+            <li>Farmers compare crop yields and rainfall.</li>
+            <li>Researchers use data to investigate questions and evaluate results.</li>
+          </ul>
+          <div class="note"><b>Remember:</b> Statistics does not mean merely collecting numbers. The numbers must be
+            organised, analysed and interpreted in context.</div>
+        </section>
+
+        <section class="chapter" id="data">
+          <h2>2. Data, types of data and collection</h2>
+          <h3>2.1 Population and sample</h3>
+          <p>A <b>population</b> is the complete group of people or items being studied. A <b>sample</b> is a selected
+            part of that population.</p>
+          <div class="example"><b>Example:</b> If a school has 1,200 SS3 students and a researcher studies 100 of them,
+            the population is all 1,200 SS3 students; the sample is the 100 selected students.</div>
+          <h3>2.2 Census and sample survey</h3>
+          <ul>
+            <li><b>Census:</b> information is collected from every member of the population. It can be detailed but
+              costly and time-consuming.</li>
+            <li><b>Sample survey:</b> information is collected from a part of the population. It is usually quicker and
+              cheaper, but the sample should represent the population fairly.</li>
+          </ul>
+          <h3>2.3 Primary and secondary data</h3>
+          <ul>
+            <li><b>Primary data:</b> collected first-hand by the person conducting the investigation, for example
+              through a questionnaire or measurement.</li>
+            <li><b>Secondary data:</b> data already collected by another person or organisation, for example published
+              reports, textbooks or official records.</li>
+          </ul>
+          <h3>2.4 Methods of collecting data</h3>
+          <table>
+            <tr>
+              <th>Method</th>
+              <th>Explanation</th>
+              <th>Example</th>
+            </tr>
+            <tr>
+              <td>Observation</td>
+              <td>Watching and recording events or behaviour.</td>
+              <td>Counting vehicles passing a junction.</td>
+            </tr>
+            <tr>
+              <td>Interview</td>
+              <td>Asking respondents questions directly.</td>
+              <td>Asking traders about daily sales.</td>
+            </tr>
+            <tr>
+              <td>Questionnaire</td>
+              <td>A written or digital set of questions.</td>
+              <td>Surveying students about study time.</td>
+            </tr>
+            <tr>
+              <td>Experiment</td>
+              <td>Measuring outcomes under planned conditions.</td>
+              <td>Testing how far a ball travels.</td>
+            </tr>
+            <tr>
+              <td>Existing records</td>
+              <td>Using already recorded information.</td>
+              <td>Using school attendance registers.</td>
+            </tr>
+          </table>
+          <h3>2.5 Types of data</h3>
+          <ul>
+            <li><b>Qualitative (categorical):</b> describes qualities or groups, such as gender category, colour or
+              subject choice.</li>
+            <li><b>Quantitative (numerical):</b> expressed as numbers.</li>
+            <li><b>Discrete data:</b> countable values, usually whole numbers, such as number of siblings.</li>
+            <li><b>Continuous data:</b> measurements that can take any value within a range, such as height, mass or
+              time.</li>
+          </ul>
+          <h3>2.6 Good sampling practice</h3>
+          <p>A sample should be large enough for the purpose and should not unfairly favour one group. In a simple
+            random sample, each member has an equal chance of selection. A biased sample may give a misleading
+            conclusion.</p>
+        </section>
+
+        <section class="chapter" id="frequency">
+          <h2>3. Frequency distribution</h2>
+          <p>A <b>frequency</b> is the number of times a value or class occurs. A frequency distribution is a table that
+            organises data and shows the frequency of each value or group.</p>
+          <h3>3.1 Ungrouped frequency table</h3>
+          <div class="example"><b>Example:</b> The scores of 12 students are 2, 3, 4, 2, 5, 3, 2, 4, 5, 3, 4, 2. Prepare
+            a frequency table.</div>
+          <table>
+            <tr>
+              <th>Score (x)</th>
+              <th>Tally</th>
+              <th>Frequency (f)</th>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>||||</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>|||</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>|||</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>||</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th></th>
+              <th>12</th>
+            </tr>
+          </table>
+          <h3>3.2 Grouped frequency distribution</h3>
+          <p>When there are many different values, they can be grouped into class intervals. For example, marks from 0
+            to 49 may be grouped into 0–9, 10–19, 20–29, 30–39 and 40–49.</p>
+          <h3>3.3 Important terms</h3>
+          <ul>
+            <li><b>Class interval:</b> a group or range of values, e.g. 10–19.</li>
+            <li><b>Lower class limit:</b> smallest stated value in a class, e.g. 10.</li>
+            <li><b>Upper class limit:</b> largest stated value in a class, e.g. 19.</li>
+            <li><b>Class width / class size:</b> difference between class boundaries, e.g. 20 − 10 = 10 for the class
+              10–19 when treated as continuous.</li>
+            <li><b>Class boundaries:</b> the true dividing points between adjoining classes. For data recorded to the
+              nearest whole number, 10–19 has boundaries 9.5–19.5.</li>
+            <li><b>Class mark / midpoint:</b> the centre of a class.</li>
+            <li><b>Frequency (f):</b> number of observations in the class.</li>
+            <li><b>Total frequency (Σf):</b> total number of observations.</li>
+          </ul>
+          <span class="formula">Class mark, x = (lower class limit + upper class limit) ÷ 2</span>
+          <div class="example"><b>Example:</b> For class 20–29, class mark = (20 + 29) ÷ 2 = 24.5. If values are
+            recorded to the nearest whole number, its class boundaries are 19.5 and 29.5, so its class width is 10.
+          </div>
+          <h3>3.4 Constructing a grouped frequency table</h3>
+          <ol>
+            <li>Find the smallest and largest observations.</li>
+            <li>Calculate the range: largest − smallest.</li>
+            <li>Choose a convenient number of classes and a suitable class width.</li>
+            <li>Form non-overlapping class intervals that cover all observations.</li>
+            <li>Go through the data and record each observation with a tally.</li>
+            <li>Count the tallies to obtain the frequencies.</li>
+            <li>Check that the frequencies add up to the number of observations.</li>
+          </ol>
+          <div class="warning"><b>Important:</b> Classes must not overlap. If one class ends at 19 and the next begins
+            at 20, an observation cannot be counted in two classes.</div>
+          <h3>3.5 Example grouped table</h3>
+          <table>
+            <tr>
+              <th>Marks</th>
+              <th>Class boundaries</th>
+              <th>Class mark (x)</th>
+              <th>Frequency (f)</th>
+              <th>fx</th>
+            </tr>
+            <tr>
+              <td>0–9</td>
+              <td>−0.5–9.5</td>
+              <td>4.5</td>
+              <td>2</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>10–19</td>
+              <td>9.5–19.5</td>
+              <td>14.5</td>
+              <td>5</td>
+              <td>72.5</td>
+            </tr>
+            <tr>
+              <td>20–29</td>
+              <td>19.5–29.5</td>
+              <td>24.5</td>
+              <td>8</td>
+              <td>196</td>
+            </tr>
+            <tr>
+              <td>30–39</td>
+              <td>29.5–39.5</td>
+              <td>34.5</td>
+              <td>4</td>
+              <td>138</td>
+            </tr>
+            <tr>
+              <td>40–49</td>
+              <td>39.5–49.5</td>
+              <td>44.5</td>
+              <td>1</td>
+              <td>44.5</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th></th>
+              <th></th>
+              <th>20</th>
+              <th>460</th>
+            </tr>
+          </table>
+        </section>
+
+        <section class="chapter" id="charts">
+          <h2>4. Presentation of data using charts and graphs</h2>
+          <p>Tables organise exact values. Charts and graphs make patterns, comparisons and distributions easier to see.
+            Always give a graph a clear title, label both axes, choose a suitable scale and show units where necessary.
+          </p>
+          <h3>4.1 Bar chart</h3>
+          <p>A bar chart represents categorical or discrete data using rectangular bars of equal width. The bars are
+            separated by gaps. The height or length of each bar represents its frequency or value.</p>
+          <ul>
+            <li>Put categories on one axis and frequency/value on the other.</li>
+            <li>Use equal bar widths and a consistent scale.</li>
+            <li>Leave gaps between bars because categories are separate.</li>
+            <li>Bars may be vertical or horizontal.</li>
+          </ul>
+          <svg class="chart" viewBox="0 0 640 300" role="img" aria-label="Example bar chart of favourite subjects">
+            <line x1="65" y1="245" x2="600" y2="245" stroke="#26364f" stroke-width="2" />
+            <line x1="65" y1="30" x2="65" y2="245" stroke="#26364f" stroke-width="2" />
+            <g fill="#2457a7">
+              <rect x="115" y="105" width="65" height="140" />
+              <rect x="235" y="70" width="65" height="175" />
+              <rect x="355" y="140" width="65" height="105" />
+              <rect x="475" y="175" width="65" height="70" />
+            </g>
+            <g fill="#26364f" font-size="14"><text x="42" y="250">0</text><text x="42" y="180">4</text><text x="42"
+                y="110">8</text><text x="35" y="40">12</text><text x="125" y="267">Maths</text><text x="245"
+                y="267">English</text><text x="365" y="267">Biology</text><text x="485" y="267">Physics</text><text
+                x="250" y="20" font-size="16" font-weight="bold">Favourite subjects (illustrative)</text><text x="8"
+                y="18" font-size="12">Frequency</text></g>
+          </svg>
+          <h3>4.2 Pie chart</h3>
+          <p>A pie chart is a circle divided into sectors. Each sector represents a proportion of the total. The whole
+            circle is 360°.</p>
+          <span class="formula">Sector angle = (category frequency ÷ total frequency) × 360°</span>
+          <span class="formula">Percentage = (category frequency ÷ total frequency) × 100%</span>
+          <div class="example"><b>Example:</b> In a class of 40 students, 10 choose Biology. The angle for Biology is
+            (10/40) × 360° = 90°. Its percentage is (10/40) × 100% = 25%.</div>
+          <p><b>How to draw:</b> find each sector angle, draw a circle, use a protractor to measure the sectors in
+            sequence, then label each sector and provide a key if needed. Check that all angles total 360°.</p>
+          <h3>4.3 Histogram</h3>
+          <p>A histogram represents grouped continuous data. It uses adjoining rectangles with no gaps. Class intervals
+            are placed on the horizontal axis and frequency on the vertical axis when class widths are equal.</p>
+          <ul>
+            <li>Use class boundaries, not just class limits, on the horizontal axis.</li>
+            <li>Bars touch because the data are continuous.</li>
+            <li>For equal class widths, bar height can represent frequency.</li>
+            <li>The area of each bar represents frequency in the general histogram principle.</li>
+          </ul>
+          <svg class="chart" viewBox="0 0 640 300" role="img" aria-label="Illustrative histogram with adjoining bars">
+            <line x1="65" y1="245" x2="600" y2="245" stroke="#26364f" stroke-width="2" />
+            <line x1="65" y1="30" x2="65" y2="245" stroke="#26364f" stroke-width="2" />
+            <g fill="#80a8e5" stroke="#2457a7" stroke-width="2">
+              <rect x="95" y="165" width="90" height="80" />
+              <rect x="185" y="95" width="90" height="150" />
+              <rect x="275" y="55" width="90" height="190" />
+              <rect x="365" y="115" width="90" height="130" />
+              <rect x="455" y="185" width="90" height="60" />
+            </g>
+            <g fill="#26364f" font-size="13"><text x="75" y="265">0–10</text><text x="165" y="265">10–20</text><text
+                x="255" y="265">20–30</text><text x="345" y="265">30–40</text><text x="435" y="265">40–50</text><text
+                x="260" y="20" font-size="16" font-weight="bold">Illustrative histogram</text><text x="8"
+                y="18">Frequency</text></g>
+          </svg>
+          <h3>4.4 Frequency polygon</h3>
+          <p>A frequency polygon is a line graph formed by plotting class marks (midpoints) against their frequencies
+            and joining consecutive points with straight lines. To close the polygon, points with zero frequency may be
+            added at the midpoints of imaginary classes immediately before and after the data range.</p>
+          <ol>
+            <li>Calculate the class mark for every class.</li>
+            <li>Plot class marks on the horizontal axis and frequencies on the vertical axis.</li>
+            <li>Join the plotted points with straight lines.</li>
+            <li>Add zero-frequency end points where appropriate.</li>
+          </ol>
+          <h3>4.5 Frequency curve</h3>
+          <p>A frequency curve is a smooth curve drawn through or near the points of a frequency distribution. It shows
+            the general shape of the distribution rather than joining points with straight line segments.</p>
+          <h3>4.6 Cumulative frequency graph</h3>
+          <p>An ogive is drawn by plotting cumulative frequency against class boundaries. It is explained fully in
+            Section 7.</p>
+          <h3>4.7 Comparative and special bar charts</h3>
+          <ul>
+            <li><b>Multiple / compound bar chart:</b> two or more related bars are placed side by side for each category
+              to compare groups, such as boys' and girls' scores.</li>
+            <li><b>Component / sectional bar chart:</b> each bar is divided into sections showing how a total is made up
+              of parts.</li>
+            <li><b>Percentage bar chart:</b> every bar has the same total height (100%) and is divided into percentage
+              components.</li>
+          </ul>
+          <h3>4.8 Choosing the correct chart</h3>
+          <table>
+            <tr>
+              <th>Chart</th>
+              <th>Best used for</th>
+              <th>Main feature</th>
+            </tr>
+            <tr>
+              <td>Bar chart</td>
+              <td>Categories or discrete values</td>
+              <td>Bars have gaps.</td>
+            </tr>
+            <tr>
+              <td>Pie chart</td>
+              <td>Parts of a whole</td>
+              <td>Sector angles total 360°.</td>
+            </tr>
+            <tr>
+              <td>Histogram</td>
+              <td>Grouped continuous data</td>
+              <td>Adjoining rectangles.</td>
+            </tr>
+            <tr>
+              <td>Frequency polygon</td>
+              <td>Shape of a distribution; comparing distributions</td>
+              <td>Lines join class-mark points.</td>
+            </tr>
+            <tr>
+              <td>Ogive</td>
+              <td>Cumulative totals, median and quartiles</td>
+              <td>Cumulative frequency against boundaries.</td>
+            </tr>
+          </table>
+        </section>
+
+        <section class="chapter" id="central">
+          <h2>5. Measures of central tendency: mean, median and mode</h2>
+          <p>A measure of central tendency gives a single value that represents the centre or typical value of a data
+            set.</p>
+          <h3>5.1 Arithmetic mean for raw (ungrouped) data</h3>
+          <span class="formula">Mean = x̄ = Σx ÷ n</span>
+          <p>Add all observations and divide by the number of observations.</p>
+          <div class="example"><b>Worked example:</b> Find the mean of 4, 6, 8, 10 and 12.<br>Sum = 4 + 6 + 8 + 10 + 12
+            = 40. Number of values = 5.<br>Mean = 40 ÷ 5 = <b>8</b>.</div>
+          <h3>5.2 Mean from a discrete frequency table</h3>
+          <span class="formula">x̄ = Σfx ÷ Σf</span>
+          <p>Multiply each value by its frequency, add the products and divide by the total frequency.</p>
+          <div class="example"><b>Worked example:</b></div>
+          <table>
+            <tr>
+              <th>Value (x)</th>
+              <th>Frequency (f)</th>
+              <th>fx</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>2</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>3</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>4</td>
+              <td>12</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>1</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>10</th>
+              <th>24</th>
+            </tr>
+          </table>
+          <p>Mean = 24 ÷ 10 = <b>2.4</b>.</p>
+          <h3>5.3 Median for ungrouped data</h3>
+          <p>The median is the middle value after the data have been arranged in ascending or descending order.</p>
+          <ul>
+            <li>If n is odd, median is the value at position (n + 1)/2.</li>
+            <li>If n is even, median is the average of the values at positions n/2 and (n/2 + 1).</li>
+          </ul>
+          <div class="example"><b>Odd number example:</b> 3, 5, 7, 9, 11. There are 5 values, so the median is at
+            position (5 + 1)/2 = 3. Median = <b>7</b>.<br><br><b>Even number example:</b> 2, 4, 6, 8, 10, 12. Median =
+            (6 + 8)/2 = <b>7</b>.</div>
+          <h3>5.4 Median from a discrete frequency table</h3>
+          <p>Calculate the cumulative frequency, find the middle observation (or the two middle observations), and use
+            the value whose cumulative frequency first reaches or passes that position.</p>
+          <div class="example"><b>Example:</b> Values 1, 2, 3, 4 have frequencies 2, 3, 4, 1. Total n = 10. The 5th and
+            6th observations determine the median. The ordered list is 1, 1, 2, 2, 2, 3, 3, 3, 3, 4. Median = (2 + 3)/2
+            = <b>2.5</b>.</div>
+          <h3>5.5 Mode</h3>
+          <p>The mode is the value that occurs most frequently. A data set may have one mode (unimodal), two modes
+            (bimodal), more than two modes (multimodal), or no mode if no value occurs more often than the others.</p>
+          <div class="example"><b>Example:</b> In 2, 3, 3, 4, 5, 3, 6, the mode is <b>3</b> because it occurs three
+            times.</div>
+          <h3>5.6 Choosing a suitable average</h3>
+          <table>
+            <tr>
+              <th>Measure</th>
+              <th>Strength</th>
+              <th>Limitation</th>
+            </tr>
+            <tr>
+              <td>Mean</td>
+              <td>Uses every value and is useful for further calculations.</td>
+              <td>Can be affected by very large or very small values.</td>
+            </tr>
+            <tr>
+              <td>Median</td>
+              <td>Resistant to extreme values; useful for skewed data.</td>
+              <td>Does not use the size of every value in the same way as the mean.</td>
+            </tr>
+            <tr>
+              <td>Mode</td>
+              <td>Shows the most common value; can be used for categories.</td>
+              <td>May not exist or may not be unique.</td>
+            </tr>
+          </table>
+        </section>
+
+        <section class="chapter" id="grouped">
+          <h2>6. Mean, median and mode for grouped data</h2>
+          <h3>6.1 Mean of grouped data</h3>
+          <p>For grouped data, the exact observations are not known. We estimate the mean by treating every observation
+            in a class as if it were at the class mark.</p>
+          <span class="formula">Estimated mean = x̄ = Σfx ÷ Σf</span>
+          <p>Here, x is the class mark and f is the class frequency.</p>
+          <div class="example"><b>Worked example:</b> Find the estimated mean from this distribution.</div>
+          <table>
+            <tr>
+              <th>Class</th>
+              <th>f</th>
+              <th>Class mark x</th>
+              <th>fx</th>
+            </tr>
+            <tr>
+              <td>0–9</td>
+              <td>3</td>
+              <td>4.5</td>
+              <td>13.5</td>
+            </tr>
+            <tr>
+              <td>10–19</td>
+              <td>5</td>
+              <td>14.5</td>
+              <td>72.5</td>
+            </tr>
+            <tr>
+              <td>20–29</td>
+              <td>8</td>
+              <td>24.5</td>
+              <td>196</td>
+            </tr>
+            <tr>
+              <td>30–39</td>
+              <td>4</td>
+              <td>34.5</td>
+              <td>138</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>20</th>
+              <th></th>
+              <th>420</th>
+            </tr>
+          </table>
+          <p>Estimated mean = 420 ÷ 20 = <b>21</b>.</p>
+          <h3>6.2 Assumed mean method</h3>
+          <p>This method makes multiplication easier when class marks are large. Choose a convenient assumed mean A,
+            then calculate d = x − A.</p>
+          <span class="formula">x̄ = A + (Σfd ÷ Σf), where d = x − A</span>
+          <p>The answer is the same as the direct method. The assumed mean is a shortcut, not a different average.</p>
+          <h3>6.3 Median of grouped data</h3>
+          <p>The median class is the class containing the middle observation, identified using cumulative frequency. A
+            common interpolation formula is:</p>
+          <span class="formula">Median ≈ L + [((N/2) − C) ÷ fₘ] × h</span>
+          <ul>
+            <li>L = lower class boundary of the median class.</li>
+            <li>N = total frequency.</li>
+            <li>C = cumulative frequency before the median class.</li>
+            <li>fₘ = frequency of the median class.</li>
+            <li>h = class width.</li>
+          </ul>
+          <div class="example"><b>Worked example:</b> Use the table below to estimate the median.</div>
+          <table>
+            <tr>
+              <th>Class</th>
+              <th>Frequency</th>
+              <th>Cumulative frequency</th>
+            </tr>
+            <tr>
+              <td>0–9</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>10–19</td>
+              <td>5</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>20–29</td>
+              <td>8</td>
+              <td>16</td>
+            </tr>
+            <tr>
+              <td>30–39</td>
+              <td>4</td>
+              <td>20</td>
+            </tr>
+          </table>
+          <p>N = 20, so N/2 = 10. The 10th observation lies in class 20–29. Therefore L = 19.5, C = 8, fₘ = 8 and h =
+            10.</p>
+          <p>Median ≈ 19.5 + [(10 − 8)/8] × 10 = 19.5 + 2.5 = <b>22</b>.</p>
+          <div class="note">In the WAEC approach, the median for grouped data is commonly estimated from the cumulative
+            frequency curve (ogive). The interpolation formula gives the corresponding estimate for equal-width classes.
+          </div>
+          <h3>6.4 Mode of grouped data</h3>
+          <p>The modal class is the class with the highest frequency. In the syllabus approach, estimate the mode from
+            the histogram. A commonly taught interpolation estimate for equal class widths is:</p>
+          <span class="formula">Mode ≈ L + [d₁ ÷ (d₁ + d₂)] × h</span>
+          <p>where L is the lower boundary of the modal class, h is class width, d₁ = modal-class frequency −
+            preceding-class frequency, and d₂ = modal-class frequency − succeeding-class frequency.</p>
+          <div class="example"><b>Worked example:</b> Frequencies for classes 0–9, 10–19, 20–29, 30–39 are 3, 5, 8, 4.
+            The modal class is 20–29. L = 19.5, h = 10, d₁ = 8 − 5 = 3 and d₂ = 8 − 4 = 4.<br>Mode ≈ 19.5 + [3/(3 + 4)]
+            × 10 = 19.5 + 4.286 = <b>23.79 approximately</b>.</div>
+          <div class="warning"><b>Do not confuse:</b> the modal class is the class with the highest frequency; the
+            estimated mode is a single value within that class.</div>
+        </section>
+
+        <section class="chapter" id="cumulative">
+          <h2>7. Cumulative frequency and the ogive</h2>
+          <p><b>Cumulative frequency</b> is a running total of frequencies. It tells us how many observations are at or
+            below a given class boundary (less-than cumulative frequency).</p>
+          <h3>7.1 Constructing a cumulative frequency table</h3>
+          <p>Using the grouped distribution below, add each frequency to the total before it.</p>
+          <table>
+            <tr>
+              <th>Class</th>
+              <th>Frequency (f)</th>
+              <th>Less-than cumulative frequency</th>
+            </tr>
+            <tr>
+              <td>0–9</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>10–19</td>
+              <td>5</td>
+              <td>3 + 5 = 8</td>
+            </tr>
+            <tr>
+              <td>20–29</td>
+              <td>8</td>
+              <td>8 + 8 = 16</td>
+            </tr>
+            <tr>
+              <td>30–39</td>
+              <td>4</td>
+              <td>16 + 4 = 20</td>
+            </tr>
+          </table>
+          <h3>7.2 Drawing a less-than ogive</h3>
+          <ol>
+            <li>Calculate the cumulative frequencies.</li>
+            <li>Write the upper class boundaries, such as 9.5, 19.5, 29.5 and 39.5.</li>
+            <li>Plot upper class boundary on the horizontal axis and cumulative frequency on the vertical axis.</li>
+            <li>Begin at the lower boundary of the first class with cumulative frequency zero.</li>
+            <li>Plot the points and join them with a smooth increasing curve.</li>
+            <li>Label the axes and give the graph a title.</li>
+          </ol>
+          <svg class="chart" viewBox="0 0 640 330" role="img"
+            aria-label="Illustrative less-than cumulative frequency curve">
+            <line x1="70" y1="270" x2="590" y2="270" stroke="#26364f" stroke-width="2" />
+            <line x1="70" y1="25" x2="70" y2="270" stroke="#26364f" stroke-width="2" />
+            <g stroke="#dce3ed" stroke-dasharray="4 4">
+              <line x1="70" y1="208" x2="570" y2="208" />
+              <line x1="70" y1="147" x2="570" y2="147" />
+              <line x1="70" y1="86" x2="570" y2="86" />
+            </g>
+            <polyline points="95,270 200,233 310,172 420,76 530,25" fill="none" stroke="#2457a7" stroke-width="4" />
+            <g fill="#2457a7">
+              <circle cx="95" cy="270" r="5" />
+              <circle cx="200" cy="233" r="5" />
+              <circle cx="310" cy="172" r="5" />
+              <circle cx="420" cy="76" r="5" />
+              <circle cx="530" cy="25" r="5" />
+            </g>
+            <g fill="#26364f" font-size="13"><text x="54" y="275">0</text><text x="48" y="213">5</text><text x="40"
+                y="152">10</text><text x="40" y="91">15</text><text x="40" y="30">20</text><text x="80"
+                y="294">−0.5</text><text x="180" y="294">9.5</text><text x="290" y="294">19.5</text><text x="400"
+                y="294">29.5</text><text x="510" y="294">39.5</text><text x="250" y="18" font-size="16"
+                font-weight="bold">Illustrative less-than ogive</text><text x="250" y="320">Upper class
+                boundary</text><text x="8" y="18">CF</text></g>
+          </svg>
+          <h3>7.3 Using an ogive</h3>
+          <ul>
+            <li><b>Median:</b> locate N/2 on the cumulative-frequency axis, move horizontally to the curve and then
+              vertically to the horizontal axis.</li>
+            <li><b>Lower quartile Q₁:</b> read the value at N/4.</li>
+            <li><b>Upper quartile Q₃:</b> read the value at 3N/4.</li>
+            <li><b>Percentile Pₖ:</b> read the value at kN/100.</li>
+            <li>It can estimate how many observations are below a stated value or the value below which a stated
+              percentage falls.</li>
+          </ul>
+          <h3>7.4 More-than cumulative frequency</h3>
+          <p>A more-than cumulative frequency table starts with the total frequency and subtracts class frequencies
+            successively. Plot lower class boundaries against more-than cumulative frequencies to obtain a decreasing
+            curve.</p>
+        </section>
+
+        <section class="chapter" id="position">
+          <h2>8. Quartiles, deciles and percentiles</h2>
+          <p>These are measures of position. They divide an ordered data set into equal parts.</p>
+          <ul>
+            <li><b>Quartiles:</b> divide the data into four parts. Q₁ is the lower quartile, Q₂ is the median, and Q₃ is
+              the upper quartile.</li>
+            <li><b>Deciles:</b> divide the data into ten parts, labelled D₁ to D₉.</li>
+            <li><b>Percentiles:</b> divide the data into one hundred parts, labelled P₁ to P₉₉.</li>
+          </ul>
+          <h3>8.1 Positions in an ordered ungrouped data set</h3>
+          <p>For a data set of n observations arranged in ascending order, a common school convention uses these
+            positions:</p>
+          <span class="formula">Q₁ position = (n + 1)/4; &nbsp; Q₂ position = (n + 1)/2; &nbsp; Q₃ position = 3(n +
+            1)/4</span>
+          <span class="formula">Dₖ position = k(n + 1)/10; &nbsp; Pₖ position = k(n + 1)/100</span>
+          <div class="warning">Different textbooks and examination questions may specify a different convention for
+            locating quartiles and percentiles in raw data. Follow the method stated by your teacher or the question.
+            For grouped data in this syllabus, estimate them from the ogive.</div>
+          <h3>8.2 Example of quartiles</h3>
+          <div class="example"><b>Example:</b> Find the median and quartiles of 2, 4, 5, 7, 8, 9, 11, 13, 15.<br>There
+            are 9 observations. Q₂ is the 5th value = 8. The lower half is 2, 4, 5, 7; Q₁ = (4 + 5)/2 = 4.5. The upper
+            half is 9, 11, 13, 15; Q₃ = (11 + 13)/2 = 12.</div>
+          <h3>8.3 Interquartile range and semi-interquartile range</h3>
+          <span class="formula">Interquartile range (IQR) = Q₃ − Q₁</span>
+          <span class="formula">Semi-interquartile range (quartile deviation) = (Q₃ − Q₁) ÷ 2</span>
+          <p>Using the example above, IQR = 12 − 4.5 = 7.5; semi-interquartile range = 7.5 ÷ 2 = 3.75.</p>
+        </section>
+
+        <section class="chapter" id="dispersion">
+          <h2>9. Measures of dispersion</h2>
+          <p>Dispersion describes how spread out or scattered the observations are. Two data sets can have the same mean
+            but different spreads.</p>
+          <h3>9.1 Range</h3>
+          <span class="formula">Range = highest value − lowest value</span>
+          <div class="example"><b>Example:</b> For 4, 6, 8, 10, 15, range = 15 − 4 = <b>11</b>.</div>
+          <p>Range is easy to calculate but depends only on the two extreme values and can be strongly affected by an
+            outlier.</p>
+          <h3>9.2 Interquartile range</h3>
+          <p>IQR = Q₃ − Q₁. It measures the spread of the middle 50% of the data and is less affected by extreme values
+            than the range.</p>
+          <h3>9.3 Mean deviation (mean absolute deviation)</h3>
+          <p>Mean deviation about the mean is the average of the absolute differences between each observation and the
+            mean. Absolute values are used so that negative and positive deviations do not cancel out.</p>
+          <span class="formula">Mean deviation = Σ|x − x̄| ÷ n</span>
+          <p>For a frequency distribution:</p>
+          <span class="formula">Mean deviation = Σf|x − x̄| ÷ Σf</span>
+          <div class="example"><b>Worked example:</b> Find the mean deviation about the mean for 2, 4, 6, 8.<br>Mean =
+            (2 + 4 + 6 + 8)/4 = 5.<br>Absolute deviations: |2−5|=3, |4−5|=1, |6−5|=1, |8−5|=3.<br>Mean deviation = (3 +
+            1 + 1 + 3)/4 = <b>2</b>.</div>
+          <h3>9.4 Why measure dispersion?</h3>
+          <ul>
+            <li>To judge whether an average represents the data well.</li>
+            <li>To compare consistency or variability between groups.</li>
+            <li>To identify unusually spread-out results.</li>
+            <li>To understand risk and uncertainty in practical situations.</li>
+          </ul>
+        </section>
+
+        <section class="chapter" id="variance">
+          <h2>10. Variance and standard deviation</h2>
+          <p><b>Variance</b> is the mean of the squared deviations from the arithmetic mean. <b>Standard deviation</b>
+            is the positive square root of the variance. It measures spread in the same units as the original data.</p>
+          <h3>10.1 Population variance and standard deviation</h3>
+          <span class="formula">Population variance: σ² = Σ(x − μ)² ÷ N</span>
+          <span class="formula">Population standard deviation: σ = √[Σ(x − μ)² ÷ N]</span>
+          <p>Here μ is the population mean and N is the number of population observations.</p>
+          <h3>10.2 Variance and standard deviation for a frequency table</h3>
+          <span class="formula">σ² = Σf(x − x̄)² ÷ Σf</span>
+          <span class="formula">σ = √{Σf(x − x̄)² ÷ Σf}</span>
+          <p>For grouped data, x represents the class mark. The result is an estimate because individual observations
+            are not known.</p>
+          <h3>10.3 Shortcut formula</h3>
+          <span class="formula">σ² = [Σfx² ÷ Σf] − x̄²</span>
+          <p>This is often faster for frequency tables. It gives the population variance for the data being treated as
+            the complete set. If a question explicitly asks for sample variance, the denominator convention is
+            different; use the method specified in the question.</p>
+          <h3>10.4 Worked example using raw data</h3>
+          <p>Find the variance and standard deviation of 2, 4, 6, 8.</p>
+          <table>
+            <tr>
+              <th>x</th>
+              <th>x − mean (5)</th>
+              <th>(x − 5)²</th>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>−3</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>−1</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>1</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>3</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th></th>
+              <th>20</th>
+            </tr>
+          </table>
+          <p>Mean = 5. Variance = 20/4 = <b>5</b>. Standard deviation = √5 = <b>2.236 approximately</b>.</p>
+          <h3>10.5 Worked example using a frequency table</h3>
+          <table>
+            <tr>
+              <th>x</th>
+              <th>f</th>
+              <th>fx</th>
+              <th>fx²</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>2</td>
+              <td>2</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>3</td>
+              <td>6</td>
+              <td>12</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>1</td>
+              <td>3</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>6</th>
+              <th>11</th>
+              <th>23</th>
+            </tr>
+          </table>
+          <p>Mean = 11/6 = 1.8333…<br>Variance = 23/6 − (11/6)² = 23/6 − 121/36 = 17/36 = <b>0.4722…</b><br>Standard
+            deviation = √(17/36) = √17/6 = <b>0.6872 approximately</b>.</p>
+          <h3>10.6 Comparing standard deviations</h3>
+          <p>When two data sets are measured in the same units and are comparable, the one with the smaller standard
+            deviation is generally less spread out and more consistent. A larger standard deviation indicates greater
+            variation.</p>
+          <div class="tip"><b>Exam reminder:</b> Variance is measured in squared units; standard deviation is measured
+            in the original units. Variance is the square of standard deviation, and standard deviation is the square
+            root of variance.</div>
+        </section>
+
+        <section class="chapter" id="interpret">
+          <h2>11. Interpreting and comparing statistical information</h2>
+          <p>Calculations are only part of statistics. You must explain what the results mean in the context of the
+            question.</p>
+          <h3>11.1 Interpreting averages</h3>
+          <ul>
+            <li>A higher mean score indicates a higher average score, but it does not prove that every student performed
+              better.</li>
+            <li>The median describes the middle observation and is useful when extreme values are present.</li>
+            <li>The mode identifies the most common observation or category.</li>
+          </ul>
+          <h3>11.2 Interpreting spread</h3>
+          <ul>
+            <li>A smaller range or standard deviation usually indicates less variation.</li>
+            <li>A larger IQR indicates that the middle half of the observations are more spread out.</li>
+            <li>Two groups with equal means may still have different consistency.</li>
+          </ul>
+          <h3>11.3 Outliers and skewness</h3>
+          <p>An <b>outlier</b> is an observation unusually far from most of the other observations. It can greatly
+            affect the mean and range. A distribution is <b>positively skewed</b> when it has a long tail to the right;
+            it is <b>negatively skewed</b> when it has a long tail to the left. In a roughly symmetrical unimodal
+            distribution, mean, median and mode are often close together.</p>
+          <h3>11.4 Common mistakes to avoid</h3>
+          <ol>
+            <li>Forgetting to arrange raw data before finding the median.</li>
+            <li>Dividing by the number of different values instead of total frequency when finding a frequency-table
+              mean.</li>
+            <li>Using class limits instead of class boundaries when drawing a histogram or ogive.</li>
+            <li>Leaving gaps between histogram bars.</li>
+            <li>Using a bar-chart method for continuous grouped data.</li>
+            <li>Forgetting to multiply by 360° when calculating pie-chart sector angles.</li>
+            <li>Adding frequencies incorrectly when calculating cumulative frequency.</li>
+            <li>Forgetting absolute-value signs in mean deviation.</li>
+            <li>Forgetting to square-root the variance to obtain standard deviation.</li>
+            <li>Giving a numerical answer without units or interpretation when the question asks for it.</li>
+          </ol>
+        </section>
+
+        <section class="chapter" id="probability">
+          <h2>12. Related topic: Probability</h2>
+          <p>Probability is commonly taught alongside statistics in the SS3 / WASSCE Statistics and Probability section.
+            It measures the chance that an event will occur.</p>
+          <h3>12.1 Basic terms</h3>
+          <ul>
+            <li><b>Experiment:</b> an action or process with an uncertain result, e.g. tossing a coin.</li>
+            <li><b>Outcome:</b> one possible result, e.g. Head.</li>
+            <li><b>Sample space:</b> the set of all possible outcomes.</li>
+            <li><b>Event:</b> one or more outcomes of interest.</li>
+            <li><b>Equally likely outcomes:</b> outcomes with the same chance of occurring.</li>
+          </ul>
+          <h3>12.2 Theoretical probability</h3>
+          <span class="formula">P(A) = Number of favourable outcomes ÷ Total number of equally likely outcomes</span>
+          <p>Probability is between 0 and 1 inclusive. An impossible event has probability 0; a certain event has
+            probability 1.</p>
+          <div class="example"><b>Example:</b> A fair die has outcomes 1, 2, 3, 4, 5, 6. Probability of rolling a 4 =
+            1/6. Probability of rolling an even number = 3/6 = 1/2.</div>
+          <h3>12.3 Experimental probability</h3>
+          <span class="formula">Experimental probability = Number of times the event occurs ÷ Number of trials</span>
+          <div class="example"><b>Example:</b> A coin is tossed 50 times and lands Heads 28 times. Experimental
+            probability of Heads = 28/50 = 0.56. This may differ from the theoretical probability 0.5 because of chance
+            variation.</div>
+          <h3>12.4 Complementary events</h3>
+          <p>The complement of A means that A does not occur.</p>
+          <span class="formula">P(not A) = 1 − P(A)</span>
+          <div class="example"><b>Example:</b> If the probability of rain is 0.3, the probability that it does not rain
+            is 1 − 0.3 = 0.7.</div>
+          <h3>12.5 Mutually exclusive events</h3>
+          <p>Two events are mutually exclusive if they cannot happen at the same time in one trial.</p>
+          <span class="formula">P(A or B) = P(A) + P(B), for mutually exclusive A and B</span>
+          <div class="example"><b>Example:</b> On one throw of a die, getting 2 and getting 5 are mutually exclusive.
+            P(2 or 5) = 1/6 + 1/6 = 1/3.</div>
+          <h3>12.6 Independent events</h3>
+          <p>Two events are independent if the occurrence of one does not change the probability of the other.</p>
+          <span class="formula">P(A and B) = P(A) × P(B), for independent A and B</span>
+          <div class="example"><b>Example:</b> Toss a fair coin twice. Probability of Heads on both tosses = 1/2 × 1/2 =
+            1/4.</div>
+          <h3>12.7 General addition rule</h3>
+          <span class="formula">P(A or B) = P(A) + P(B) − P(A and B)</span>
+          <p>This rule applies generally. If A and B are mutually exclusive, P(A and B) = 0, so it reduces to simple
+            addition.</p>
+          <h3>12.8 With replacement and without replacement</h3>
+          <ul>
+            <li><b>With replacement:</b> an item is returned before the next selection. The probabilities usually remain
+              the same for each draw, so draws from the same unchanged collection are independent.</li>
+            <li><b>Without replacement:</b> an item is not returned. The total number of items and the composition
+              change, so probabilities on later draws change and the events are generally dependent.</li>
+          </ul>
+          <div class="example"><b>Example:</b> A bag contains 3 red and 2 blue balls. Two balls are selected.<br><b>With
+              replacement:</b> P(red then red) = 3/5 × 3/5 = 9/25.<br><b>Without replacement:</b> P(red then red) = 3/5
+            × 2/4 = 3/10.</div>
+          <h3>12.9 Tree diagrams</h3>
+          <p>A tree diagram shows possible sequences of outcomes. Write the probability on each branch. Multiply
+            probabilities along a path to find the probability of that sequence. Add the probabilities of separate paths
+            when any of them can produce the required event.</p>
+          <h3>12.10 Frequency and probability</h3>
+          <p>For a large number of repeated trials, the relative frequency of an event often gets closer to its
+            theoretical probability, provided the conditions remain unchanged. It is not guaranteed to match exactly in
+            a small number of trials.</p>
+        </section>
+
+        <section class="chapter" id="formula">
+          <h2>13. Formula summary</h2>
+          <table>
+            <tr>
+              <th>Topic</th>
+              <th>Formula / rule</th>
+            </tr>
+            <tr>
+              <td>Range</td>
+              <td>Highest value − lowest value</td>
+            </tr>
+            <tr>
+              <td>Class mark</td>
+              <td>(Lower class limit + upper class limit) ÷ 2</td>
+            </tr>
+            <tr>
+              <td>Class width</td>
+              <td>Upper class boundary − lower class boundary</td>
+            </tr>
+            <tr>
+              <td>Mean (raw data)</td>
+              <td>x̄ = Σx ÷ n</td>
+            </tr>
+            <tr>
+              <td>Mean (frequency table)</td>
+              <td>x̄ = Σfx ÷ Σf</td>
+            </tr>
+            <tr>
+              <td>Assumed mean</td>
+              <td>x̄ = A + Σfd ÷ Σf, where d = x − A</td>
+            </tr>
+            <tr>
+              <td>Median position (odd n)</td>
+              <td>(n + 1)/2</td>
+            </tr>
+            <tr>
+              <td>Grouped median estimate</td>
+              <td>L + [((N/2) − C)/fₘ] × h</td>
+            </tr>
+            <tr>
+              <td>Grouped mode estimate</td>
+              <td>L + [d₁/(d₁ + d₂)] × h</td>
+            </tr>
+            <tr>
+              <td>Pie-chart angle</td>
+              <td>(Category frequency ÷ total frequency) × 360°</td>
+            </tr>
+            <tr>
+              <td>Percentage</td>
+              <td>(Part ÷ whole) × 100%</td>
+            </tr>
+            <tr>
+              <td>Interquartile range</td>
+              <td>Q₃ − Q₁</td>
+            </tr>
+            <tr>
+              <td>Semi-interquartile range</td>
+              <td>(Q₃ − Q₁) ÷ 2</td>
+            </tr>
+            <tr>
+              <td>Mean deviation</td>
+              <td>Σ|x − x̄| ÷ n; frequency form: Σf|x − x̄| ÷ Σf</td>
+            </tr>
+            <tr>
+              <td>Population variance</td>
+              <td>σ² = Σ(x − μ)² ÷ N</td>
+            </tr>
+            <tr>
+              <td>Frequency variance</td>
+              <td>σ² = Σf(x − x̄)² ÷ Σf</td>
+            </tr>
+            <tr>
+              <td>Shortcut variance</td>
+              <td>σ² = Σfx²/Σf − x̄²</td>
+            </tr>
+            <tr>
+              <td>Standard deviation</td>
+              <td>σ = √variance</td>
+            </tr>
+            <tr>
+              <td>Theoretical probability</td>
+              <td>P(A) = favourable outcomes ÷ total equally likely outcomes</td>
+            </tr>
+            <tr>
+              <td>Complement</td>
+              <td>P(A′) = 1 − P(A)</td>
+            </tr>
+            <tr>
+              <td>Mutually exclusive addition</td>
+              <td>P(A ∪ B) = P(A) + P(B)</td>
+            </tr>
+            <tr>
+              <td>General addition</td>
+              <td>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</td>
+            </tr>
+            <tr>
+              <td>Independent multiplication</td>
+              <td>P(A ∩ B) = P(A) × P(B)</td>
+            </tr>
+          </table>
+          <div class="warning"><b>Notation:</b> Σ means “sum of”; n or N is the number of observations; f is frequency;
+            x is a value or class mark; x̄ is the mean; μ is a population mean; σ² is variance; σ is standard deviation;
+            L is a lower class boundary; h is class width.</div>
+        </section>
+
+        <section class="chapter" id="practice">
+          <h2>14. Revision questions</h2>
+          <p class="lead">Attempt the questions before checking the solutions in the next section. Show all working in
+            calculation questions.</p>
+          <div class="question"><strong>1. Definitions</strong>
+            <ol type="a">
+              <li>Define statistics.</li>
+              <li>Distinguish between a population and a sample.</li>
+              <li>State two methods of collecting primary data.</li>
+              <li>Distinguish between discrete and continuous data.</li>
+            </ol>
+          </div>
+          <div class="question"><strong>2. Frequency distribution</strong>
+            <p>The following are the numbers of books read by 15 students in a month: 1, 2, 0, 3, 2, 1, 4, 2, 1, 0, 3,
+              2, 1, 2, 0. Prepare a frequency table and calculate the total frequency.</p>
+          </div>
+          <div class="question"><strong>3. Mean, median and mode</strong>
+            <p>Find the mean, median and mode of: 5, 7, 8, 5, 9, 6, 5, 10, 8.</p>
+          </div>
+          <div class="question"><strong>4. Frequency-table mean</strong>
+            <p>Find the mean for the distribution below.</p>
+            <table>
+              <tr>
+                <th>x</th>
+                <td>2</td>
+                <td>4</td>
+                <td>6</td>
+                <td>8</td>
+              </tr>
+              <tr>
+                <th>f</th>
+                <td>3</td>
+                <td>2</td>
+                <td>4</td>
+                <td>1</td>
+              </tr>
+            </table>
+          </div>
+          <div class="question"><strong>5. Pie chart</strong>
+            <p>A survey of 60 students shows that 24 prefer football, 18 prefer basketball, 12 prefer athletics and 6
+              prefer swimming. Calculate the angle for each sector and the percentage for each activity.</p>
+          </div>
+          <div class="question"><strong>6. Grouped mean</strong>
+            <p>Calculate the estimated mean for the distribution:</p>
+            <table>
+              <tr>
+                <th>Class</th>
+                <td>0–9</td>
+                <td>10–19</td>
+                <td>20–29</td>
+                <td>30–39</td>
+              </tr>
+              <tr>
+                <th>Frequency</th>
+                <td>2</td>
+                <td>4</td>
+                <td>6</td>
+                <td>3</td>
+              </tr>
+            </table>
+          </div>
+          <div class="question"><strong>7. Cumulative frequency</strong>
+            <p>For Question 6, construct the less-than cumulative frequency column. State the total number of
+              observations and identify the median class.</p>
+          </div>
+          <div class="question"><strong>8. Range and quartiles</strong>
+            <p>For 3, 5, 6, 7, 8, 9, 10, 12, 14, calculate the range, Q₁, Q₃ and interquartile range using the
+              median-of-halves method.</p>
+          </div>
+          <div class="question"><strong>9. Mean deviation</strong>
+            <p>Calculate the mean deviation about the mean for 1, 3, 5, 7.</p>
+          </div>
+          <div class="question"><strong>10. Variance and standard deviation</strong>
+            <p>Calculate the population variance and standard deviation of 2, 2, 4, 4.</p>
+          </div>
+          <div class="question"><strong>11. Interpretation</strong>
+            <p>Two classes have the same mean test score. Class A has a standard deviation of 3 while Class B has a
+              standard deviation of 8. Which class has more consistent scores? Explain.</p>
+          </div>
+          <div class="question"><strong>12. Probability</strong>
+            <ol type="a">
+              <li>A fair die is rolled. Find the probability of obtaining a number greater than 4.</li>
+              <li>A fair coin is tossed twice. Find the probability of obtaining two Heads.</li>
+              <li>A bag contains 4 green and 3 yellow balls. One ball is selected. Find the probability that it is not
+                yellow.</li>
+            </ol>
+          </div>
+          <div class="question"><strong>13. Without replacement</strong>
+            <p>A box contains 5 red and 3 blue counters. Two counters are selected one after another without
+              replacement. Find the probability that both are red.</p>
+          </div>
+          <div class="question"><strong>14. Graphs</strong>
+            <p>State two differences between a bar chart and a histogram. Explain how a frequency polygon is
+              constructed.</p>
+          </div>
+        </section>
+
+        <section class="chapter" id="answers">
+          <h2>15. Answers and worked solutions</h2>
+          <h3>Question 1</h3>
+          <p>(a) Statistics is the collection, organisation, presentation, analysis and interpretation of data. (b) A
+            population is the complete group under study; a sample is a selected part. (c) Any two: observation,
+            interview, questionnaire or experiment. (d) Discrete data are countable; continuous data are measured and
+            can take any value in an interval.</p>
+          <h3>Question 2</h3>
+          <table>
+            <tr>
+              <th>Books (x)</th>
+              <th>Frequency (f)</th>
+            </tr>
+            <tr>
+              <td>0</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>15</th>
+            </tr>
+          </table>
+          <h3>Question 3</h3>
+          <p>Ordered data: 5, 5, 5, 6, 7, 8, 8, 9, 10. Sum = 63; mean = 63/9 = <b>7</b>. The 5th value is the median =
+            <b>7</b>. The mode = <b>5</b>.</p>
+          <h3>Question 4</h3>
+          <p>Σf = 3 + 2 + 4 + 1 = 10. Σfx = 6 + 8 + 24 + 8 = 46. Mean = 46/10 = <b>4.6</b>.</p>
+          <h3>Question 5</h3>
+          <table>
+            <tr>
+              <th>Activity</th>
+              <th>Frequency</th>
+              <th>Angle</th>
+              <th>Percentage</th>
+            </tr>
+            <tr>
+              <td>Football</td>
+              <td>24</td>
+              <td>(24/60)×360 = 144°</td>
+              <td>40%</td>
+            </tr>
+            <tr>
+              <td>Basketball</td>
+              <td>18</td>
+              <td>108°</td>
+              <td>30%</td>
+            </tr>
+            <tr>
+              <td>Athletics</td>
+              <td>12</td>
+              <td>72°</td>
+              <td>20%</td>
+            </tr>
+            <tr>
+              <td>Swimming</td>
+              <td>6</td>
+              <td>36°</td>
+              <td>10%</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>60</th>
+              <th>360°</th>
+              <th>100%</th>
+            </tr>
+          </table>
+          <h3>Question 6</h3>
+          <table>
+            <tr>
+              <th>Class</th>
+              <th>f</th>
+              <th>Midpoint x</th>
+              <th>fx</th>
+            </tr>
+            <tr>
+              <td>0–9</td>
+              <td>2</td>
+              <td>4.5</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>10–19</td>
+              <td>4</td>
+              <td>14.5</td>
+              <td>58</td>
+            </tr>
+            <tr>
+              <td>20–29</td>
+              <td>6</td>
+              <td>24.5</td>
+              <td>147</td>
+            </tr>
+            <tr>
+              <td>30–39</td>
+              <td>3</td>
+              <td>34.5</td>
+              <td>103.5</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th>15</th>
+              <th></th>
+              <th>317.5</th>
+            </tr>
+          </table>
+          <p>Estimated mean = 317.5/15 = <b>21.17 approximately</b>.</p>
+          <h3>Question 7</h3>
+          <p>Cumulative frequencies: 2, 6, 12, 15. Total N = 15. The median position is around the 8th observation (or
+            N/2 = 7.5 for grouped interpolation). Since the cumulative frequency rises from 6 to 12 in class 20–29, the
+            median class is <b>20–29</b>.</p>
+          <h3>Question 8</h3>
+          <p>Range = 14 − 3 = <b>11</b>. Lower half: 3, 5, 6, 7; Q₁ = (5 + 6)/2 = <b>5.5</b>. Upper half: 9, 10, 12, 14;
+            Q₃ = (10 + 12)/2 = <b>11</b>. IQR = 11 − 5.5 = <b>5.5</b>.</p>
+          <h3>Question 9</h3>
+          <p>Mean = (1 + 3 + 5 + 7)/4 = 4. Absolute deviations are 3, 1, 1, 3. Mean deviation = 8/4 = <b>2</b>.</p>
+          <h3>Question 10</h3>
+          <p>Mean = (2 + 2 + 4 + 4)/4 = 3. Squared deviations: 1, 1, 1, 1. Variance = 4/4 = <b>1</b>. Standard deviation
+            = √1 = <b>1</b>.</p>
+          <h3>Question 11</h3>
+          <p><b>Class A</b> is more consistent because its standard deviation (3) is smaller. Its scores are less spread
+            out around the mean.</p>
+          <h3>Question 12</h3>
+          <p>(a) Numbers greater than 4 are 5 and 6, so probability = 2/6 = <b>1/3</b>. (b) 1/2 × 1/2 = <b>1/4</b>. (c)
+            Not yellow means green, so probability = 4/7 = <b>4/7</b>.</p>
+          <h3>Question 13</h3>
+          <p>First red = 5/8. After a red is taken, 4 red counters remain out of 7. Probability = 5/8 × 4/7 = 20/56 =
+            <b>5/14</b>.</p>
+          <h3>Question 14</h3>
+          <p>A bar chart has gaps between bars and is used for categories or discrete values. A histogram has adjoining
+            bars and is used for grouped continuous data. A frequency polygon is constructed by plotting class marks
+            against frequencies and joining the points with straight lines.</p>
+        </section>
+
+        <section class="chapter" id="glossary">
+          <h2>16. Key terms glossary</h2>
+          <table>
+            <tr>
+              <th>Term</th>
+              <th>Meaning</th>
+            </tr>
+            <tr>
+              <td>Data</td>
+              <td>Facts, figures or observations collected for analysis.</td>
+            </tr>
+            <tr>
+              <td>Population</td>
+              <td>The entire group being studied.</td>
+            </tr>
+            <tr>
+              <td>Sample</td>
+              <td>A selected part of a population.</td>
+            </tr>
+            <tr>
+              <td>Frequency</td>
+              <td>Number of times a value or class occurs.</td>
+            </tr>
+            <tr>
+              <td>Class interval</td>
+              <td>A group or range of data values.</td>
+            </tr>
+            <tr>
+              <td>Class boundary</td>
+              <td>The true dividing value between adjoining classes.</td>
+            </tr>
+            <tr>
+              <td>Class mark</td>
+              <td>The midpoint of a class interval.</td>
+            </tr>
+            <tr>
+              <td>Cumulative frequency</td>
+              <td>A running total of frequencies.</td>
+            </tr>
+            <tr>
+              <td>Ogive</td>
+              <td>A cumulative frequency curve.</td>
+            </tr>
+            <tr>
+              <td>Mean</td>
+              <td>The arithmetic average.</td>
+            </tr>
+            <tr>
+              <td>Median</td>
+              <td>The middle value in ordered data.</td>
+            </tr>
+            <tr>
+              <td>Mode</td>
+              <td>The most frequently occurring value.</td>
+            </tr>
+            <tr>
+              <td>Quartile</td>
+              <td>A value dividing ordered data into four parts.</td>
+            </tr>
+            <tr>
+              <td>Percentile</td>
+              <td>A value dividing ordered data into one hundred parts.</td>
+            </tr>
+            <tr>
+              <td>Dispersion</td>
+              <td>The spread of data values.</td>
+            </tr>
+            <tr>
+              <td>Variance</td>
+              <td>The average squared deviation from the mean (under the population convention).</td>
+            </tr>
+            <tr>
+              <td>Standard deviation</td>
+              <td>The positive square root of variance.</td>
+            </tr>
+            <tr>
+              <td>Probability</td>
+              <td>A numerical measure of the chance of an event.</td>
+            </tr>
+            <tr>
+              <td>Mutually exclusive</td>
+              <td>Events that cannot occur together in the same trial.</td>
+            </tr>
+            <tr>
+              <td>Independent events</td>
+              <td>Events where one does not change the probability of the other.</td>
+            </tr>
+          </table>
+        </section>
+
+        <section class="chapter" id="sources">
+          <h2>17. Syllabus alignment and further study</h2>
+          <p>This note is organised around the senior-secondary Statistics and Probability topics commonly listed for
+            WAEC/WASSCE Mathematics: frequency distributions; class intervals, class marks and boundaries; pie charts,
+            bar charts, histograms and frequency polygons; mean, median and mode for discrete and grouped data;
+            cumulative frequency curves (ogives); quartiles and percentiles; range, interquartile and semi-interquartile
+            range, variance, mean deviation and standard deviation; and probability.</p>
+          <ul>
+            <li><a href="https://waecgh.org/wp-content/uploads/2024/07/MATHEMATICS.pdf" target="_blank"
+                rel="noopener">WAEC Mathematics syllabus PDF (Statistics and Probability section)</a></li>
+            <li><a href="https://schoolingng.com/wp-content/uploads/2026/10/WAEC_General_Mathematics_Syllabus.pdf"
+                target="_blank" rel="noopener">WAEC General Mathematics syllabus copy</a></li>
+            <li><a href="https://elearn.education.gov.ng/level/senior-secondary/page/190/" target="_blank"
+                rel="noopener">Nigeria Federal Ministry of Education eLearn – Senior Secondary Statistics topics</a>
+            </li>
+          </ul>
+          <div class="note"><b>Study advice:</b> Your school may arrange the topics across SS1–SS3 differently. This is
+            a comprehensive revision note for the Statistics and Probability portion of senior-secondary Mathematics,
+            not a claim that every subtopic is taught only in SS3. Follow your teacher's scheme of work and the current
+            examination syllabus for your examination year.</div>
+          <p><a class="btn" href="#top">Back to top ↑</a> <button class="btn" onclick="window.print()" type="button"
+              style="border:0;cursor:pointer;font:inherit">Print / Save as PDF</button></p>
+        </section>
+      </main>
+    </div>
+    <footer class="footer">SS3 Mathematics — Statistics &amp; Probability · Prepared as a study and revision resource.
+    </footer>
+  </div>
+</body>
+
+</html>

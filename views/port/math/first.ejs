@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Estimation | SS3 Mathematics</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #f3f6fb;
+            color: #172033;
+            font: 16px/1.72 Arial, sans-serif
+        }
+
+        header {
+            background: linear-gradient(120deg, #102b57, #1d5db4);
+            color: #fff;
+            padding: 38px 20px
+        }
+
+        header div,
+        main {
+            max-width: 950px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.15
+        }
+
+        header p {
+            color: #e6efff
+        }
+
+        .wrap {
+            max-width: 950px;
+            margin: auto;
+            padding: 22px 14px 60px
+        }
+
+        .panel,
+        .topic {
+            background: #fff;
+            border: 1px solid #dce3ee;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+            box-shadow: 0 4px 14px #14294b0a
+        }
+
+        h2 {
+            color: #153e79;
+            border-bottom: 2px solid #eef4ff;
+            padding-bottom: 8px
+        }
+
+        h3 {
+            color: #1d4f91;
+            margin: 22px 0 7px
+        }
+
+        .formula {
+            background: #eef4ff;
+            border-left: 4px solid #174ea6;
+            padding: 12px 15px;
+            margin: 12px 0;
+            font-weight: bold
+        }
+
+        .example {
+            background: #f8fafc;
+            border: 1px solid #dce3ee;
+            border-radius: 8px;
+            padding: 13px 15px;
+            margin: 12px 0
+        }
+
+        .answer {
+            background: #eaf7ef;
+            padding: 9px 12px;
+            border-radius: 6px;
+            margin-top: 7px
+        }
+
+        .warning {
+            background: #fff5e6;
+            border-left: 4px solid #d98b20;
+            padding: 12px;
+            margin: 12px 0
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0
+        }
+
+        td,
+        th {
+            border: 1px solid #dce3ee;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top
+        }
+
+        th {
+            background: #eef4ff
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px
+        }
+
+        nav a {
+            color: #174ea6;
+            background: #f5f8ff;
+            border: 1px solid #dce3ee;
+            border-radius: 20px;
+            padding: 6px 10px;
+            text-decoration: none;
+            font-size: .9rem
+        }
+
+        footer {
+            color: #647084;
+            text-align: center;
+            padding: 25px
+        }
+
+        @media(max-width:600px) {
+
+            .panel,
+            .topic {
+                padding: 15px
+            }
+
+            table {
+                font-size: .84rem
+            }
+        }
+
+        @media print {
+            body {
+                background: white
+            }
+
+            .panel,
+            .topic {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            nav {
+                display: none
+            }
+
+            header {
+                background: white;
+                color: black;
+                padding: 10px
+            }
+
+            header p {
+                color: #333
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div><small>SS3 MATHEMATICS • COMPLETE STUDY NOTE</small>
+            <h1>Estimation</h1>
+            <p>Approximation, rounding, significant figures, bounds, errors and worked calculations.</p>
+        </div>
+    </header>
+    <main class="wrap">
+        <div class="panel">
+            <h2>How to study</h2>
+            <p>Read the definitions, understand each rule, follow the worked examples step by step, then attempt the
+                revision questions. This standalone HTML file includes its own CSS and requires no external framework or
+                internet connection.</p>
+        </div>
+        <div class="panel">
+            <h2>Contents</h2>
+            <nav><a href="#s1">Meaning and purpose of estimation</a><a href="#s2">Rounding to decimal places</a><a
+                    href="#s3">Significant figures</a><a href="#s4">Truncation and approximation</a><a
+                    href="#s5">Estimation in arithmetic operations</a><a href="#s6">Standard form and order of
+                    magnitude</a><a href="#s7">Upper and lower bounds</a><a href="#s8">Calculations involving
+                    bounds</a><a href="#s9">Absolute, relative and percentage error</a><a href="#s10">Precision in
+                    calculations and checking answers</a><a href="#s11">Revision questions and answers</a></nav>
+        </div>
+        <section class="topic" id="s1">
+            <h2>1. Meaning and purpose of estimation</h2>
+            <p><b>Estimation</b> is finding a value close to an exact value, usually by rounding or simplifying numbers
+                before calculating. It is useful for mental arithmetic, checking calculator answers, estimating costs
+                and measurements, and detecting errors.</p>
+            <div class="example"><b>Example:</b> Estimate 49.8 × 19.7. Round to 50 × 20.<div class="answer">Estimate =
+                    <b>1,000</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s2">
+            <h2>2. Rounding to decimal places</h2>
+            <p>Decimal places (d.p.) count digits after the decimal point. Keep the required number of digits, then
+                inspect the next digit: 0–4 leaves the last retained digit unchanged; 5–9 increases it by one.</p>
+            <table>
+                <tr>
+                    <th>Number</th>
+                    <th>1 d.p.</th>
+                    <th>2 d.p.</th>
+                    <th>3 d.p.</th>
+                </tr>
+                <tr>
+                    <td>7.3468</td>
+                    <td>7.3</td>
+                    <td>7.35</td>
+                    <td>7.347</td>
+                </tr>
+                <tr>
+                    <td>12.995</td>
+                    <td>13.0</td>
+                    <td>13.00</td>
+                    <td>12.995</td>
+                </tr>
+                <tr>
+                    <td>0.06482</td>
+                    <td>0.1</td>
+                    <td>0.06</td>
+                    <td>0.065</td>
+                </tr>
+            </table>
+            <div class="example"><b>Example:</b> Round 83.4762 to 2 d.p. The next digit after 47 is 6, so round up.<div
+                    class="answer"><b>83.48</b></div>
+            </div>
+        </section>
+        <section class="topic" id="s3">
+            <h2>3. Significant figures</h2>
+            <p><b>Significant figures (s.f.)</b> are digits that carry information about a number's precision.</p>
+            <ul>
+                <li>All non-zero digits count: 347 has 3 s.f.</li>
+                <li>Zeros between non-zero digits count: 4006 has 4 s.f.</li>
+                <li>Leading zeros do not count: 0.0048 has 2 s.f.</li>
+                <li>Trailing zeros in a decimal count: 2.500 has 4 s.f.</li>
+                <li>Trailing zeros in whole numbers can be ambiguous; use standard form.</li>
+            </ul>
+            <div class="example"><b>Example:</b> Write 0.006784 to 3 s.f. Keep 6, 7, 8; next digit is 4.<div
+                    class="answer"><b>0.00678</b></div>
+            </div>
+            <div class="example"><b>Example:</b> Write 58,764 to 2 s.f. 58 rounds up to 59.<div class="answer"><b>59,000
+                        = 5.9 × 10⁴</b></div>
+            </div>
+        </section>
+        <section class="topic" id="s4">
+            <h2>4. Truncation and approximation</h2>
+            <p><b>Truncation</b> cuts off digits after a chosen place without rounding. Approximation is the broader act
+                of replacing an exact value with a nearby convenient value.</p>
+            <table>
+                <tr>
+                    <th>Number</th>
+                    <th>2 d.p. rounded</th>
+                    <th>2 d.p. truncated</th>
+                </tr>
+                <tr>
+                    <td>8.769</td>
+                    <td>8.77</td>
+                    <td>8.76</td>
+                </tr>
+                <tr>
+                    <td>3.146</td>
+                    <td>3.15</td>
+                    <td>3.14</td>
+                </tr>
+            </table>
+            <div class="example"><b>Example:</b> Truncate 17.5839 to 3 d.p.<div class="answer"><b>17.583</b> (do not
+                    round up).</div>
+            </div>
+        </section>
+        <section class="topic" id="s5">
+            <h2>5. Estimation in arithmetic operations</h2>
+            <h3>Addition and subtraction</h3>
+            <div class="example"><b>Example:</b> Estimate 398.6 + 202.4 − 49.7. Use 400 + 200 − 50.<div class="answer">
+                    <b>550</b></div>
+            </div>
+            <h3>Multiplication</h3>
+            <div class="example"><b>Example:</b> Estimate 29.6 × 4.12. Use 30 × 4.<div class="answer"><b>120</b></div>
+            </div>
+            <h3>Division</h3>
+            <div class="example"><b>Example:</b> Estimate 598 ÷ 19.6. Use 600 ÷ 20.<div class="answer"><b>30</b></div>
+            </div>
+            <h3>Roots</h3>
+            <div class="example"><b>Example:</b> Estimate √80. Since 80 is near 81, √80 ≈ √81 = <b>9</b>.</div>
+            <p>Choose convenient rounded values while keeping the estimate useful.</p>
+        </section>
+        <section class="topic" id="s6">
+            <h2>6. Standard form and order of magnitude</h2>
+            <p>Standard form expresses a number as <b>A × 10ⁿ</b>, where 1 ≤ A &lt; 10 and n is an integer. It is useful
+                for very large or very small quantities.</p>
+            <p>Examples: 4,500,000 = 4.5 × 10⁶; 0.000072 = 7.2 × 10⁻⁵.</p>
+            <div class="example"><b>Example:</b> Estimate (3.1 × 10⁴)(1.9 × 10³). Use 3 × 10⁴ × 2 × 10³.<div
+                    class="answer"><b>6 × 10⁷</b></div>
+            </div>
+            <p>Order of magnitude describes the approximate scale of a quantity in powers of ten.</p>
+        </section>
+        <section class="topic" id="s7">
+            <h2>7. Upper and lower bounds</h2>
+            <p>When a value is rounded, the original value lies in an interval. The lower bound is the smallest possible
+                value; the upper bound is the boundary it is less than.</p>
+            <div class="formula">Rounded to nearest unit u: lower = rounded value − u/2; upper = rounded value + u/2.
+            </div>
+            <p>Write the interval as <b>lower bound ≤ x &lt; upper bound</b>.</p>
+            <table>
+                <tr>
+                    <th>Rounded value</th>
+                    <th>Precision</th>
+                    <th>Bounds</th>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>Nearest 1</td>
+                    <td>23.5 ≤ x &lt; 24.5</td>
+                </tr>
+                <tr>
+                    <td>24.0</td>
+                    <td>Nearest 0.1</td>
+                    <td>23.95 ≤ x &lt; 24.05</td>
+                </tr>
+                <tr>
+                    <td>240</td>
+                    <td>Nearest 10</td>
+                    <td>235 ≤ x &lt; 245</td>
+                </tr>
+            </table>
+            <div class="example"><b>Example:</b> A length is 8.4 cm to nearest 0.1 cm.<div class="answer">8.35 ≤ length
+                    &lt; <b>8.45 cm</b>.</div>
+            </div>
+            <div class="example"><b>Example:</b> A mass is 3.70 kg correct to 2 d.p.<div class="answer">3.695 ≤ mass
+                    &lt; <b>3.705 kg</b>.</div>
+            </div>
+        </section>
+        <section class="topic" id="s8">
+            <h2>8. Calculations involving bounds</h2>
+            <p>For positive quantities:</p>
+            <ul>
+                <li>Sum minimum: add lower bounds; upper boundary: add upper bounds.</li>
+                <li>Difference A−B minimum: A lower minus B upper; maximum: A upper minus B lower.</li>
+                <li>Product minimum: lower × lower; upper boundary: upper × upper.</li>
+                <li>Quotient minimum: numerator lower ÷ denominator upper; upper boundary: numerator upper ÷ denominator
+                    lower.</li>
+            </ul>
+            <div class="example"><b>Example:</b> x=12 cm and y=5 cm, each to nearest cm. Thus 11.5≤x&lt;12.5 and
+                4.5≤y&lt;5.5.<div class="answer">16 ≤ x+y &lt; <b>18 cm</b>.</div>
+            </div>
+            <div class="example"><b>Example:</b> Rectangle L=8.0 cm, W=3.0 cm, each nearest 0.1 cm. Bounds:
+                7.95≤L&lt;8.05 and 2.95≤W&lt;3.05.<div class="answer">23.4525 ≤ area &lt; <b>24.5525 cm²</b>.</div>
+            </div>
+            <div class="warning">For negative values or expressions that can change sign, test all relevant endpoint
+                combinations.</div>
+        </section>
+        <section class="topic" id="s9">
+            <h2>9. Absolute, relative and percentage error</h2>
+            <p><b>Absolute error</b> is the magnitude of the difference between an approximate/measured value and the
+                true value.</p>
+            <div class="formula">Absolute error = |approximate value − true value|</div>
+            <div class="formula">Relative error = absolute error ÷ |true value|</div>
+            <div class="formula">Percentage error = relative error × 100%</div>
+            <div class="example"><b>Example:</b> Measured distance = 48 m; accepted distance = 50 m.<div class="answer">
+                    Absolute error = 2 m; relative error = 2/50 = 0.04; percentage error = <b>4%</b>.</div>
+            </div>
+            <p>For rounding to nearest 0.1, maximum rounding error is half of 0.1, which is 0.05.</p>
+        </section>
+        <section class="topic" id="s10">
+            <h2>10. Precision in calculations and checking answers</h2>
+            <ul>
+                <li>For multiplication/division, a common school rule is to give the result to the same significant
+                    figures as the least precise given value.</li>
+                <li>For addition/subtraction, use the same decimal places as the least precise term.</li>
+                <li>Keep extra digits in intermediate steps; round only the final answer.</li>
+                <li>Estimate first and compare the calculator result with the estimate.</li>
+            </ul>
+            <div class="example"><b>Example:</b> 12.4 × 3.26 = 40.424. To 3 s.f., answer = <b>40.4</b>. Estimate
+                12×3≈36, so the result is reasonable.</div>
+            <div class="example"><b>Example:</b> 18.47+2.3=20.77. To 1 d.p., answer = <b>20.8</b>.</div>
+        </section>
+        <section class="topic" id="s11">
+            <h2>11. Revision questions and answers</h2>
+            <ol>
+                <li>Round 46.785 to 2 d.p. <b>46.79</b>.</li>
+                <li>Write 0.0005938 to 3 s.f. <b>0.000594</b>.</li>
+                <li>Truncate 9.87654 to 2 d.p. <b>9.87</b>.</li>
+                <li>Estimate 79.6×0.51. <b>80×0.5=40</b>.</li>
+                <li>Write 7,250,000 in standard form. <b>7.25×10⁶</b>.</li>
+                <li>A length is 32 cm to nearest cm. <b>31.5≤L&lt;32.5 cm</b>.</li>
+                <li>A number is 4.8 to 1 d.p. <b>4.75≤x&lt;4.85</b>.</li>
+                <li>True value 200, measured 194. Percentage error? <b>3%</b>.</li>
+                <li>Estimate 1,998÷40.2. <b>50</b>.</li>
+                <li>Rectangle sides 6.0 and 4.0 cm, nearest 0.1 cm. Area bounds? <b>23.5025≤A&lt;24.5025 cm²</b>.</li>
+            </ol>
+        </section>
+        <footer>END OF NOTE • Estimation</footer>
+    </main>
+</body>
+
+</html>
