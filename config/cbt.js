@@ -1,9 +1,19 @@
-import dotenv from 'dotenv';
-import { Pool } from 'pg';
+import pg from 'pg';
 
-dotenv.config();
+const { Pool } = pg;
+
 const pool = new Pool({
-    connectionString: process.env.CBT_URL,
+  connectionString: process.env.DATABASE_URL,
+  connectionTimeoutMillis: 10000
 });
+
+pool.connect()
+  .then(client => {
+    console.log('✅ PostgreSQL connected successfully!');
+    client.release();
+  })
+  .catch(err => {
+    console.error('❌ PostgreSQL connection failed:', err);
+  });
 
 export default pool;
