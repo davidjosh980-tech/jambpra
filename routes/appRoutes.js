@@ -5,14 +5,14 @@ import { upload } from '../middleware/upload.js';
 
 const router = express.Router();
 
-router.get('/', home);
-router.get('/study', about);
-router.get('/fresher', fresher);
+router.get('/', authMiddleware, home);
+router.get('/study', authMiddleware, about);
+router.get('/fresher', authMiddleware, fresher);
 
-router.get('/bios', bios);
+router.get('/bios', authMiddleware, bios);
 
-router.get('/info', services);
-router.get('/adm', upload, adm);
-router.post('/adm', postAdm);
+router.get('/info', authMiddleware, services);
+router.get('/adm', authMiddleware, upload, adm);
+router.post('/adm', authMiddleware, postAdm);
 
 export default router;
